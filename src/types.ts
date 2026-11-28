@@ -186,3 +186,14 @@ export interface HistorySummary {
   state: Record<string, { firstDate?: string | null; lastDate: string | null; error: string | null }>;
   items: HistoryItem[];
 }
+
+/** 챌린저스 월드: 준비 체크리스트(todo)와 시즌 기록(log) */
+export interface ChallengersEntry {
+  id: string;
+  kind: 'todo' | 'log';
+  text: string;
+  /** todo */
+  done?: boolean;
+  /** log: YYYY-MM-DD */
+  date?: string;
+}

@@ -1062,3 +1062,75 @@ a.tab {
 .sunday-benefits li.dim {
   opacity: 0.4;
 }
+
+/* 챌린저스 월드 */
+.chal-timeline {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+.chal-timeline li {
+  display: flex;
+  gap: 16px;
+  padding: 10px 0 0;
+}
+.chal-timeline li.past {
+  opacity: 0.5;
+}
+.chal-date {
+  min-width: 96px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.chal-notes {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 13px;
+}
+.chal-notes li + li {
+  margin-top: 3px;
+}
+.chal-todos,
+.chal-log {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+}
+.chal-todos li,
+.chal-log li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}
+.chal-todos label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+.chal-todos li.done span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+.chal-add {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+.chal-add input:not([type='date']) {
+  flex: 1;
+  min-width: 160px;
+}
+button.icon-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  padding: 2px 6px;
+}
+button.icon-btn:hover {
+  color: var(--accent);
+}

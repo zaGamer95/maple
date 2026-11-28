@@ -1,0 +1,20 @@
+{
+  "season": 5,
+  "seasonConfirmed": false,
+  "seasonNote": "시즌4가 2026년 여름 (06.18 ~ 09.17) 이었으니 이번 겨울은 시즌5 차례. 넥슨 공식 발표는 아직 없음 (2026-11-29 확인)",
+  "expectedStart": "2026-12-17",
+  "expectedStartNote": "12월 셋째 주 목요일 업데이트 (들은 이야기 · 공식 일정 아님)",
+  "keyDates": [
+    { "date": "2026-12-12", "title": "2026 WINTER SHOWCASE", "detail": "토 오후 4시 · KINTEX. 겨울 업데이트 첫 공개 — 챌섭 일정·혜택이 여기서 나올 가능성이 큼", "confirmed": true },
+    { "date": "2026-12-17", "title": "챌린저스 월드 시즌5 오픈 (예상)", "detail": "셋째 주 목요일 업데이트", "confirmed": false }
+  ],
+  "pastSeasons": [
+    {
+      "season": 4,
+      "start": "2026-06-18",
+      "end": "2026-09-17",
+      "noticeUrl": "https://maplestory.nexon.com/News/Event/1349",
+      "notes": ["육성 기간 06.18 점검 후 ~ 09.17 점검 전 (13주)", "챌린저스 패스 ~ 09.16 23:59", "1차 사전 리프 07.23 ~ 08.19, 전체 월드로 리프 가능, 리프 가능 캐릭터 5개", "특수 스킬 반지: 3레벨 리레/컨티 중 하나를 고르면 4레벨은 다른 하나"]
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import Upgrade from './pages/Upgrade';
 import Hunts from './pages/Hunts';
 import Tools from './pages/Tools';
 import SundayMaple from './pages/SundayMaple';
+import Challengers from './pages/Challengers';
 
 const NAV = [
   { to: '/', label: '대시보드', end: true },
@@ -19,6 +20,7 @@ const NAV = [
   { to: '/guides', label: '공략' },
   { to: '/upgrade', label: '장비 교체' },
   { to: '/sunday', label: '썬데이' },
+  { to: '/challengers', label: '챌섭 S5' },
   { to: '/tools', label: '계산기' },
   { to: '/prices', label: '시세' },
   { to: '/todo', label: '할 일' },
@@ -30,6 +32,7 @@ const DATASET_LABEL: Record<Dataset, string> = {
   prices: 'prices.json',
   hunts: 'hunts.json',
   expNotes: 'expNotes.json',
+  challengers: 'challengers.json',
 };
 
 function DraftBanner() {
@@ -85,6 +88,7 @@ export default function App() {
           <Route path="/upgrade" element={<Upgrade />} />
           <Route path="/hunts" element={<Hunts />} />
           <Route path="/sunday" element={<SundayMaple />} />
+          <Route path="/challengers" element={<Challengers />} />
           <Route path="/todo" element={<ComingSoon title="할 일" phase={5} />} />
           <Route path="*" element={<ComingSoon title="페이지를 찾을 수 없어요" />} />
         </Routes>

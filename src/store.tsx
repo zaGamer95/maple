@@ -4,8 +4,9 @@ import basePurchases from './data/purchases.json';
 import basePrices from './data/prices.json';
 import baseHunts from './data/hunts.json';
 import baseExpNotes from './data/expNotes.json';
+import baseChallengers from './data/challengers.json';
 import { nexon } from './lib/nexon';
-import type { Character, ExpNote, HuntLog, PriceQuote, Purchase } from './types';
+import type { ChallengersEntry, Character, ExpNote, HuntLog, PriceQuote, Purchase } from './types';
 
 /**
  * 데이터의 원본은 저장소의 src/data/*.json 이다.
@@ -18,9 +19,17 @@ const DATASETS = {
   prices: { key: 'maple:prices:draft:v1', base: basePrices as PriceQuote[] },
   hunts: { key: 'maple:hunts:draft:v1', base: baseHunts as HuntLog[] },
   expNotes: { key: 'maple:expNotes:draft:v1', base: baseExpNotes as ExpNote[] },
+  challengers: { key: 'maple:challengers:draft:v1', base: baseChallengers as ChallengersEntry[] },
 };
 export type Dataset = keyof typeof DATASETS;
-type Data = { characters: Character[]; purchases: Purchase[]; prices: PriceQuote[]; hunts: HuntLog[]; expNotes: ExpNote[] };
+type Data = {
+  characters: Character[];
+  purchases: Purchase[];
+  prices: PriceQuote[];
+  hunts: HuntLog[];
+  expNotes: ExpNote[];
+  challengers: ChallengersEntry[];
+};
 type Drafts = { [K in Dataset]: Data[K] | null };
 
 function loadDraft<K extends Dataset>(name: K): Data[K] | null {
@@ -70,6 +79,9 @@ interface Store extends Data {
   removeHunt: (id: string) => void;
   /** 빈 글이면 메모 삭제 */
   setExpNote: (date: string, note: string) => void;
+  /** 챌섭 체크리스트·기록: 추가/수정/삭제 (patch 가 null 이면 삭제) */
+  addChallengers: (e: ChallengersEntry) => void;
+  updateChallengers: (id: string, patch: Partial<ChallengersEntry> | null) => void;
   exportDataset: (name: Dataset) => void;
   discardDrafts: () => void;
 }
@@ -83,6 +95,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     prices: loadDraft('prices'),
     hunts: loadDraft('hunts'),
     expNotes: loadDraft('expNotes'),
+    challengers: loadDraft('challengers'),
   }));
   // 넥슨 API 로 받은 레벨이 있으면 그것을 쓴다 (시트·수동 입력보다 최신)
   const characters = useMemo(
@@ -97,6 +110,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const prices = drafts.prices ?? DATASETS.prices.base;
   const hunts = drafts.hunts ?? DATASETS.hunts.base;
   const expNotes = drafts.expNotes ?? DATASETS.expNotes.base;
+  const challengers = drafts.challengers ?? DATASETS.challengers.base;
 
   const setDraft = useCallback(<K extends Dataset>(name: K, value: Data[K]) => {
     setDrafts((d) => ({ ...d, [name]: value }));
@@ -140,13 +154,28 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     [expNotes, setDraft],
   );
 
+  const addChallengers = useCallback(
+    (e: ChallengersEntry) => setDraft('challengers', [...challengers, e]),
+    [challengers, setDraft],
+  );
+  const updateChallengers = useCallback(
+    (id: string, patch: Partial<ChallengersEntry> | null) =>
+      setDraft(
+        'challengers',
+        patch === null
+          ? challengers.filter((e) => e.id !== id)
+          : challengers.map((e) => (e.id === id ? { ...e, ...patch } : e)),
+      ),
+    [challengers, setDraft],
+  );
+
   const exportDataset = useCallback(
-    (name: Dataset) => download(`${name}.json`, { characters, purchases, prices, hunts, expNotes }[name]),
-    [characters, purchases, prices, hunts, expNotes],
+    (name: Dataset) => download(`${name}.json`, { characters, purchases, prices, hunts, expNotes, challengers }[name]),
+    [characters, purchases, prices, hunts, expNotes, challengers],
   );
 
   const discardDrafts = useCallback(() => {
-    setDrafts({ characters: null, purchases: null, prices: null, hunts: null, expNotes: null });
+    setDrafts({ characters: null, purchases: null, prices: null, hunts: null, expNotes: null, challengers: null });
     (Object.keys(DATASETS) as Dataset[]).forEach((name) => saveDraft(name, null));
   }, []);
 
@@ -157,6 +186,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       prices,
       hunts,
       expNotes,
+      challengers,
       changed: (Object.keys(drafts) as Dataset[]).filter((k) => drafts[k] !== null),
       updateCharacter,
       updatePurchase,
@@ -167,6 +197,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       addHunt,
       removeHunt,
       setExpNote,
+      addChallengers,
+      updateChallengers,
       exportDataset,
       discardDrafts,
     }),
@@ -176,6 +208,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       prices,
       hunts,
       expNotes,
+      challengers,
       drafts,
       updateCharacter,
       updatePurchase,
@@ -186,6 +219,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       addHunt,
       removeHunt,
       setExpNote,
+      addChallengers,
+      updateChallengers,
       exportDataset,
       discardDrafts,
     ],

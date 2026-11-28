@@ -1,0 +1,6 @@
+[
+  { "id": "c1", "kind": "todo", "text": "12-12 쇼케이스 보고 시즌5 일정·혜택·티어 보상 정리", "done": false },
+  { "id": "c2", "kind": "todo", "text": "키울 직업 정하기", "done": false },
+  { "id": "c3", "kind": "todo", "text": "닉네임 후보 정하기", "done": false },
+  { "id": "c4", "kind": "todo", "text": "시즌 시작 전 본섭 일정 정리 (주간 보스·썬데이 겹치는 날)", "done": false }
+]
