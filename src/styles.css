@@ -937,20 +937,47 @@ a.tab {
 /* 썬데이 메이플 */
 .small-head {
   font-size: 15px;
-  margin: 0 0 8px;
+  margin: 0 0 6px;
 }
-.sunday-tags {
+.sunday-hero {
+  border-left: 4px solid var(--accent);
+  padding: 18px 20px;
+}
+.sunday-hero.special {
+  background: linear-gradient(135deg, var(--accent-soft), var(--surface) 60%);
+}
+.sunday-hero-head {
   display: flex;
-  gap: 4px;
-  margin-top: 4px;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
 }
-.sunday-benefits {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.sunday-hero-date {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 2px 0 4px;
 }
-.sunday-benefits li + li {
-  margin-top: 4px;
+.sunday-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.sunday-tile {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.sunday-tile-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 2px 0;
 }
 .sunday-cat {
   display: inline-block;
@@ -958,4 +985,80 @@ a.tab {
   margin-right: 8px;
   font-size: 12px;
   color: var(--muted);
+}
+.sunday-heat th,
+.sunday-heat td {
+  padding: 4px 6px;
+}
+.sunday-heat th.center {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.sunday-heat .today {
+  background: var(--highlight);
+}
+.heat-star {
+  color: var(--accent);
+  line-height: 1;
+  height: 12px;
+}
+.heat-label {
+  min-width: 150px;
+}
+.heat-label .small {
+  font-size: 11px;
+}
+.heat-cell {
+  cursor: default;
+}
+.heat-dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: var(--border);
+  opacity: 0.45;
+  vertical-align: middle;
+}
+.heat-dot.on {
+  background: var(--accent);
+  opacity: 1;
+}
+.sunday-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+.sunday-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 0 12px;
+}
+.sunday-card {
+  margin: 6px 0;
+}
+.sunday-card.special {
+  border-left: 3px solid var(--accent);
+}
+.sunday-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.sunday-benefits {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sunday-benefits li {
+  display: flex;
+}
+.sunday-benefits li + li {
+  margin-top: 5px;
+}
+.sunday-benefits li.dim {
+  opacity: 0.4;
 }
