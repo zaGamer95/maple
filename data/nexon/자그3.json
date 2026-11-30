@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T01:52:22.200Z",
+  "fetchedAt": "2026-11-30T02:26:22.623Z",
   "character": "자그3",
   "character/stat": {
     "date": null,
@@ -7,11 +7,11 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "78413401"
+        "stat_value": "78954268"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "82540420"
+        "stat_value": "83109754"
       },
       {
         "stat_name": "데미지",
@@ -167,15 +167,15 @@
       },
       {
         "stat_name": "공격력",
-        "stat_value": "6234"
+        "stat_value": "6277"
       },
       {
         "stat_name": "마력",
-        "stat_value": "1540"
+        "stat_value": "1561"
       },
       {
         "stat_name": "전투력",
-        "stat_value": "122771312"
+        "stat_value": "123659077"
       },
       {
         "stat_name": "소환수 지속시간 증가",
