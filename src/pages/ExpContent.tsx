@@ -13,14 +13,18 @@ const data = contentData as unknown as {
   source: string;
   sourceUrl: string;
   epicDungeons: Dungeon[];
+  epicNote: string;
   monsterPark: { extraEntryPoints: number; note: string; regions: { region: string; minLevel: number; exp: number }[] };
   vipSauna: { pointsPerHour: number; levels: { level: number; exp: number }[] };
 };
 
 /** 메이플포인트는 메소로 산다고 본다 (경험치 BM 표와 같은 기준) */
 const WON_PER_POINT = 1450 / 2246;
-const perTril = (points: number, exp: number) =>
-  exp > 0 ? `${Math.round((points * WON_PER_POINT) / (exp / 1e12)).toLocaleString()}원` : '-';
+const perTril = (points: number, exp: number, refundWon = 0) =>
+  exp > 0 ? `${Math.round((points * WON_PER_POINT - refundWon) / (exp / 1e12)).toLocaleString()}원` : '-';
+
+/** 에픽 던전 EXP 보너스 단계마다 세라자르 주화 4개 (개당 4,000만 메소, 메소 1억 = 1450원) */
+const COIN_REFUND_WON = 4 * 0.4 * 1450;
 
 /** 몬스터파크 요일 보너스 (클리어 경험치에 더한다) */
 const MONPARK_DAYS = [
@@ -59,6 +63,9 @@ export default function ExpContent() {
       </p>
 
       <h2>에픽 던전 (주 1회)</h2>
+      <p className="muted small">
+        {data.epicNote}. 1조당 비용은 주화 판매분(단계당 4개 = 1.6억 메소)을 뺀 값이에요.
+      </p>
       <div className="table-wrap">
         <table>
           <thead>
@@ -93,8 +100,8 @@ export default function ExpContent() {
                           +{p2.toLocaleString()} (합계 {(p1 + p2).toLocaleString()}) 포인트
                         </div>
                       </td>
-                      <td className="num">{perTril(p1 - p0, row.exp[1] - row.exp[0])}</td>
-                      <td className="num">{perTril(p2, row.exp[2] - row.exp[1])}</td>
+                      <td className="num">{perTril(p1 - p0, row.exp[1] - row.exp[0], COIN_REFUND_WON)}</td>
+                      <td className="num">{perTril(p2, row.exp[2] - row.exp[1], COIN_REFUND_WON)}</td>
                     </>
                   ) : (
                     <td className="muted" colSpan={5}>
