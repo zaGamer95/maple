@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T05:19:38.450Z",
+  "fetchedAt": "2026-12-10T09:12:11.192Z",
   "character": "자그3",
   "character/stat": {
     "date": null,
@@ -7,23 +7,23 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "95289989"
+        "stat_value": "78851024"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "99260403"
+        "stat_value": "83001077"
       },
       {
         "stat_name": "데미지",
-        "stat_value": "121.00"
+        "stat_value": "91.00"
       },
       {
         "stat_name": "보스 몬스터 데미지",
-        "stat_value": "316.00"
+        "stat_value": "286.00"
       },
       {
         "stat_name": "최종 데미지",
-        "stat_value": "78.44"
+        "stat_value": "76.96"
       },
       {
         "stat_name": "방어율 무시",
@@ -31,11 +31,11 @@
       },
       {
         "stat_name": "크리티컬 확률",
-        "stat_value": "109"
+        "stat_value": "99"
       },
       {
         "stat_name": "크리티컬 데미지",
-        "stat_value": "135.60"
+        "stat_value": "97.60"
       },
       {
         "stat_name": "상태이상 내성",
@@ -47,7 +47,7 @@
       },
       {
         "stat_name": "방어력",
-        "stat_value": "52709"
+        "stat_value": "52444"
       },
       {
         "stat_name": "이동속도",
@@ -71,19 +71,19 @@
       },
       {
         "stat_name": "STR",
-        "stat_value": "8056"
+        "stat_value": "8030"
       },
       {
         "stat_name": "DEX",
-        "stat_value": "56077"
+        "stat_value": "55967"
       },
       {
         "stat_name": "INT",
-        "stat_value": "4797"
+        "stat_value": "4770"
       },
       {
         "stat_name": "LUK",
-        "stat_value": "3921"
+        "stat_value": "3897"
       },
       {
         "stat_name": "HP",
@@ -119,15 +119,15 @@
       },
       {
         "stat_name": "아이템 드롭률",
-        "stat_value": "319"
+        "stat_value": "225"
       },
       {
         "stat_name": "메소 획득량",
-        "stat_value": "251"
+        "stat_value": "143"
       },
       {
         "stat_name": "버프 지속시간",
-        "stat_value": "71"
+        "stat_value": "72"
       },
       {
         "stat_name": "공격 속도",
@@ -159,19 +159,19 @@
       },
       {
         "stat_name": "무기 숙련도",
-        "stat_value": "96"
+        "stat_value": "95"
       },
       {
         "stat_name": "추가 경험치 획득",
-        "stat_value": "746.00"
+        "stat_value": "326.00"
       },
       {
         "stat_name": "공격력",
-        "stat_value": "6372"
+        "stat_value": "6229"
       },
       {
         "stat_name": "마력",
-        "stat_value": "1596"
+        "stat_value": "1525"
       },
       {
         "stat_name": "전투력",
@@ -15350,7 +15350,7 @@
         "ability_value": "일반 몬스터 공격 시 데미지 7% 증가"
       }
     ],
-    "remain_fame": 2338748,
+    "remain_fame": 2359917,
     "preset_no": 3,
     "ability_preset_1": {
       "ability_preset_grade": "레전드리",
@@ -15976,7 +15976,7 @@
       "획득 경험치 10.0% 증가",
       "크리티컬 확률 5% 증가",
       "일반 몬스터 공격 시 데미지 40% 증가",
-      "버프 지속시간 16% 증가"
+      "버프 지속시간 17% 증가"
     ],
     "union_state_stat_preset": [
       {
@@ -16014,7 +16014,7 @@
           "획득 경험치 10.0% 증가",
           "크리티컬 확률 5% 증가",
           "일반 몬스터 공격 시 데미지 40% 증가",
-          "버프 지속시간 16% 증가"
+          "버프 지속시간 17% 증가"
         ]
       },
       {

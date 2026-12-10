@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-09T05:21:11.230Z",
+  "updatedAt": "2026-12-10T09:13:37.597Z",
   "characters": [
     "자그3"
   ],
   "state": {
     "starforce": {
       "firstDate": "2024-10-16",
-      "lastDate": "2026-12-08",
+      "lastDate": "2026-12-09",
       "error": null
     },
     "cube": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-08",
+      "lastDate": "2026-12-09",
       "error": null
     },
     "potential": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-08",
+      "lastDate": "2026-12-09",
       "error": null
     }
   },
