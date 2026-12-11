@@ -89,6 +89,8 @@ export interface PriceQuote {
   price: number;
   /** meso: 세트 전체 메소 가격, won_per_eok: 1억 메소당 원화 */
   unit: 'meso' | 'won_per_eok';
+  /** 경매장 월드 (없으면 엘리시움으로 본다) */
+  world?: string;
 }
 
 export interface Todo {

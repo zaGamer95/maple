@@ -243,5 +243,413 @@
     "date": "2023-07-24",
     "price": 185000000,
     "unit": "meso"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-21",
+    "price": 5930000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-22",
+    "price": 6000000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-23",
+    "price": 6060000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-24",
+    "price": 6050000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-25",
+    "price": 6050000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-26",
+    "price": 5840000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-27",
+    "price": 5930000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-28",
+    "price": 5920000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-29",
+    "price": 6000000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-30",
+    "price": 5850000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-10-31",
+    "price": 5810000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-01",
+    "price": 5800000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-02",
+    "price": 5870000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-03",
+    "price": 5880000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-04",
+    "price": 5900000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-05",
+    "price": 6000000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-06",
+    "price": 5990000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-07",
+    "price": 6020000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-08",
+    "price": 6000000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-09",
+    "price": 5990000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-10",
+    "price": 5960000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-11",
+    "price": 5930000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-13",
+    "price": 6000000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-14",
+    "price": 6060000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-15",
+    "price": 6000000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-16",
+    "price": 5980000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-17",
+    "price": 5960000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-18",
+    "price": 5950000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-19",
+    "price": 5910000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-20",
+    "price": 5900000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-21",
+    "price": 5960000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-22",
+    "price": 5800000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-23",
+    "price": 5800000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-24",
+    "price": 5780000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-25",
+    "price": 5760000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-26",
+    "price": 5770000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-27",
+    "price": 5860000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-28",
+    "price": 5840000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-29",
+    "price": 5760000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-11-30",
+    "price": 5720000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-01",
+    "price": 5720000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-02",
+    "price": 5700000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-03",
+    "price": 5780000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-04",
+    "price": 5710000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-05",
+    "price": 5750000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-06",
+    "price": 5770000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-07",
+    "price": 5720000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-08",
+    "price": 5750000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-09",
+    "price": 5750000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-10",
+    "price": 5800000,
+    "unit": "meso",
+    "world": "스카니아"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-11",
+    "price": 6500000,
+    "unit": "meso",
+    "world": "엘리시움"
   }
 ]

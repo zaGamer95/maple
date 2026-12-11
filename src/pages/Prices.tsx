@@ -3,9 +3,14 @@ import { formatMeso, parseMeso, todayKst } from '../lib/format';
 import { useStore } from '../store';
 import type { PriceQuote } from '../types';
 
+/** 경매장 시세를 보는 월드 (기록에 world 가 없으면 이 월드로 본다) */
+const DEFAULT_WORLD = '엘리시움';
+
 /** 품목 + 세트 수량 = 하나의 시세 줄 */
-const keyOf = (q: Pick<PriceQuote, 'item' | 'bundleSize'>) => `${q.item}|${q.bundleSize}`;
-const labelOf = (q: Pick<PriceQuote, 'item' | 'bundleSize'>) => (q.bundleSize > 1 ? `${q.item} ×${q.bundleSize}` : q.item);
+const worldOf = (q: Pick<PriceQuote, 'world' | 'unit'>) => (q.unit === 'meso' ? (q.world ?? DEFAULT_WORLD) : '');
+const keyOf = (q: Pick<PriceQuote, 'item' | 'bundleSize' | 'world' | 'unit'>) => `${q.item}|${q.bundleSize}|${worldOf(q)}`;
+const labelOf = (q: Pick<PriceQuote, 'item' | 'bundleSize' | 'world' | 'unit'>) =>
+  `${q.bundleSize > 1 ? `${q.item} ×${q.bundleSize}` : q.item}${worldOf(q) && worldOf(q) !== DEFAULT_WORLD ? ` (${worldOf(q)})` : ''}`;
 
 function formatPrice(q: PriceQuote): string {
   return q.unit === 'won_per_eok' ? `${q.price.toLocaleString()}원/억` : formatMeso(q.price);
@@ -31,6 +36,8 @@ export default function Prices() {
       <h1>시세</h1>
       <p className="muted">
         넥슨 Open API 에는 경매장 시세가 없어서, 경매장에서 본 가격을 직접 기록해요. 같은 품목을 날짜별로 쌓으면 추이를 볼 수 있어요.
+        <br />
+        <b>경매장 가격은 엘리시움 기준</b>이에요 (다른 월드 값은 표에 월드를 따로 적어요).
       </p>
       <AddPriceForm names={series.map((s) => s[0])} defaultItem={current?.[0]} />
       <div className="columns">
@@ -77,6 +84,7 @@ function PriceDetail({ quotes }: { quotes: PriceQuote[] }) {
           <tr>
             <th>날짜</th>
             <th className="num">가격</th>
+            <th>월드</th>
             {first.bundleSize > 1 && first.unit === 'meso' && <th className="num">개당</th>}
             <th />
           </tr>
@@ -86,6 +94,7 @@ function PriceDetail({ quotes }: { quotes: PriceQuote[] }) {
             <tr key={`${q.date}-${q.price}`}>
               <td className="mono">{q.date}</td>
               <td className="num">{formatPrice(q)}</td>
+              <td className="muted">{worldOf(q) || '-'}</td>
               {first.bundleSize > 1 && first.unit === 'meso' && <td className="num">{formatMeso(q.price / q.bundleSize)}</td>}
               <td>
                 <button
@@ -182,7 +191,7 @@ function AddPriceForm({ names, defaultItem }: { names: PriceQuote[]; defaultItem
       onSubmit={(e) => {
         e.preventDefault();
         if (!valid) return;
-        addPrice({ item: item.trim(), bundleSize: Number(bundle), date, price: value!, unit });
+        addPrice({ item: item.trim(), bundleSize: Number(bundle), date, price: value!, unit, ...(unit === 'meso' ? { world: DEFAULT_WORLD } : {}) });
         setPrice('');
       }}
     >
