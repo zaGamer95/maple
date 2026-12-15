@@ -651,5 +651,21 @@
     "price": 6500000,
     "unit": "meso",
     "world": "엘리시움"
+  },
+  {
+    "item": "솔 에르다 조각",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 5699998,
+    "unit": "meso",
+    "world": "엘리시움"
+  },
+  {
+    "item": "잠재능력 전승 스크롤",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 4355555555,
+    "unit": "meso",
+    "world": "엘리시움"
   }
 ]
