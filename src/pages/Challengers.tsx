@@ -20,10 +20,9 @@ export default function Challengers() {
   const started = dDay <= 0;
   const prev = season.pastSeasons[0];
   const prevWeeks = prev ? Math.round(daysBetween(prev.start, prev.end) / 7) : null;
-  const expectedEnd =
-    prevWeeks != null
-      ? new Date(Date.parse(season.expectedStart) + prevWeeks * 7 * 86_400_000).toISOString().slice(0, 10)
-      : null;
+  const end: string | null = season.end ?? null;
+  const weeks = end ? Math.round(daysBetween(season.expectedStart, end) / 7) : null;
+  const left = end ? daysBetween(today, end) : null;
   const doneCount = todos.filter((t) => t.done).length;
 
   return (
@@ -37,10 +36,12 @@ export default function Challengers() {
       <div className="card sunday-hero">
         <div className="sunday-hero-head">
           <div>
-            <div className="stat-label">{started ? '시즌 진행 중' : '오픈까지 (예상)'}</div>
+            <div className="stat-label">{started ? '시즌 진행 중' : season.seasonConfirmed ? '오픈까지' : '오픈까지 (예상)'}</div>
             <div className="sunday-hero-date">
               {started ? `${-dDay + 1}일째` : `D-${dDay}`}
-              <span className="badge sell">{dot(season.expectedStart)} (목) 예상</span>
+              <span className="badge sell">
+                {dot(season.expectedStart)} (목){season.seasonConfirmed ? ' 오픈' : ' 예상'}
+              </span>
             </div>
             <div className="stat-sub">{season.expectedStartNote}</div>
           </div>
@@ -71,11 +72,31 @@ export default function Challengers() {
             sub={`${dot(prev.start)} ~ ${dot(prev.end)}`}
           />
         )}
-        {expectedEnd && (
-          <Stat label="같은 길이라면 종료" value={dot(expectedEnd).slice(5)} sub={`${expectedEnd.slice(0, 4)}년 · 시즌${prev.season} 기준 추정`} />
+        {end && (
+          <Stat
+            label="시즌 종료"
+            value={left != null && left > 0 ? `D-${left}` : '종료'}
+            sub={`${dot(end)} 점검 전 · 총 ${weeks}주`}
+          />
         )}
         <Stat label="시즌 기록" value={`${logs.length}건`} sub={logs[0] ? `마지막 ${dot(logs[0].date ?? '')}` : '시즌 시작 후 기록'} />
       </div>
+
+      {season.highlights?.length > 0 && (
+        <div className="card">
+          <h2 className="small-head">
+            시즌{season.season} 주요 사항{' '}
+            <a href={season.noticeUrl} target="_blank" rel="noreferrer" className="small">
+              테스트월드 패치노트 ↗
+            </a>
+          </h2>
+          <ul className="chal-notes">
+            {season.highlights.map((h) => (
+              <li key={h}>{h}</li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       <div className="columns">
         <div className="card">
