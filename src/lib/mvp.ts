@@ -50,8 +50,8 @@ export interface MvpSettings {
 
 export const DEFAULT_SETTINGS: MvpSettings = {
   target: 227_610,
-  wonPerEok: 1450,
-  mesoMarket: 2246,
+  wonPerEok: 1600,
+  mesoMarket: 2300,
   auctionFee: 0.03,
   cashoutFee: 0,
   effortPerListing: 300,
@@ -62,7 +62,7 @@ export const DEFAULT_SETTINGS: MvpSettings = {
 
 /** 캐시 가격은 maple-mvp.com 계산기와 커뮤니티 글 기준. 캐시샵에서 한 번 확인하고 쓴다 */
 export const DEFAULT_ITEMS: MvpItem[] = [
-  { id: 'karma', name: '플래티넘 카르마의 가위', cash: 5900, price: null, maxQty: null, hours: null, creditShop: true },
+  { id: 'karma', name: '플래티넘 카르마의 가위', cash: 5900, price: 2.655, maxQty: null, hours: null, creditShop: true },
   {
     id: 'karma-mileage',
     name: '플래티넘 카르마의 가위 (구 마일리지 1770 사용)',
@@ -81,7 +81,7 @@ export const DEFAULT_ITEMS: MvpItem[] = [
     id: 'royal45',
     name: '메이플 로얄 스타일 45개',
     cash: 99000,
-    price: null,
+    price: 39,
     maxQty: null,
     hours: null, creditShop: true,
     note: '캐시 가격은 1개 2,200 × 45 로 가정. 캐시샵 가격과 다르면 고쳐 쓴다',
@@ -89,8 +89,8 @@ export const DEFAULT_ITEMS: MvpItem[] = [
   { id: 'hair', name: '프리미엄 헤어 쿠폰', cash: 5500, price: null, maxQty: null, hours: null, creditShop: true },
   { id: 'face', name: '프리미엄 성형 쿠폰', cash: 3500, price: null, maxQty: null, hours: null, creditShop: true },
   { id: 'luna', name: '루나 크리스탈', cash: 3900, price: null, maxQty: null, hours: null, creditShop: true },
-  { id: 'additional', name: '추가옵션 전승 스크롤', cash: 49000, price: null, maxQty: null, hours: null },
-  { id: 'potential', name: '잠재능력 전승 스크롤', cash: 99000, price: null, maxQty: null, hours: null },
+  { id: 'additional', name: '추가옵션 전승 스크롤', cash: 49000, price: 21.15, maxQty: null, hours: null },
+  { id: 'potential', name: '잠재능력 전승 스크롤', cash: 99000, price: 43.5555, maxQty: null, hours: null },
   { id: 'balancedye', name: '밸런스 믹스 염색 쿠폰', cash: 24000, price: null, maxQty: null, hours: null, creditShop: true },
   { id: 'customlens', name: '커스텀 믹스 컬러렌즈', cash: 24000, price: null, maxQty: null, hours: null, creditShop: true },
 ];

@@ -667,5 +667,67 @@
     "price": 4355555555,
     "unit": "meso",
     "world": "엘리시움"
+  },
+  {
+    "item": "물통",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 1600,
+    "unit": "won_per_eok"
+  },
+  {
+    "item": "메소 마켓",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 2300,
+    "unit": "won_per_eok"
+  },
+  {
+    "item": "로얄 스타일",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 86666667,
+    "unit": "meso",
+    "world": "엘리시움"
+  },
+  {
+    "item": "프리미엄 마스터피스",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 69999999,
+    "unit": "meso",
+    "world": "엘리시움"
+  },
+  {
+    "item": "하이퍼 확성기",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 36538462,
+    "unit": "meso",
+    "world": "엘리시움"
+  },
+  {
+    "item": "코어 젬스톤",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 80000,
+    "unit": "meso",
+    "world": "엘리시움"
+  },
+  {
+    "item": "추가옵션 전승 스크롤",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 2115000000,
+    "unit": "meso",
+    "world": "엘리시움"
+  },
+  {
+    "item": "플래티넘 카르마의 가위",
+    "bundleSize": 1,
+    "date": "2026-12-15",
+    "price": 265500000,
+    "unit": "meso",
+    "world": "엘리시움"
   }
 ]
