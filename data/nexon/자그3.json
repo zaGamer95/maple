@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T15:16:26.413Z",
+  "fetchedAt": "2026-12-16T09:25:42.221Z",
   "character": "자그3",
   "character/stat": {
     "date": null,
@@ -7,15 +7,15 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "147492536"
+        "stat_value": "162697953"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "155255300"
+        "stat_value": "171261001"
       },
       {
         "stat_name": "데미지",
-        "stat_value": "94.00"
+        "stat_value": "114.00"
       },
       {
         "stat_name": "보스 몬스터 데미지",
@@ -35,7 +35,7 @@
       },
       {
         "stat_name": "크리티컬 데미지",
-        "stat_value": "108.60"
+        "stat_value": "125.60"
       },
       {
         "stat_name": "상태이상 내성",
@@ -7950,10 +7950,10 @@
         "item_equipment_part": "펜던트",
         "item_equipment_slot": "펜던트",
         "item_name": "정령의 펜던트",
-        "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOAJFPE",
+        "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOAJENF",
         "item_description": "착용 시 30%의 추가 경험치 효과를 얻습니다.",
         "item_shape_name": "정령의 펜던트",
-        "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOAJFPE",
+        "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOAJENF",
         "item_gender": null,
         "item_total_option": {
           "str": "0",
@@ -8079,7 +8079,7 @@
           "jump": "0"
         },
         "special_ring_level": 0,
-        "date_expire": "2026-12-17T14:04+09:00",
+        "date_expire": "2027-01-15T10:26+09:00",
         "freestyle_flag": "0"
       },
       {
@@ -15290,7 +15290,7 @@
         "symbol_drop_rate": "13%",
         "symbol_meso_rate": "13%",
         "symbol_exp_rate": "42%",
-        "symbol_growth_count": 1316,
+        "symbol_growth_count": 1336,
         "symbol_require_growth_count": 909
       }
     ]
@@ -15636,7 +15636,7 @@
         "ability_value": "버프 스킬의 지속 시간 38% 증가"
       }
     ],
-    "remain_fame": 2423517,
+    "remain_fame": 2439657,
     "preset_no": 2,
     "ability_preset_1": {
       "ability_preset_grade": "레전드리",
