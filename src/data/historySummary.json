@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-16T09:27:19.779Z",
+  "updatedAt": "2026-12-17T01:42:18.330Z",
   "characters": [
     "자그3"
   ],
   "state": {
     "starforce": {
       "firstDate": "2024-10-16",
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "error": null
     },
     "cube": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "error": null
     },
     "potential": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "error": null
     }
   },
@@ -552,16 +552,16 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 377,
+        "uses": 379,
         "gradeUps": 0,
         "byKind": {
-          "카르마 블랙 큐브": 158,
+          "카르마 블랙 큐브": 160,
           "카르마 화이트 에디셔널 큐브": 87,
           "메멘토 골드 큐브 (200제)": 79,
           "대적자의 화이트 에디셔널 큐브": 48,
           "대적자의 블랙 큐브": 5
         },
-        "last": "2026-12-11T15:58:29.198+09:00"
+        "last": "2026-12-16T10:27:37.601+09:00"
       },
       "potential": {
         "uses": 1,
