@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-18T00:12:05.576Z",
+  "fetchedAt": "2026-12-18T14:47:40.914Z",
   "union": {
-    "level": 10056,
+    "level": 10057,
     "grade": "그랜드 마스터 유니온 5",
     "champions": [
       {
@@ -2111,8 +2111,8 @@
       "world": "엘리시움",
       "job": "비숍",
       "level": 279,
-      "expRate": 68.984,
-      "exp": 11490892777043,
+      "expRate": 69.669,
+      "exp": 11604894815904,
       "guild": "MoonStone",
       "createdAt": "2022-01-30",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/GGKNBHEAFBNFGFMOJANLHLBPKCHAPAKJJAHHAOFIJOAAICPCNGDMNMIIAMAPEBAKBEOMLDOHAAGIBLEIKHOCPKBAHNKIFCHBFPEELPAIOOBMMCLFHAPPLJDOHLAENOGOCKPENOJHDOBEIEDBICFDJFGPAOGLPGKLDBNEOIOGOCMKPAMBABACIFADEMAJMJFKLFDNFJMOAACGHFDKCHFLFLBFEBMMKMIAFCFNJKEDMCAGJHCFIDFLGNFFOCGKCOPDMJGEBNMOIBHPLDPBFHMEDJKJHEKLOGLEDLBMAKDEPOCDFMHOIFLKNFBCBKHMHMDKILCIKLNKBJCGCGOAODILJDMBHLFIHNCAKHLJKENLDJNOGKGCJGCMNOGAANLCNDANGBINFECNDMNAEPHLFABDGEFPJFAFBDHEKPBEKHKHCLCKHEOFAJEIHGKLBHCPGDBMDHJPLDOMDKACFKJAOHABJBKPAMDJLBHIHFENEGIFHCAMNAMLKDFEDEBGPMHHBFIKHEGDILLBMDANMCGDAKFOGHIJJNIJPMJPFNAAALPHHIHPKJHPLLEFCNLDJLDNJBCPNAIHECNEMOFJFKHFBLEGDCHGIEEAADDGIPBOHDJAHGGMANKEKMDJLPBLNGHCFIIFHEJNCMHLAPEOPGKOIKNKOJIOOJOFCJOPGCOBIKHOONNMBBHBOCHBIOCNNEMJMANCADHPEOAEOMNBCGABGODBPELEEFNOKCNCAMELBHJDGJINFHGLDLMKMAMBKJFHEPKMGCNBNGHLCHPJHBMPGAALEILJGKAFEGKFJOOKLOJPNDGPOCCFOMPDJIOLFJGLHIIGBMIENBODBLPILPEHFILJJOCFPINBEDIAPNJDHPKHPIMOPDJCJLINENCHAKAGBOBNFEJAACAHBGAPPLHMMGMOFKNDHLECGKIEFLKHACGEIGHMLANADNGOBEALDCOPDNDPANFJOMBBABLJBGDKEAIGNLEDJKJFJMACAAFKLKFNLNEGEBBMPLNFHGGDNNDFEAFD?wmotion=W00",
@@ -3093,8 +3093,8 @@
       "world": "엘리시움",
       "job": "보우마스터",
       "level": 268,
-      "expRate": 55.761,
-      "exp": 1346020760486,
+      "expRate": 57.616,
+      "exp": 1390806341097,
       "guild": "으악",
       "createdAt": "2024-12-19",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/ICHDJHBDMDGFBCLMFAGOOKEGJBBEMDLGGOBJKGDHKFMHFNKKPBMFGIHAKKIMPDLAAFLOOAEHKPBNCMDANDBEGALHHACKHAPHOBPMJNGNCOEPHPAHLGOJFPOPCFGLGNFFEOIIFCGBFHLGNBEJEAIHHHKDNINCPBGGDEDAANAGKJACNECBOABKINDDHMOELLADNFMBFHMDBFEKPHNKMKKFLECCPJOADJOADELBCEMPDMJGKHOGMPCIECAGBJOOHEDNPPABDFDNAGHCPAMANNOLKILDJCNFIBIGPINDDAEFBEIMHHLJGODLHCOIJJCNCAFFPMFDMCDGJDNAPIGEJFLPHDCJJBOEGLEAGODMMFLLDODFKLDLIILNIKBBJEILBFPBAMAFCFMJIANEKMCPPHMFKABHONAMCFFEJLKKDIMGCCJFJCPCIFBBDBJOBOAOCILPGPCHINPADPIEHCLMJGDNLAIGMMAGLIPFEHAAMOOLHAENILJKAFJBOCLOFAABMFHNBPCIHNDJILGPHGGNKGIKPMPIDKEBPNMFMAJHPFPCBICKCAAMDOEAEIMEOLOHNEHDBIKDLHKKNOKILEMPGNIJCEMNOILDACEFHPKHBDDJJOJPOIJNPAGKLFCLGJMDILMNHGEBAPGBLLKJNBPBNKCAFPMFEAHLOHIHMKANFMKGNCDPLFELGKKELEHIGMHJKDBHKGNGJMDOLMEJGNEMPNANKPOJBOFCMGNALDDMGECFHHGKOJIEOBDELICKMONGPDONPLNDOOKJMKPDPCPPHHPKENLGJIMLJGIMKJGMOAKCLCPBHPPFBEDHCBGBOFPDAEOCGGCBJMPEFMBKOEMGAFMJGHJOELFEBFODLEINPEOKLPLLPGJHMPCGLFGJNGMBONJCEJGNIOFPPBALBKLJFIDKIKNCJLOLAHGKAIJNGIMGKLDNHNLOJFIBOJHAAKCBCDPKOODBICPJONHCKDCHIIBKBLMMACJILBOPIKMDAACLJJEEDMHKMBNEHECIPJPILEAK?wmotion=W00",
@@ -10549,57 +10549,57 @@
       "name": "자그브레이커",
       "world": "엘리시움",
       "job": "윈드브레이커",
-      "level": 223,
-      "expRate": 84.436,
-      "exp": 23441657055,
+      "level": 224,
+      "expRate": 10.966,
+      "exp": 3257502588,
       "guild": null,
       "createdAt": "2023-06-19",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/GGLCLLBLPAOHLCAGGKPJOAAFIFEHCEGMBEFPIPNPMMJODHNIJKHFFBIHCEGBMJCEMNFGOHEPFDMCCKKGNOIAABHDIILMOOOPDBOKOLNICKDFJGFONHPEIBGPLMPLMPPLLOICLGEFILKHBONBGPBONFKOEKKBOFOFNBPADIEMKKEIHMEDLFCHNBAAALOGHAACDKEDINAAPEHPHHDLCEGENPKPOOPDLMEHIKJCABGHKICCDDCGBLPKLFFEKMGIMNFPHKKHLIJKKCIKKOBEALDBIDDGHAIIFPCJICEJMBPCJCADDIOIDHNJGMOPMHMINNOPGEMEKDOHDEDFKONKFJIAIHHDOPDOAIIKPCCIHHLKLDGDCBFMMBOJHBMPCLLHKJKNJOCEEJPHEBPKKOOOOGKOPPGCALBHCGEBLIBHJNHJPIKKNIBEDDFCLGBEJDOFPAHMKAOMJIGMONJLMJEBBKJCGAFOLCNCAJFAMEHBJAPCPNFFCEABBNIEBLADHBFBPLLDNGDJLMDGALHLCIDOBJNFLABCOJGPAAOIBAJOLIPCMPCACKFNJCJCMMPEOCAAGDLDMKBCMMAFADNDIJIIHFCDOPEDIHILGKDKMJOPHPLGPPHEMNGLAJCOJCGFKGHFEKKKDELBGEAIDKMFEBHHEMGIIHBEGFFKLIOKOLCDDHEHPMLPCIAKIKBAAEGEHBDAOOPNHHGEKFGEHMMGNELIIDBBDKAAHMIMLIJPDEDADLHODELBGOMMPNHBJLCLFGPHJPFDHFJPJNPKHNPKMPMCMGBCDNHIPLNKDOKCDKCFPHCJDOLBGECLPEKLGIILBGKJLJJDPOOFJCANAPOACGEPLBLAOIKKJIJMCMAOICJCDAHLMLNJLLEALGHBCGKOFDAMFIINNHHOCDCNADMMOKGGGJPOPDKCHIOCOMFLBJCKIEBOCPEECEMIAOMAENMEIFDGNHENLMOCJLLBGOGPMBFKFMLNJFMHCJGAALBHDOBACDKGPCMLJBBGNJACLFGGLAMDIIKM?wmotion=W00",
-      "combatPower": 369927,
+      "combatPower": 441287,
       "stat": {
-        "최소 스탯공격력": "678888",
-        "최대 스탯공격력": "798690",
+        "최소 스탯공격력": "680059",
+        "최대 스탯공격력": "800068",
         "데미지": "92.00",
-        "보스 몬스터 데미지": "107.00",
+        "보스 몬스터 데미지": "147.00",
         "최종 데미지": "63.86",
-        "방어율 무시": "79.26",
-        "크리티컬 확률": "75",
+        "방어율 무시": "87.56",
+        "크리티컬 확률": "80",
         "크리티컬 데미지": "57.00",
         "상태이상 내성": "51",
         "스탠스": "100",
-        "방어력": "10191",
+        "방어력": "10195",
         "이동속도": "170",
         "점프력": "123",
         "스타포스": "65",
         "아케인포스": "245",
         "어센틱포스": "0",
         "STR": "1961",
-        "DEX": "5875",
+        "DEX": "5886",
         "INT": "1645",
         "LUK": "1595",
-        "HP": "29044",
-        "MP": "15978",
+        "HP": "41308",
+        "MP": "27101",
         "AP 배분 STR": "4",
-        "AP 배분 DEX": "1133",
+        "AP 배분 DEX": "1138",
         "AP 배분 INT": "4",
         "AP 배분 LUK": "4",
         "AP 배분 HP": "0",
         "AP 배분 MP": "0",
         "아이템 드롭률": "12",
         "메소 획득량": "17",
-        "버프 지속시간": "62",
+        "버프 지속시간": "57",
         "공격 속도": "8",
-        "일반 몬스터 데미지": "72.00",
+        "일반 몬스터 데미지": "32.00",
         "재사용 대기시간 감소 (초)": "0",
         "재사용 대기시간 감소 (%)": "6",
         "재사용 대기시간 미적용": "3",
         "속성 내성 무시": "0.00",
         "상태이상 추가 데미지": "8.00",
         "무기 숙련도": "85",
-        "추가 경험치 획득": "51.00",
+        "추가 경험치 획득": "41.00",
         "공격력": "767",
         "마력": "319",
-        "전투력": "369927",
+        "전투력": "441287",
         "소환수 지속시간 증가": "12"
       },
       "equipment": [
@@ -13848,8 +13848,8 @@
       "world": "엘리시움",
       "job": "레테",
       "level": 286,
-      "expRate": 34.94,
-      "exp": 38246849617681,
+      "expRate": 35.1,
+      "exp": 38421351923611,
       "guild": "MoonStone",
       "createdAt": "2026-06-18",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/OJJEDAACOIHKIDGNPIDMPOIHGFDPGMIJEIALHJFPCPKPIEHKIBECMBLFFAIDFHHHIAICGEMPBIFOCIAMPMGEOLLPMEMENHFBKMKMCCAEDGHLECHEENMDGFILBJFNEOLKDPJDAKODILNLDNMAAGAEOFBDGIGPNHICEDLCLHOAMAELJKJCDMENACFEEPBHAENNADMLDJBPCPHEKPIMACLEKNPAMHIDGKLMBEJFNONAGMBKNLLIIEPBCPGHFKMBNCPNPHJMLKEFDDMPFFKCJLIEDKFNENKHCHJEJCDJNCIBJELPKAPEOCBOKKBGEBEDIOKLDBHHLFMIJFAOLAOANMKLPCBDAJELMLAKPLKLHLDHMBNINMLFFFKDNBAHDPMLKGNEMDBBEAFNJMIKEHHHALHGAOHGJDCGJILPEFLHKHBCNLOECEMPADCKFCHEMAFPMDNMCNKGGPMEGHKEDJLBCMPPGMDINIAJPFMGOHKJNHNJMDMNENKAOHAIEDBPBKNODPKJIFACMDEOBACHKLNGHFNOKPBCDIFHDINGAIGHPDFCIIMLLIHDKCDPDBMAIGNDLHEMEIEDMHKJHBJEOINJAAPELNMOHCGEBGGNOBMIHACJDPHHBIPIAJBLPNBILPAMKNEHBDIHKOCOLHEHPHKGIAJAGCBBDKNKEHBEDKHCPFENBMOENFFPJJEBGOPLNOHLCFHKAMOBEBGIHKCBJPMCCIHENIGBCAJIMNGAFCIJHPPMIAFLEDKGNFFCJGBKPBMJOHIIHKOIJNBDBKDJMHFMCGJPANMJMIPIDIPMDJHHEMPEFGPOOCPDGADJALDCICNPNMBHJMNFJCHJOANMFMMAHFBMMGJNIGNJMHLBCNNCKLMJFMGCBIHMPDEDDAKGHPANEKGAOALDGPHIGBADNDPFAHDKFAKJNMKOMMDIONAAIJLAKIIGEOJLLOILBKILLAIFCFNOBBBILDMLHPCJOPMDADFNAJLNJPLCGOFHAHHBOGOOGDKJKHLPGIMIFHMAFEHOGKHC?wmotion=W00",
@@ -16793,35 +16793,35 @@
       "world": "엘리시움",
       "job": "메카닉",
       "level": 250,
-      "expRate": 15.233,
-      "exp": 67397437036,
-      "guild": "니가정해",
+      "expRate": 39.98,
+      "exp": 74594750466,
+      "guild": null,
       "createdAt": "2020-06-28",
-      "image": "https://open.api.nexon.com/static/maplestory/character/look/NMIDKANNCFADDIMNPOKHAPDIKLPHLEHGFMJKEOONLADDGEBEENOOJLCHABEPMCOJIHBBGNBMCCNPAFGDPGKBJKAFAPMPAHHJLNBOFLNIFGGJNBFJKOOAFEJLFMGKLLGPLLMDMCMADAPIBANKCOFJMMNDOCKAPAEMEINFGIHHPOIFCHHDOMNPPCBODFMBAHEEDOHKMDEPHPHPHBOJEDADFPFOOKGDBAMNIFOEAOEJFAPKFOIALBAJFBPPHKCEAANI?wmotion=W00",
-      "combatPower": 137761,
+      "image": "https://open.api.nexon.com/static/maplestory/character/look/JMCBJGKAELOJCLENKFOMAMENKNGCAHHHKNMPIECGALHGCLKIGGHHCHPAEICPOLOFOKNFPILDMBMAFNCFKCGLPJHHNDPEGEJKGMPHLNPAFBAHDLLAGJJIABBAGLHFHLEGCPHACLIBEJNINKDNJEAHPKIIFNPCPPPOPPKCGJGPHGCIEHBIKHIAOLKNFPGGCDELBBCJNEBGGIEELLOHKAJNLIFCBENHOCOCJLJLGHBPDJIHCMACEGICJHLJCBCDKCGOCHEKGKLBMCDANCKOMEDMECOANGBNNLLEJBGNFAIMACKMLBEKFNDNANBPBBBHAAKNHMECDCMPGOIINEGCAIDIPLCAADDPJADKPJPDJIMKJJLEPPJEAMGBMLDGPIJDCGPILANJFOKHIOFNEHBMOJCAKPBLONAIOLGOGCOMBHEJJGFOIMMHOGOJFGKFDNOHBLFALBEKPDEBKMCMDKCAPHPDKPFHGJMKBJHAMMGKKOODIBFAGMIIHDKJDHIAKNNHMMGCNCFOMLJNKHCJDMGAPJPDDLDCKPCEHHCJIBJFEEMDJIAAMOAJKHPKJHJJIKCGLDEPHEBGICILNCJEBLDLHLKIIKIDPDCJEOAIPFGALPPJBDMHLKDKKDFBGDKGBHJDJCPJOJDJANEIJHNJFJHCMBBDAFMHKOALDKEGBJPDGOKJFHBEBLBPIKHDKCMLADPFJDCFFOJDPFFCDIPOPPNGNAMMOJHIEAJCIFKOIJLEGGEOAJEHPKCLMPKFCPIFNCLCEBHBNLBHAOFGEMMEHNECEAMPCHIABGPPJPACAIBGAAGHLKOGKHJNMAHGJPLGEDDBHLMCIEEHOMOOBHBJJEINGEBHHKGDHABBJCAKFLDHPKOCMPJOFDENAJHDLHAFEIGFNGEPJBCDLMNNPCKAKFPIJJBJNIMLDLCCMBLOIMJEBKAGKIPDLFPDJBICGFKJDHLKOABBEHEAENKENLMFCBCPPDFDBHIONJGKEFLNGKEDMCGDHAHFMNIBGBMDHGEIHLDAJJAO?wmotion=W00",
+      "combatPower": 879342,
       "stat": {
-        "최소 스탯공격력": "150021",
-        "최대 스탯공격력": "176494",
-        "데미지": "78.00",
-        "보스 몬스터 데미지": "61.00",
-        "최종 데미지": "42.00",
-        "방어율 무시": "79.32",
-        "크리티컬 확률": "69",
-        "크리티컬 데미지": "35.00",
-        "상태이상 내성": "49",
-        "스탠스": "0",
-        "방어력": "6526",
-        "이동속도": "160",
+        "최소 스탯공격력": "861569",
+        "최대 스탯공격력": "1013609",
+        "데미지": "88.00",
+        "보스 몬스터 데미지": "116.00",
+        "최종 데미지": "58.00",
+        "방어율 무시": "77.36",
+        "크리티컬 확률": "111",
+        "크리티컬 데미지": "47.00",
+        "상태이상 내성": "51",
+        "스탠스": "100",
+        "방어력": "13125",
+        "이동속도": "169",
         "점프력": "123",
-        "스타포스": "62",
-        "아케인포스": "0",
+        "스타포스": "43",
+        "아케인포스": "320",
         "어센틱포스": "0",
-        "STR": "988",
-        "DEX": "2959",
-        "INT": "850",
-        "LUK": "740",
-        "HP": "30332",
-        "MP": "12164",
+        "STR": "2104",
+        "DEX": "5922",
+        "INT": "1668",
+        "LUK": "1456",
+        "HP": "61973",
+        "MP": "28885",
         "AP 배분 STR": "4",
         "AP 배분 DEX": "1268",
         "AP 배분 INT": "4",
@@ -16829,8 +16829,8 @@
         "AP 배분 HP": "0",
         "AP 배분 MP": "0",
         "아이템 드롭률": "12",
-        "메소 획득량": "21",
-        "버프 지속시간": "59",
+        "메소 획득량": "22",
+        "버프 지속시간": "57",
         "공격 속도": "5",
         "일반 몬스터 데미지": "10.00",
         "재사용 대기시간 감소 (초)": "0",
@@ -16840,10 +16840,10 @@
         "상태이상 추가 데미지": "0.00",
         "무기 숙련도": "85",
         "추가 경험치 획득": "29.00",
-        "공격력": "363",
-        "마력": "188",
-        "전투력": "137761",
-        "소환수 지속시간 증가": "10"
+        "공격력": "882",
+        "마력": "456",
+        "전투력": "879342",
+        "소환수 지속시간 증가": "12"
       },
       "equipment": [
         {
@@ -16881,61 +16881,112 @@
           "additional": []
         },
         {
-          "slot": "눈장식",
-          "part": "눈장식",
-          "name": "페어리 마크",
-          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPAJFLF",
+          "slot": "얼굴장식",
+          "part": "얼굴장식",
+          "name": "응축된 힘의 결정석",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPDJDJJ",
           "shapeName": null,
           "shapeIcon": null,
           "total": {
-            "str": 1,
-            "dex": 1,
-            "int": 1,
-            "luk": 1,
-            "max_hp": 30,
-            "max_mp": 30
+            "str": 39,
+            "dex": 30,
+            "int": 30,
+            "luk": 85,
+            "max_hp": 1320,
+            "attack_power": 5,
+            "magic_power": 5,
+            "armor": 170,
+            "all_stat": 5
           },
-          "flame": {},
+          "flame": {
+            "str": 9,
+            "luk": 45,
+            "max_hp": 1320,
+            "all_stat": 5
+          },
+          "starforce": 10,
+          "scrollUpgrade": 5,
+          "potentialGrade": "레어",
+          "potential": [
+            "DEX +3%",
+            "최대 MP +55"
+          ],
+          "additionalGrade": "레어",
+          "additional": [
+            "공격력 +10",
+            "방어력 +55"
+          ]
+        },
+        {
+          "slot": "눈장식",
+          "part": "눈장식",
+          "name": "아쿠아틱 레터 눈장식",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPAJFNA",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 18,
+            "dex": 18,
+            "int": 36,
+            "luk": 6,
+            "attack_power": 1,
+            "magic_power": 1,
+            "armor": 100,
+            "jump": 5,
+            "all_stat": 4
+          },
+          "flame": {
+            "str": 12,
+            "dex": 12,
+            "int": 30,
+            "jump": 5,
+            "all_stat": 4
+          },
           "starforce": 0,
           "scrollUpgrade": 0,
-          "potentialGrade": null,
-          "potential": [],
+          "potentialGrade": "레어",
+          "potential": [
+            "4초 당 20의 HP 회복",
+            "최대 MP +50",
+            "방어력 +50"
+          ],
           "additionalGrade": null,
           "additional": []
         },
         {
           "slot": "귀고리",
           "part": "귀고리",
-          "name": "장미꽃 귀고리",
-          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPBJHPG",
+          "name": "에스텔라 이어링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPBJENB",
           "shapeName": null,
           "shapeIcon": null,
           "total": {
-            "str": 15,
-            "dex": 10,
-            "int": 15,
-            "luk": 10,
-            "armor": 6,
-            "equipment_level_decrease": 10
+            "str": 27,
+            "dex": 22,
+            "int": 27,
+            "luk": 22,
+            "max_hp": 300,
+            "max_mp": 300,
+            "attack_power": 2,
+            "magic_power": 2,
+            "armor": 100,
+            "speed": 3,
+            "all_stat": 5
           },
           "flame": {
-            "int": 5,
-            "equipment_level_decrease": 10
+            "str": 20,
+            "dex": 15,
+            "int": 20,
+            "luk": 15,
+            "speed": 3,
+            "all_stat": 5
           },
-          "starforce": 5,
-          "scrollUpgrade": 5,
-          "potentialGrade": "에픽",
-          "potential": [
-            "DEX +6%",
-            "INT +10",
-            "방어력 +6%"
-          ],
-          "additionalGrade": "레어",
-          "additional": [
-            "최대 MP +50",
-            "LUK +5",
-            "점프력 +3"
-          ]
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": null,
+          "potential": [],
+          "additionalGrade": null,
+          "additional": []
         },
         {
           "slot": "상의",
@@ -16975,96 +17026,117 @@
         {
           "slot": "신발",
           "part": "신발",
-          "name": "네크로 스키퍼슈즈",
-          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPFJOLH",
+          "name": "아케인셰이드 파이렛슈즈",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPFIGID",
           "shapeName": null,
           "shapeIcon": null,
           "total": {
-            "str": 35,
-            "dex": 94,
-            "max_hp": 1860,
-            "attack_power": 1,
-            "armor": 188,
-            "speed": 12,
-            "jump": 17,
-            "all_stat": 5
+            "str": 84,
+            "dex": 64,
+            "int": 24,
+            "max_hp": 3000,
+            "attack_power": 9,
+            "armor": 294,
+            "speed": 10,
+            "jump": 7
           },
           "flame": {
-            "dex": 35,
-            "max_hp": 1440,
-            "jump": 5,
-            "all_stat": 5
+            "str": 44,
+            "dex": 24,
+            "int": 24,
+            "max_hp": 3000,
+            "armor": 44
           },
-          "starforce": 12,
-          "scrollUpgrade": 6,
-          "potentialGrade": null,
-          "potential": [],
-          "additionalGrade": null,
-          "additional": []
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": "레어",
+          "potential": [
+            "방어력 +120",
+            "점프력 +4",
+            "점프력 +4"
+          ],
+          "additionalGrade": "레어",
+          "additional": [
+            "공격력 +10",
+            "방어력 +60",
+            "최대 HP +60"
+          ]
         },
         {
           "slot": "장갑",
           "part": "장갑",
-          "name": "엘리넬의 팔찌",
-          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPKJCNC",
+          "name": "아케인셰이드 파이렛글러브",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPKJBHI",
           "shapeName": null,
           "shapeIcon": null,
           "total": {
-            "str": 6,
-            "dex": 3,
-            "int": 3,
-            "attack_power": 7,
-            "magic_power": 1,
-            "armor": 11
+            "str": 125,
+            "dex": 40,
+            "int": 30,
+            "attack_power": 15,
+            "armor": 250,
+            "all_stat": 5
           },
           "flame": {
-            "str": 6,
-            "dex": 3,
-            "int": 3,
-            "armor": 6
+            "str": 85,
+            "int": 30,
+            "attack_power": 6,
+            "all_stat": 5
           },
           "starforce": 0,
-          "scrollUpgrade": 3,
-          "potentialGrade": null,
-          "potential": [],
-          "additionalGrade": null,
-          "additional": []
+          "scrollUpgrade": 0,
+          "potentialGrade": "에픽",
+          "potential": [
+            "몬스터 처치 시 15% 확률로 95의 MP 회복",
+            "INT +3%",
+            "올스탯 +5"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "공격력 +11",
+            "방어력 +2%",
+            "LUK +10"
+          ]
         },
         {
           "slot": "망토",
           "part": "망토",
-          "name": "블랙 케이프",
-          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOCJAHI",
+          "name": "아케인셰이드 파이렛케이프",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOCJOKF",
           "shapeName": null,
           "shapeIcon": null,
           "total": {
-            "str": 23,
-            "dex": 44,
-            "int": 41,
-            "luk": 23,
-            "max_hp": 345,
-            "attack_power": 8,
-            "magic_power": 8,
-            "armor": 297,
-            "speed": 12,
-            "jump": 8,
-            "all_stat": 3
+            "str": 77,
+            "dex": 35,
+            "int": 59,
+            "luk": 53,
+            "attack_power": 6,
+            "magic_power": 6,
+            "armor": 450,
+            "jump": 5,
+            "equipment_level_decrease": 30
           },
           "flame": {
-            "int": 18,
-            "speed": 3,
-            "jump": 3,
-            "all_stat": 3
+            "str": 42,
+            "int": 24,
+            "luk": 18,
+            "jump": 5,
+            "equipment_level_decrease": 30
           },
-          "starforce": 7,
-          "scrollUpgrade": 7,
+          "starforce": 0,
+          "scrollUpgrade": 0,
           "potentialGrade": "레어",
           "potential": [
-            "최대 MP +100",
-            "최대 HP +50"
+            "STR +12",
+            "STR +6",
+            "INT +6"
           ],
-          "additionalGrade": null,
-          "additional": []
+          "additionalGrade": "레어",
+          "additional": [
+            "방어력 +2%",
+            "공격력 +10",
+            "STR +6"
+          ]
         },
         {
           "slot": "보조무기",
@@ -17142,6 +17214,39 @@
           "additional": []
         },
         {
+          "slot": "반지2",
+          "part": "반지",
+          "name": "실버블라썸 링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIGKI",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 36,
+            "dex": 31,
+            "int": 29,
+            "luk": 31,
+            "max_hp": 130,
+            "attack_power": 5,
+            "magic_power": 2,
+            "armor": 11
+          },
+          "flame": {},
+          "starforce": 10,
+          "scrollUpgrade": 2,
+          "potentialGrade": "에픽",
+          "potential": [
+            "STR +6%",
+            "방어력 +110",
+            "DEX +12"
+          ],
+          "additionalGrade": "레어",
+          "additional": [
+            "공격력 +10",
+            "방어력 +55",
+            "방어력 +55"
+          ]
+        },
+        {
           "slot": "펜던트",
           "part": "펜던트",
           "name": "혼테일의 목걸이",
@@ -17169,14 +17274,20 @@
         {
           "slot": "훈장",
           "part": "훈장",
-          "name": "특별수업 졸업생",
-          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOGJFKH",
+          "name": "THE RED",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOGICPJ",
           "shapeName": null,
           "shapeIcon": null,
           "total": {
-            "max_hp": 50,
-            "attack_power": 3,
-            "magic_power": 8
+            "str": 7,
+            "dex": 7,
+            "int": 7,
+            "luk": 7,
+            "max_hp": 350,
+            "max_mp": 350,
+            "attack_power": 7,
+            "magic_power": 7,
+            "boss_damage": 5
           },
           "flame": {},
           "starforce": 0,
@@ -17208,6 +17319,70 @@
           },
           "starforce": 5,
           "scrollUpgrade": 2,
+          "potentialGrade": null,
+          "potential": [],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "어깨장식",
+          "part": "어깨장식",
+          "name": "아케인셰이드 파이렛숄더",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOHJFOB",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 36,
+            "dex": 37,
+            "int": 37,
+            "luk": 36,
+            "attack_power": 21,
+            "magic_power": 21,
+            "armor": 300
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 1,
+          "potentialGrade": "에픽",
+          "potential": [
+            "최대 HP +6%",
+            "방어력 +3%",
+            "INT +12"
+          ],
+          "additionalGrade": "레어",
+          "additional": [
+            "공격력 +10",
+            "이동속도 +4",
+            "마력 +3"
+          ]
+        },
+        {
+          "slot": "포켓 아이템",
+          "part": "포켓 아이템",
+          "name": "핑크빛 성배",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOEJHME",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 17,
+            "dex": 29,
+            "int": 5,
+            "luk": 17,
+            "max_hp": 50,
+            "max_mp": 50,
+            "attack_power": 10,
+            "magic_power": 5,
+            "all_stat": 5
+          },
+          "flame": {
+            "str": 12,
+            "dex": 24,
+            "luk": 12,
+            "attack_power": 5,
+            "all_stat": 5
+          },
+          "starforce": 0,
+          "scrollUpgrade": 0,
           "potentialGrade": null,
           "potential": [],
           "additionalGrade": null,
@@ -17278,8 +17453,49 @@
           "flame": {},
           "starforce": 0,
           "scrollUpgrade": 0,
-          "potentialGrade": null,
-          "potential": [],
+          "potentialGrade": "레어",
+          "potential": [
+            "공격 시 3% 확률로 28의 HP 회복",
+            "최대 HP +50",
+            "STR +6"
+          ],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "펜던트2",
+          "part": "펜던트",
+          "name": "데이브레이크 펜던트",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOAJDKC",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 24,
+            "dex": 40,
+            "int": 8,
+            "luk": 24,
+            "max_hp": 1260,
+            "attack_power": 2,
+            "magic_power": 2,
+            "armor": 100,
+            "equipment_level_decrease": 15,
+            "max_hp_rate": 5
+          },
+          "flame": {
+            "str": 16,
+            "dex": 32,
+            "luk": 16,
+            "max_hp": 1260,
+            "equipment_level_decrease": 15
+          },
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": "레어",
+          "potential": [
+            "최대 MP +3%",
+            "STR +6",
+            "DEX +6"
+          ],
           "additionalGrade": null,
           "additional": []
         }
@@ -17292,20 +17508,52 @@
       },
       "sets": [
         {
-          "name": "블랙 세트",
-          "count": 5,
-          "effects": [
-            "3세트: 올스탯 +7, 공격력 +8, 마력 +8",
-            "4세트: 최대 HP +20%, 최대 MP +20%, 공격력 +14, 마력 +14, 데미지 +9%",
-            "5세트: 올스탯 +8, 공격력 +20, 마력 +20, 몬스터 방어율 무시 +30%"
-          ]
-        },
-        {
           "name": "퓨어 골드 메탈 파츠 세트",
           "count": 5,
           "effects": [
             "3세트: 방어력 +200",
             "5세트: 올스탯 +5, 공격력 +3"
+          ]
+        },
+        {
+          "name": "아케인셰이드 세트(해적)",
+          "count": 4,
+          "effects": [
+            "2세트: 공격력 +30, 마력 +30, 보스 몬스터 데미지 +10%",
+            "3세트: 공격력 +30, 마력 +30, 방어력 +400, 몬스터 방어율 무시 +10%",
+            "4세트: 올스탯 +50, 공격력 +35, 마력 +35, 보스 몬스터 데미지 +10%"
+          ]
+        },
+        {
+          "name": "여명의 보스 세트",
+          "count": 2,
+          "effects": [
+            "2세트: 올스탯 +10, 최대 HP +250, 공격력 +10, 마력 +10, 보스 몬스터 데미지 +10%"
+          ]
+        },
+        {
+          "name": "블랙 세트",
+          "count": 4,
+          "effects": [
+            "3세트: 올스탯 +7, 공격력 +8, 마력 +8",
+            "4세트: 최대 HP +20%, 최대 MP +20%, 공격력 +14, 마력 +14, 데미지 +9%"
+          ]
+        },
+        {
+          "name": "쁘띠 죽음의 데스 세트",
+          "count": 3,
+          "effects": [
+            "1세트: [어둠의 다크니스 Lv.1] 스킬 사용 가능",
+            "2세트: [어둠의 다크니스 Lv.2] 스킬 사용 가능",
+            "3세트: [어둠의 다크니스 Lv.3] 스킬 사용 가능"
+          ]
+        },
+        {
+          "name": "보스 장신구 세트",
+          "count": 6,
+          "effects": [
+            "3세트: 올스탯 +10, 최대 HP +5%, 최대 MP +5%, 공격력 +5, 마력 +5",
+            "5세트: 올스탯 +10, 최대 HP +5%, 최대 MP +5%, 공격력 +5, 마력 +5"
           ]
         }
       ]
@@ -17316,15 +17564,15 @@
       "world": "엘리시움",
       "job": "제논",
       "level": 250,
-      "expRate": 88.291,
-      "exp": 164733865226,
+      "expRate": 99.986,
+      "exp": 186552913694,
       "guild": "니가정해",
       "createdAt": "2014-12-13",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/MHCLNCJFOMLGDOJMGCNONMCJJLMOHKLFIHHPBHPMHGALPMCBJJCPBJECKBDBCIBNIFFHCAGNEOBHGJKGKDDOMEJGACHCHIOLAPALFGKJMBGADMMHFPMJMJJNHANKADJKAKPFAMAMIBKFEHMOLKKNFPDELACLMNJJJPPHHFJIHPIKFFKAHBGLPCJLAIHJIBDPOFFHGHNAPHIHCJFBDLAFHPBLLIHCAOMJPINDEGGGBCICCNALMGCCEPINEADFPIIDACCGPKOELNKOCLLFHPNAJBBDOHKCKAMOCLGGNKIOKMAANLFGMNPHKFPIFLMOCFNHJBLJNDIMDDBNONIAHJHEFIHGDJJLAPFINMAMNDBNDJBAJCLOLFDGGJGONIIIBBIMFDKHFDFOKALFFBDGMFHFBJJHDOKMOIEGDKJAJMCIPLINIGAECMPIEOAOHOJHHKHBMBAHLCFCKKMAHLIGPNJAHHAJGFHBIJENDCLIMPDDJDDIKFNFJHLPJEFDFKHKNCHNAJENBDNMMIMJOAELMLCAAMJCPDNNOIOMFDFDNJMDFLDAJBOGCCLCDBOCAMBLHDCIHKILLNCMLFLGHFAEOBDPPBCNLHLDPIHBGGJPCLMFHONOMKKMGJFCPFJOBAIONPIBPGPJEDGDIPJIPOLHPNBBJOJHMNLNMHPIPCHDGNCJPEHKKCOABBDIGMJIMMFJNMJPJDHBCONGLGJBJGKLPCKFCOLJGFFIEOLAFBEKKAGFCFEELBNFFANDDPIGMNEDKIEEGFAMFOPCNEFFKJLDNGONDJKGMPHKHFMOHLJPFOBHMCBFGKKPMNFMCILMEFCCDDIKANMJNFCNBJIOMPOHNKNAHKPOFAADHCFDEGPJIIOPAPLDNMAOMJIGKGGNEODIJPKAJFCMMPKJGMGEJAAAFKFOKMBBMKNBLGDNILMDNDOHIOJFEHIFGGKDMLHFNKJNJLJAPBDNPEELJEDFDIPHIGFJCKDFNEMJOGPGPEDAGNIHMCFAJCFBCGGKBBLACKOOINFG?wmotion=W00",
       "combatPower": 832647,
       "stat": {
-        "최소 스탯공격력": "2217274",
-        "최대 스탯공격력": "2463636",
+        "최소 스탯공격력": "2260878",
+        "최대 스탯공격력": "2512086",
         "데미지": "105.00",
         "보스 몬스터 데미지": "101.00",
         "최종 데미지": "0.00",
@@ -17333,16 +17581,16 @@
         "크리티컬 데미지": "42.00",
         "상태이상 내성": "69",
         "스탠스": "100",
-        "방어력": "27059",
+        "방어력": "27487",
         "이동속도": "170",
         "점프력": "123",
         "스타포스": "93",
         "아케인포스": "280",
         "어센틱포스": "0",
-        "STR": "10508",
-        "DEX": "8336",
-        "INT": "1970",
-        "LUK": "8869",
+        "STR": "10699",
+        "DEX": "8514",
+        "INT": "2003",
+        "LUK": "9045",
         "HP": "93505",
         "MP": "57632",
         "AP 배분 STR": "591",
@@ -23333,33 +23581,33 @@
       "world": "엘리시움",
       "job": "엔젤릭버스터",
       "level": 292,
-      "expRate": 88.164,
-      "exp": 313960240371725,
+      "expRate": 89.005,
+      "exp": 316954263487138,
       "guild": "MoonStone",
       "createdAt": "2019-11-27",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/OONLMAHDOPBMCBALMFCDOIOFDFKDIFHGHICBDGNKOMAACHCCANOGIBGNKDEFJALPBAJHDGNFHFJHGIDFICNNPGELILIPANPMMHBPLLBPFEJKFPJCBNOJAPLCGOJOLILBNOIPPJEHNOPCHKCDHFJLIBNPIKGGCJKMLGHILLOJDOOAMLKBJDDDAOAFJGLIBJFBHAFODFCGABJNDCKCPFNALALGMGAHCDHMIKOMMGKCKHKFHBFMODACEHFICIDKIPEOIJHKMKIIICAGAPAOHCMENJMDHCCKFIHBKAHNPIJMIAODGOMHFBGALNDBJONKNCCHJAGNCGFKCLNDLMOEAJMAMPDKDEMOPGDANNOJBPIDDOOPJMAPIIBAPKHGDDNGLNNILHFILLODMFCMKJLMFHDNHGGNMNPCIGDFKGFJDGEKPGKKDOODGIKMNFNFKDAIEDANDMMGKAMOCIOFEBNMCBPBPBKICOIJCNJIMHCHKNIHJDOMGBPGDFNGGDJAJHPBJOOHFCLMGFMLLFJLPPBKDMIABIKNJCGLEAAPJLPPLPHDKEDOGLBINEBAHMMCKPHNBLPDFAJFFBIPFEPOKLCGNKALLHIBGKDHEINPHBJPFFKEBFKDOBCDEDIIHHHDIMBBJDLNLLFBBLBMEINOHDCGDABCJIBGAJMPPLEGLHFLEHALNHOHLCNIOJKDDMGGFFHNMJICINIPNKGKJIHBEHDPMGECBDOFNMKAGJAEMCGBIPHGJCIJNPHLMIEBDDOLDEMCALAKJCDDJJNGGDIFLFCOKAHBPMFJHACHMHPDPLNANBABAKGILJPFJDANNLKJCIAABJPIBIFBEJPOFLHNGIODGPBEILDGBLJBAABIOCCCBFCLPBNLHAHAHKNFFPLCPAKFPOEDHOCGKAOAHBPDACOHINDHPJKCMEEPPCAAJBBLEFNEAELHKNMJAJALHPCFFCHFJNBGDCOILDNFKLCFBAGIMBKFHGGCMELKIHFPPBJPHLJAIABOHAKGIKEOAAPLMOKBCAKP?wmotion=W03",
       "combatPower": 425402345,
       "stat": {
-        "최소 스탯공격력": "184102479",
-        "최대 스탯공격력": "193792081",
-        "데미지": "144.00",
-        "보스 몬스터 데미지": "485.00",
-        "최종 데미지": "76.96",
+        "최소 스탯공격력": "175178032",
+        "최대 스탯공격력": "182477114",
+        "데미지": "124.00",
+        "보스 몬스터 데미지": "505.00",
+        "최종 데미지": "78.44",
         "방어율 무시": "96.79",
-        "크리티컬 확률": "92",
-        "크리티컬 데미지": "155.60",
+        "크리티컬 확률": "102",
+        "크리티컬 데미지": "163.60",
         "상태이상 내성": "76",
         "스탠스": "100",
-        "방어력": "67094",
+        "방어력": "67056",
         "이동속도": "171",
         "점프력": "123",
         "스타포스": "408",
         "아케인포스": "1435",
         "어센틱포스": "780",
-        "STR": "11598",
-        "DEX": "80173",
-        "INT": "7917",
-        "LUK": "6679",
+        "STR": "11570",
+        "DEX": "80208",
+        "INT": "7903",
+        "LUK": "6653",
         "HP": "79752",
         "MP": "36521",
         "AP 배분 STR": "4",
@@ -23368,7 +23616,7 @@
         "AP 배분 LUK": "4",
         "AP 배분 HP": "0",
         "AP 배분 MP": "0",
-        "아이템 드롭률": "25",
+        "아이템 드롭률": "49",
         "메소 획득량": "30",
         "버프 지속시간": "105",
         "공격 속도": "8",
@@ -23378,10 +23626,10 @@
         "재사용 대기시간 미적용": "3",
         "속성 내성 무시": "5.00",
         "상태이상 추가 데미지": "16.00",
-        "무기 숙련도": "95",
-        "추가 경험치 획득": "236.00",
-        "공격력": "7945",
-        "마력": "2166",
+        "무기 숙련도": "96",
+        "추가 경험치 획득": "271.00",
+        "공격력": "8079",
+        "마력": "2243",
         "전투력": "425402345",
         "소환수 지속시간 증가": "12"
       },
@@ -29128,8 +29376,8 @@
       "world": "엘리시움",
       "job": "제로",
       "level": 260,
-      "expRate": 59.995,
-      "exp": 1039063768418,
+      "expRate": 60.733,
+      "exp": 1051845945518,
       "guild": "니가정해",
       "createdAt": "2015-01-25",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/IGOEKFBENCDAPNMHIJNGDCGMOEDKFNABLBCKFCHIOPIJAFAOLNGFMOBHHDPNLOIIBAAEIMNEFHOKAGJIEBHJPGMIFHOHCICAFPIMPDGKGMMEMHEFAGAFOGGANJHKPBBABKOFKIOGAKPMELJHNMNKKOOBDHDPNAMBGJKEMMLKHABENKBAMMKLDAPKKMGFFFLINCNHFFLOMFJPEBBMCBKDGAMBGNIDOJJCPAMAMODHOLCLNHGNNKOLKEJKHJPNCFLEPJKLHPMLKDAACAHMAILFOEDEMLEFNNBFOKNCBGFOOODBOAMPCOJJFDGNMADGBFNEHKHGEJMEOLOLIEIAIDBANCKAAIKPMNKPADFJGHKOKEPBIADLJDIGKLMKNKIEAHNEFBJPGNKMJMBBDPPPPJNKPMBKEDBIFIHNAOKCGEEIKBIOMAEGEPMJPFGMNBHMALGGCLBNGCPHHFEKEBKJNPHBIDNCGHFCABIHPKDPKBEKKOGAMCINLHJDOJOLHHPMFPPLNAEJEPHDLKMEFINGLCPHBGNPMEJNBEADHIFHMPOFGOKKLNKNEDLLEDPKDDBFNEIFOGFDACMHCMCKNCKGBPBFKAFPOLHNIJLHFIHIKFMFNGCGBHAPLJPDCBDDOCFLAHDCCGIIIKNIHCHHLDMNGDODHKDLGBHKINGOKDILBJABDAAPHAJHLBOCLAKIDMBBNLDEPIBOMLKJOIAHPAKAJEBMIKAIJIKDBEFKKJCLNCCDAEIAGGMNOIMNLGNNHJAGHCPFHIIBPKEOPMGCFKAEIFABKOKAIKDNLPEBEKIICBNLIGGHHGLCFJPJHJOPOJJFMPPKGNOKLOKBMNJONODLFIONEDBNLJHHPBDHNGCHCLOCBJFDAAGLBHBNNNKFNOPJHGIHKMHDPFCEPDLPFLJHJMIPHMEMMMHCIKOBCEJIMDBDMOFEJBBCEDHKCKPMOLCKBFCMJILJLJPIJFGHKLFIPGNAHLOBFBILFOAPGKHOMPMMBFMLLJEAJEMPHJHENHLOAHOA?wmotion=W00",
@@ -31255,6 +31503,965 @@
           "effects": [
             "3세트: 올스탯 +7, 공격력 +8, 마력 +8",
             "4세트: 최대 HP +20%, 최대 MP +20%, 공격력 +14, 마력 +14, 데미지 +9%"
+          ]
+        }
+      ]
+    },
+    "도술과고기": {
+      "ocid": "4b5ff610c5d491c94ed79ee67f537578",
+      "name": "도술과고기",
+      "world": "챌린저스3",
+      "job": "호영",
+      "level": 272,
+      "expRate": 7.755,
+      "exp": 428196004564,
+      "guild": "무지개",
+      "createdAt": "2026-12-17",
+      "image": "https://open.api.nexon.com/static/maplestory/character/look/KHIBLLDPIBMMDNLPJGOAJPKNMBMLBLEGGJJIMFIPKNPFCFFLFBLNIHJHAMCAEFHMIJGEAFLIJGGBGPMGOBCIJCDBJACGLODPGOPPLCNCMJEIFLDKBNKKJDCHLBAABAIPEOPPCDEEHNMDALFAODIKBBIPGPPDJJLOAIJMABDJBCPPCKICGNBCLKLPANLKONKCNDIPBALFOIIGEFHJPOIFKBIHDOCFBLNMLOJKKHMFIPECEJHBPHGNLBFHIMCIDNHLLAOPOGGIDJJJDCFAOJOAHFFAKJOHEMMFHACKJABGIDHAFLMGCFGFCGEECIOCINBDBEKPJHJNOBINLIFMIOJBGKEPIONENJCMKAPOOECJGKCFOOBFIFHEGGHPLJNGLFICHDHOKJPKLEDCMOBHFOKFDADFIPFAMGMIEDKKGKPNAKMJMFMDFHBGNGAHEMGGCLECNPHMPCLJKKNABMCOLHGMIKIJAFKFKNJKHJJAKNGFIOOJACKCOGANGNDPOOEIBCHHIPBPPKHAJLBCMOBEMNCAOAHHICJGNFKGDOOKFFENNJGFLBOAAMCLOPCHFMIEAHLKGBDNCDCEEBEHPAGPHCEHHNDFPDHIJIHKGNFKMPGFENEBLHNNJAFIKFNIBPPABKLOFJJPBKJOKFKOGEIHLFHCBNPOPKFOCCHJCBPBJAPEKBNOHGFMJNKMBECFLNIKLNJGDMCPHMCIABNCNJIDMCFNCDJNIPMDJNPNLLJEJDPBKKDBKEAHNFMFAIIKJNKDEGEKBBGMDDLNJDNHFBMBHMBPGCAGEEFDJHIJCCEBBJEAENALHJMGNGHBJMOKFINMOKAIFHJGHLJHCIBFHPOKHHIELAHNOPPIJGADCMCJCAHKDENGNOHKDPCBJIMIPJCMMKIBKFDAKBFHJJKAOCCFJBENEKJLIKOLOGCMHBDPGFCLIFHLCGKIDOBKPBDDHLIJEEBFAOPEMGAFDKBJFOJLCONNNBGIPHKGKPLAJGGJPGPIOEDBMEPNCHEMLGJJKHAHHHII?wmotion=W00",
+      "combatPower": 40597068,
+      "stat": {
+        "최소 스탯공격력": "17055019",
+        "최대 스탯공격력": "18950019",
+        "데미지": "48.00",
+        "보스 몬스터 데미지": "396.00",
+        "최종 데미지": "84.18",
+        "방어율 무시": "97.05",
+        "크리티컬 확률": "104",
+        "크리티컬 데미지": "74.00",
+        "상태이상 내성": "51",
+        "스탠스": "100",
+        "방어력": "31158",
+        "이동속도": "160",
+        "점프력": "123",
+        "스타포스": "300",
+        "아케인포스": "1090",
+        "어센틱포스": "280",
+        "STR": "2918",
+        "DEX": "4389",
+        "INT": "2690",
+        "LUK": "36657",
+        "HP": "67882",
+        "MP": "37915",
+        "AP 배분 STR": "4",
+        "AP 배분 DEX": "4",
+        "AP 배분 INT": "4",
+        "AP 배분 LUK": "1378",
+        "AP 배분 HP": "0",
+        "AP 배분 MP": "0",
+        "아이템 드롭률": "0",
+        "메소 획득량": "0",
+        "버프 지속시간": "48",
+        "공격 속도": "7",
+        "일반 몬스터 데미지": "391.00",
+        "재사용 대기시간 감소 (초)": "2",
+        "재사용 대기시간 감소 (%)": "5",
+        "재사용 대기시간 미적용": "3",
+        "속성 내성 무시": "5.00",
+        "상태이상 추가 데미지": "0.00",
+        "무기 숙련도": "90",
+        "추가 경험치 획득": "295.00",
+        "공격력": "3541",
+        "마력": "1210",
+        "전투력": "40597068",
+        "소환수 지속시간 증가": "20"
+      },
+      "equipment": [
+        {
+          "slot": "모자",
+          "part": "모자",
+          "name": "도전자의 모자",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPCNCNF",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "dex": 133,
+            "luk": 293,
+            "max_hp": 2655,
+            "max_mp": 360,
+            "attack_power": 38,
+            "magic_power": 30,
+            "armor": 1171,
+            "ignore_monster_armor": 10,
+            "all_stat": 5
+          },
+          "flame": {
+            "dex": 20,
+            "luk": 60,
+            "attack_power": 5,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 12,
+          "potentialGrade": "레전드리",
+          "potential": [
+            "스킬 재사용 대기시간 -2초",
+            "LUK +9%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "얼굴장식",
+          "part": "얼굴장식",
+          "name": "루즈 컨트롤 머신 마크",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPDJBND",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 89,
+            "dex": 119,
+            "int": 89,
+            "luk": 164,
+            "attack_power": 43,
+            "magic_power": 43,
+            "armor": 497,
+            "speed": 6,
+            "all_stat": 5
+          },
+          "flame": {
+            "dex": 30,
+            "luk": 75,
+            "speed": 6,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 0,
+          "potentialGrade": "유니크",
+          "potential": [
+            "올스탯 +6%",
+            "LUK +6%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "공격력 +11",
+            "최대 HP +100",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "눈장식",
+          "part": "눈장식",
+          "name": "마력이 깃든 안대",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPAJFJJ",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 81,
+            "dex": 81,
+            "int": 66,
+            "luk": 111,
+            "attack_power": 20,
+            "magic_power": 3,
+            "armor": 548,
+            "all_stat": 6
+          },
+          "flame": {
+            "str": 35,
+            "dex": 35,
+            "int": 20,
+            "luk": 65,
+            "all_stat": 6
+          },
+          "starforce": 12,
+          "scrollUpgrade": 4,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%",
+            "INT +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "공격력 +11",
+            "공격력 +10",
+            "LUK +10"
+          ]
+        },
+        {
+          "slot": "귀고리",
+          "part": "귀고리",
+          "name": "에스텔라 이어링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPBJENB",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 146,
+            "dex": 104,
+            "int": 123,
+            "luk": 160,
+            "max_hp": 480,
+            "max_mp": 390,
+            "attack_power": 47,
+            "magic_power": 40,
+            "armor": 286,
+            "jump": 10,
+            "all_stat": 5
+          },
+          "flame": {
+            "str": 45,
+            "int": 25,
+            "luk": 61,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 7,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%",
+            "올스탯 +3%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "올스탯 +2%",
+            "최대 HP +100",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "상의",
+          "part": "상의",
+          "name": "도전자의 상의",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPGJDIH",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "dex": 123,
+            "luk": 243,
+            "max_hp": 1615,
+            "attack_power": 38,
+            "magic_power": 30,
+            "armor": 631,
+            "ignore_monster_armor": 5,
+            "all_stat": 5
+          },
+          "flame": {
+            "dex": 20,
+            "luk": 60,
+            "attack_power": 5,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 8,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "하의",
+          "part": "하의",
+          "name": "도전자의 하의",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPEJEOF",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "dex": 123,
+            "luk": 243,
+            "max_hp": 1615,
+            "attack_power": 38,
+            "magic_power": 30,
+            "armor": 631,
+            "ignore_monster_armor": 5,
+            "all_stat": 5
+          },
+          "flame": {
+            "dex": 20,
+            "luk": 60,
+            "attack_power": 5,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 8,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "신발",
+          "part": "신발",
+          "name": "도전자의 신발",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPFIONH",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "dex": 137,
+            "luk": 262,
+            "max_hp": 1360,
+            "attack_power": 57,
+            "magic_power": 46,
+            "armor": 699,
+            "speed": 28,
+            "jump": 25,
+            "all_stat": 5
+          },
+          "flame": {
+            "dex": 25,
+            "luk": 70,
+            "attack_power": 5,
+            "all_stat": 5
+          },
+          "starforce": 19,
+          "scrollUpgrade": 8,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "장갑",
+          "part": "장갑",
+          "name": "도전자의 장갑",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPKJPPG",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "dex": 137,
+            "luk": 182,
+            "attack_power": 95,
+            "magic_power": 46,
+            "armor": 393,
+            "all_stat": 5
+          },
+          "flame": {
+            "dex": 25,
+            "luk": 70,
+            "attack_power": 5,
+            "all_stat": 5
+          },
+          "starforce": 19,
+          "scrollUpgrade": 8,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "망토",
+          "part": "망토",
+          "name": "도전자의 망토",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOCIAMJ",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 67,
+            "dex": 132,
+            "int": 67,
+            "luk": 257,
+            "max_hp": 1615,
+            "attack_power": 54,
+            "magic_power": 48,
+            "armor": 948,
+            "all_stat": 5
+          },
+          "flame": {
+            "dex": 25,
+            "luk": 70,
+            "attack_power": 5,
+            "all_stat": 5
+          },
+          "starforce": 19,
+          "scrollUpgrade": 8,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "보조무기",
+          "part": "선추",
+          "name": "월장석 선추",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEMHIPOC",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "dex": 10,
+            "luk": 10,
+            "attack_power": 3
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": "레전드리",
+          "potential": [
+            "보스 몬스터 데미지 +40%",
+            "보스 몬스터 데미지 +30%",
+            "크리티컬 확률 +9%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "공격력 +6%",
+            "STR +12",
+            "방어력 +100"
+          ]
+        },
+        {
+          "slot": "무기",
+          "part": "부채",
+          "name": "도전자의 괴선",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KENLJHKI",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "dex": 139,
+            "luk": 175,
+            "max_hp": 255,
+            "max_mp": 255,
+            "attack_power": 481,
+            "boss_damage": 40,
+            "ignore_monster_armor": 10,
+            "all_stat": 5,
+            "damage": 5
+          },
+          "flame": {
+            "attack_power": 77,
+            "boss_damage": 10,
+            "damage": 5,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 9,
+          "potentialGrade": "레전드리",
+          "potential": [
+            "보스 몬스터 데미지 +40%",
+            "몬스터 방어율 무시 +30%",
+            "공격력 +9%"
+          ],
+          "additionalGrade": "유니크",
+          "additional": [
+            "공격력 +9%",
+            "공격력 +6%"
+          ]
+        },
+        {
+          "slot": "반지1",
+          "part": "반지",
+          "name": "챌린저스 리스트레인트 링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEKF",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 4,
+            "dex": 4,
+            "int": 4,
+            "luk": 4,
+            "attack_power": 4,
+            "magic_power": 4
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": null,
+          "potential": [],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "반지2",
+          "part": "반지",
+          "name": "실버블라썸 링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIENI",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 30,
+            "dex": 30,
+            "int": 30,
+            "luk": 34,
+            "max_hp": 130,
+            "attack_power": 2,
+            "magic_power": 2,
+            "armor": 11
+          },
+          "flame": {},
+          "starforce": 10,
+          "scrollUpgrade": 2,
+          "potentialGrade": "에픽",
+          "potential": [
+            "LUK +6%",
+            "LUK +3%",
+            "LUK +3%"
+          ],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "반지3",
+          "part": "반지",
+          "name": "이터널 플레임 링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODPEMF",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 40,
+            "dex": 40,
+            "int": 40,
+            "luk": 40,
+            "max_hp": 4000,
+            "max_mp": 4000,
+            "attack_power": 25,
+            "magic_power": 25
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": "유니크",
+          "potential": [
+            "STR +9%",
+            "최대 HP +6%",
+            "최대 MP +6%"
+          ],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "반지4",
+          "part": "반지",
+          "name": "여명의 가디언 엔젤 링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEPH",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 93,
+            "dex": 89,
+            "int": 88,
+            "luk": 90,
+            "max_hp": 605,
+            "max_mp": 300,
+            "attack_power": 47,
+            "magic_power": 36,
+            "armor": 19
+          },
+          "flame": {},
+          "starforce": 18,
+          "scrollUpgrade": 3,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "INT +6%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "공격력 +11",
+            "공격력 +10",
+            "INT +10"
+          ]
+        },
+        {
+          "slot": "펜던트",
+          "part": "펜던트",
+          "name": "도미네이터 펜던트",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOAJGLB",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 125,
+            "dex": 105,
+            "int": 105,
+            "luk": 165,
+            "max_hp": 495,
+            "max_mp": 240,
+            "attack_power": 48,
+            "magic_power": 48,
+            "armor": 662,
+            "speed": 18,
+            "jump": 12,
+            "all_stat": 5,
+            "max_hp_rate": 10,
+            "max_mp_rate": 10
+          },
+          "flame": {
+            "str": 20,
+            "luk": 60,
+            "armor": 48,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 6,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "STR +6%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10",
+            "LUK +10"
+          ]
+        },
+        {
+          "slot": "훈장",
+          "part": "훈장",
+          "name": "THE RED",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOGICPJ",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 7,
+            "dex": 7,
+            "int": 7,
+            "luk": 7,
+            "max_hp": 350,
+            "max_mp": 350,
+            "attack_power": 7,
+            "magic_power": 7,
+            "boss_damage": 5
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": null,
+          "potential": [],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "벨트",
+          "part": "벨트",
+          "name": "골든 클로버 벨트",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOBJFJD",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 102,
+            "dex": 82,
+            "int": 82,
+            "luk": 142,
+            "max_hp": 405,
+            "max_mp": 150,
+            "attack_power": 46,
+            "magic_power": 28,
+            "armor": 374,
+            "all_stat": 7,
+            "equipment_level_decrease": 15
+          },
+          "flame": {
+            "str": 20,
+            "luk": 60,
+            "all_stat": 7,
+            "equipment_level_decrease": 15
+          },
+          "starforce": 18,
+          "scrollUpgrade": 4,
+          "potentialGrade": "에픽",
+          "potential": [
+            "올스탯 +3%",
+            "LUK +6%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "최대 MP +100",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "어깨장식",
+          "part": "어깨장식",
+          "name": "도전자의 어깨장식",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOHJFMJ",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 53,
+            "dex": 93,
+            "int": 53,
+            "luk": 113,
+            "max_hp": 595,
+            "attack_power": 43,
+            "magic_power": 43,
+            "armor": 327
+          },
+          "flame": {},
+          "starforce": 18,
+          "scrollUpgrade": 2,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "LUK +4%",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "포켓 아이템",
+          "part": "포켓 아이템",
+          "name": "핑크빛 성배",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOEJHME",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 5,
+            "dex": 5,
+            "int": 21,
+            "luk": 61,
+            "max_hp": 50,
+            "max_mp": 50,
+            "attack_power": 10,
+            "magic_power": 5,
+            "all_stat": 6
+          },
+          "flame": {
+            "int": 16,
+            "luk": 56,
+            "attack_power": 5,
+            "all_stat": 6
+          },
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": null,
+          "potential": [],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "기계 심장",
+          "part": "기계 심장",
+          "name": "페어리 하트",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEJFJHJI",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 49,
+            "dex": 49,
+            "int": 49,
+            "luk": 49,
+            "max_hp": 100,
+            "attack_power": 95
+          },
+          "flame": {},
+          "starforce": 8,
+          "scrollUpgrade": 10,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "방어력 +6%",
+            "최대 MP +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "공격력 +11",
+            "점프력 +5",
+            "공격력 +10"
+          ]
+        },
+        {
+          "slot": "뱃지",
+          "part": "뱃지",
+          "name": "크리스탈 웬투스 뱃지",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOKJEOF",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 10,
+            "dex": 10,
+            "int": 10,
+            "luk": 10,
+            "attack_power": 5,
+            "magic_power": 5,
+            "speed": 10,
+            "jump": 10
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": null,
+          "potential": [],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "엠블렘",
+          "part": "엠블렘",
+          "name": "금빛 천지인 엠블렘",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOLLCLB",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 10,
+            "dex": 10,
+            "int": 10,
+            "luk": 10,
+            "attack_power": 2,
+            "magic_power": 2
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": "유니크",
+          "potential": [
+            "공격력 +9%",
+            "최대 MP +6%",
+            "LUK +6%"
+          ],
+          "additionalGrade": null,
+          "additional": []
+        },
+        {
+          "slot": "펜던트2",
+          "part": "펜던트",
+          "name": "데이브레이크 펜던트",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEOAJDKC",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 107,
+            "dex": 82,
+            "int": 98,
+            "luk": 170,
+            "max_hp": 255,
+            "attack_power": 45,
+            "magic_power": 40,
+            "armor": 278,
+            "speed": 10,
+            "all_stat": 5,
+            "max_hp_rate": 5
+          },
+          "flame": {
+            "str": 20,
+            "int": 16,
+            "luk": 84,
+            "all_stat": 5
+          },
+          "starforce": 18,
+          "scrollUpgrade": 6,
+          "potentialGrade": "유니크",
+          "potential": [
+            "LUK +9%",
+            "최대 HP +6%",
+            "LUK +6%"
+          ],
+          "additionalGrade": "에픽",
+          "additional": [
+            "올스탯 +2%",
+            "공격력 +10",
+            "STR +2%"
+          ]
+        },
+        {
+          "slot": "예비 특수 반지",
+          "part": "반지",
+          "name": "챌린저스 컨티뉴어스 링",
+          "icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEKE",
+          "shapeName": null,
+          "shapeIcon": null,
+          "total": {
+            "str": 4,
+            "dex": 4,
+            "int": 4,
+            "luk": 4,
+            "attack_power": 4,
+            "magic_power": 4
+          },
+          "flame": {},
+          "starforce": 0,
+          "scrollUpgrade": 0,
+          "potentialGrade": null,
+          "potential": [],
+          "additionalGrade": null,
+          "additional": []
+        }
+      ],
+      "link": {
+        "name": "자신감",
+        "level": 2,
+        "effect": "방어율 무시 10% 증가, HP가 100%인 몬스터 공격 시 데미지 14% 증가",
+        "icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHOBMB"
+      },
+      "sets": [
+        {
+          "name": "여명의 보스 세트",
+          "count": 3,
+          "effects": [
+            "2세트: 올스탯 +10, 최대 HP +250, 공격력 +10, 마력 +10, 보스 몬스터 데미지 +10%",
+            "3세트: 올스탯 +10, 최대 HP +250, 공격력 +10, 마력 +10"
+          ]
+        },
+        {
+          "name": "에스페라 세트",
+          "count": 5,
+          "effects": [
+            "3세트: 올스탯 +5, 최대 HP +250, 최대 MP +250, 공격력 +3, 마력 +3",
+            "5세트: 올스탯 +10, 최대 HP +500, 최대 MP +500, 공격력 +7, 마력 +7"
+          ]
+        },
+        {
+          "name": "쁘띠 죽음의 데스 세트",
+          "count": 3,
+          "effects": [
+            "1세트: [어둠의 다크니스 Lv.1] 스킬 사용 가능",
+            "2세트: [어둠의 다크니스 Lv.2] 스킬 사용 가능",
+            "3세트: [어둠의 다크니스 Lv.3] 스킬 사용 가능"
+          ]
+        },
+        {
+          "name": "칠흑의 보스 세트",
+          "count": 2,
+          "effects": [
+            "2세트: 올스탯 +10, 최대 HP +250, 공격력 +10, 마력 +10, 보스 몬스터 데미지 +10%"
+          ]
+        },
+        {
+          "name": "도전자의 장비 세트(도적)",
+          "count": 8,
+          "effects": [
+            "2세트: 올스탯 +20, 최대 HP +1000, 최대 MP +1000, 공격력 +20, 마력 +20",
+            "3세트: 최대 HP +1500, 최대 MP +1500, 공격력 +20, 마력 +20, 몬스터 방어율 무시 +10%",
+            "4세트: 올스탯 +30, 최대 HP +1500, 최대 MP +1500, 공격력 +20, 마력 +20, 보스 몬스터 데미지 +10%",
+            "5세트: 공격력 +25, 마력 +25, 방어력 +200, 보스 몬스터 데미지 +10%",
+            "6세트: 공격력 +30, 마력 +30, 몬스터 방어율 무시 +10%",
+            "7세트: 공격력 +30, 마력 +30, 보스 몬스터 데미지 +10%",
+            "8세트: 공격력 +30, 마력 +30, 몬스터 방어율 무시 +10%"
+          ]
+        },
+        {
+          "name": "보스 장신구 세트",
+          "count": 5,
+          "effects": [
+            "3세트: 올스탯 +10, 최대 HP +5%, 최대 MP +5%, 공격력 +5, 마력 +5",
+            "5세트: 올스탯 +10, 최대 HP +5%, 최대 MP +5%, 공격력 +5, 마력 +5"
           ]
         }
       ]
