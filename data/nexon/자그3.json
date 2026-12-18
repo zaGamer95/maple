@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T09:25:42.221Z",
+  "fetchedAt": "2026-12-18T00:12:05.576Z",
   "character": "자그3",
   "character/stat": {
     "date": null,
@@ -7,19 +7,19 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "162697953"
+        "stat_value": "184102479"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "171261001"
+        "stat_value": "193792081"
       },
       {
         "stat_name": "데미지",
-        "stat_value": "114.00"
+        "stat_value": "144.00"
       },
       {
         "stat_name": "보스 몬스터 데미지",
-        "stat_value": "435.00"
+        "stat_value": "485.00"
       },
       {
         "stat_name": "최종 데미지",
@@ -27,7 +27,7 @@
       },
       {
         "stat_name": "방어율 무시",
-        "stat_value": "96.66"
+        "stat_value": "96.79"
       },
       {
         "stat_name": "크리티컬 확률",
@@ -35,7 +35,7 @@
       },
       {
         "stat_name": "크리티컬 데미지",
-        "stat_value": "125.60"
+        "stat_value": "155.60"
       },
       {
         "stat_name": "상태이상 내성",
@@ -47,7 +47,7 @@
       },
       {
         "stat_name": "방어력",
-        "stat_value": "67014"
+        "stat_value": "67094"
       },
       {
         "stat_name": "이동속도",
@@ -71,27 +71,27 @@
       },
       {
         "stat_name": "STR",
-        "stat_value": "11570"
+        "stat_value": "11598"
       },
       {
         "stat_name": "DEX",
-        "stat_value": "80103"
+        "stat_value": "80173"
       },
       {
         "stat_name": "INT",
-        "stat_value": "7888"
+        "stat_value": "7917"
       },
       {
         "stat_name": "LUK",
-        "stat_value": "6653"
+        "stat_value": "6679"
       },
       {
         "stat_name": "HP",
-        "stat_value": "68802"
+        "stat_value": "79752"
       },
       {
         "stat_name": "MP",
-        "stat_value": "28646"
+        "stat_value": "36521"
       },
       {
         "stat_name": "AP 배분 STR",
@@ -163,19 +163,19 @@
       },
       {
         "stat_name": "추가 경험치 획득",
-        "stat_value": "261.00"
+        "stat_value": "236.00"
       },
       {
         "stat_name": "공격력",
-        "stat_value": "8013"
+        "stat_value": "7945"
       },
       {
         "stat_name": "마력",
-        "stat_value": "2211"
+        "stat_value": "2166"
       },
       {
         "stat_name": "전투력",
-        "stat_value": "320119938"
+        "stat_value": "425402345"
       },
       {
         "stat_name": "소환수 지속시간 증가",
@@ -1691,7 +1691,7 @@
         "item_equipment_slot": "반지1",
         "item_name": "리스트레인트 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIHHJ",
-        "item_description": "스킬 사용 시, 일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\n스킬을 재사용하여 현재 위치 기준으로 영역을 재생성할 수 있다.\n4레벨 이상의 리스트레인트 링을 장착하면 패시브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
+        "item_description": "스킬 사용 시, 일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\r\n스킬을 재사용하여 현재 위치 기준으로 영역을 재생성할 수 있다.\r\n4레벨 이상의 리스트레인트 링을 장착하면 패시브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
         "item_shape_name": "리스트레인트 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIHHJ",
         "item_gender": null,
@@ -2864,7 +2864,7 @@
         "growth_exp": 0,
         "growth_level": 0,
         "scroll_upgrade": "0",
-        "cuttable_count": "255",
+        "cuttable_count": "5",
         "golden_hammer_flag": "미적용",
         "scroll_resilience_count": "0",
         "scroll_upgradeable_count": "0",
@@ -3459,7 +3459,7 @@
         "item_equipment_slot": "예비 특수 반지",
         "item_name": "컨티뉴어스 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
-        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
+        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\r\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
         "item_shape_name": "컨티뉴어스 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
         "item_gender": null,
@@ -5093,7 +5093,7 @@
         "item_equipment_slot": "반지1",
         "item_name": "리스트레인트 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIHHJ",
-        "item_description": "스킬 사용 시, 일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\n스킬을 재사용하여 현재 위치 기준으로 영역을 재생성할 수 있다.\n4레벨 이상의 리스트레인트 링을 장착하면 패시브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
+        "item_description": "스킬 사용 시, 일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\r\n스킬을 재사용하여 현재 위치 기준으로 영역을 재생성할 수 있다.\r\n4레벨 이상의 리스트레인트 링을 장착하면 패시브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
         "item_shape_name": "리스트레인트 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIHHJ",
         "item_gender": null,
@@ -6266,7 +6266,7 @@
         "growth_exp": 0,
         "growth_level": 0,
         "scroll_upgrade": "0",
-        "cuttable_count": "255",
+        "cuttable_count": "5",
         "golden_hammer_flag": "미적용",
         "scroll_resilience_count": "0",
         "scroll_upgradeable_count": "0",
@@ -6861,7 +6861,7 @@
         "item_equipment_slot": "예비 특수 반지",
         "item_name": "컨티뉴어스 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
-        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
+        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\r\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
         "item_shape_name": "컨티뉴어스 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
         "item_gender": null,
@@ -7407,7 +7407,7 @@
         "item_equipment_slot": "반지1",
         "item_name": "어센던트 펄스 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODPENE",
-        "item_description": "아르고 호의 정보원들이 그란디스에서 확보한 반지이다.\n고대신의 신비한 힘이 담겨있는 것으로 추정된다.",
+        "item_description": "아르고 호의 정보원들이 그란디스에서 확보한 반지이다.\r\n고대신의 신비한 힘이 담겨있는 것으로 추정된다.",
         "item_shape_name": "어센던트 펄스 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODPENE",
         "item_gender": null,
@@ -9804,7 +9804,7 @@
         "growth_exp": 0,
         "growth_level": 0,
         "scroll_upgrade": "0",
-        "cuttable_count": "255",
+        "cuttable_count": "5",
         "golden_hammer_flag": "미적용",
         "scroll_resilience_count": "0",
         "scroll_upgradeable_count": "0",
@@ -10263,7 +10263,7 @@
         "item_equipment_slot": "예비 특수 반지",
         "item_name": "컨티뉴어스 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
-        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
+        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\r\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
         "item_shape_name": "컨티뉴어스 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
         "item_gender": null,
@@ -11897,7 +11897,7 @@
         "item_equipment_slot": "반지1",
         "item_name": "리스트레인트 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIHHJ",
-        "item_description": "스킬 사용 시, 일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\n스킬을 재사용하여 현재 위치 기준으로 영역을 재생성할 수 있다.\n4레벨 이상의 리스트레인트 링을 장착하면 패시브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
+        "item_description": "스킬 사용 시, 일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\r\n스킬을 재사용하여 현재 위치 기준으로 영역을 재생성할 수 있다.\r\n4레벨 이상의 리스트레인트 링을 장착하면 패시브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
         "item_shape_name": "리스트레인트 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIHHJ",
         "item_gender": null,
@@ -13070,7 +13070,7 @@
         "growth_exp": 0,
         "growth_level": 0,
         "scroll_upgrade": "0",
-        "cuttable_count": "255",
+        "cuttable_count": "5",
         "golden_hammer_flag": "미적용",
         "scroll_resilience_count": "0",
         "scroll_upgradeable_count": "0",
@@ -13665,7 +13665,7 @@
         "item_equipment_slot": "예비 특수 반지",
         "item_name": "컨티뉴어스 링",
         "item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
-        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
+        "item_description": "컨티뉴어스 링 착용 시 120초 동안 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간동안 공격력, 마력, 보스 몬스터 공격 시 데미지를 증가시킨다.\r\n4레벨 이상의 컨티뉴어스 링을 장착하면 액티브 특수 스킬 반지를 장착할 수 있는 추가 특수 스킬 반지 슬롯 개방",
         "item_shape_name": "컨티뉴어스 링",
         "item_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODIEMI",
         "item_gender": null,
@@ -13800,18 +13800,18 @@
     "title": {
       "title_name": "예티X핑크빈",
       "title_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KGICLBGC",
-      "title_description": "예티와 핑크빈 모두 내 마음 한구석에 남아있네. 예티와 핑크빈을 추억하며.\r\n올스탯 +20\n최대 HP/최대 MP +1000\n공격력/마력+10\n보스 몬스터 데미지+10%",
+      "title_description": "예티와 핑크빈 모두 내 마음 한구석에 남아있네. 예티와 핑크빈을 추억하며.\r\r\n올스탯 +20\r\n최대 HP/최대 MP +1000\r\n공격력/마력+10\r\n보스 몬스터 데미지+10%",
       "date_expire": null,
       "date_option_expire": null,
       "title_shape_name": "사 버렸어",
       "title_shape_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KGICLPMD",
-      "title_shape_description": "애니메이션 장송의 프리렌\n콜라보 기념 칭호이다.",
+      "title_shape_description": "애니메이션 장송의 프리렌\r\n콜라보 기념 칭호이다.",
       "preset_no": 1
     },
     "title_preset1": {
       "title_name": "예티X핑크빈",
       "title_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KGICLBGC",
-      "title_description": "예티와 핑크빈 모두 내 마음 한구석에 남아있네. 예티와 핑크빈을 추억하며.\r\n올스탯 +20\n최대 HP/최대 MP +1000\n공격력/마력+10\n보스 몬스터 데미지+10%",
+      "title_description": "예티와 핑크빈 모두 내 마음 한구석에 남아있네. 예티와 핑크빈을 추억하며.\r\r\n올스탯 +20\r\n최대 HP/최대 MP +1000\r\n공격력/마력+10\r\n보스 몬스터 데미지+10%",
       "date_expire": null,
       "date_option_expire": null,
       "title_shape_name": null,
@@ -13961,86 +13961,6 @@
         "custom_origin": []
       },
       {
-        "cash_item_equipment_part": "방패",
-        "cash_item_equipment_slot": "보조무기",
-        "cash_item_name": "투명 방패",
-        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPLJHIG",
-        "cash_item_description": "방패 및 소울링, 컨트롤러 외에도 보조무기를 착용 중이라면 투명 방패를 착용할 수 있습니다.",
-        "cash_item_option": [],
-        "date_expire": null,
-        "date_option_expire": null,
-        "cash_item_label": null,
-        "coloring_prism_flag": "0",
-        "cash_item_coloring_prism": null,
-        "effect_prism_flag": "0",
-        "cash_item_effect_prism": null,
-        "item_gender": null,
-        "skills": [],
-        "freestyle_flag": "0",
-        "emotion_name": null,
-        "custom_origin": []
-      },
-      {
-        "cash_item_equipment_part": "무기",
-        "cash_item_equipment_slot": "무기",
-        "cash_item_name": "카오스 크레센트",
-        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEICIAMA",
-        "cash_item_description": "모든 무기에 착용이 가능한 무기이다.\n착용 시 특별한 카오스 이펙트가 출력된다.\n단, 안드로이드에 착용 시 특수 이펙트는 출력되지 않는다.",
-        "cash_item_option": [],
-        "date_expire": null,
-        "date_option_expire": null,
-        "cash_item_label": "마스터라벨",
-        "coloring_prism_flag": "0",
-        "cash_item_coloring_prism": null,
-        "effect_prism_flag": "0",
-        "cash_item_effect_prism": null,
-        "item_gender": null,
-        "skills": [],
-        "freestyle_flag": "0",
-        "emotion_name": null,
-        "custom_origin": []
-      },
-      {
-        "cash_item_equipment_part": "반지",
-        "cash_item_equipment_slot": "반지1",
-        "cash_item_name": "혈맹의 반지",
-        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODPHOG",
-        "cash_item_description": "혈맹의 수호로 반지 착용자는 사냥 시 10%의 혈맹 보너스 경험치를 획득할 수 있다. 혈맹의 반지 착용자가 파티에 늘어날수록 한 명 당 5%씩의 혈맹 보너스 경험치를 추가로 받을 수 있다. 혈맹의 반지는 1개만 착용할 수 있고 파티원이 동일한 맵 내에 위치해야 효과를 받을 수 있다.\r\n \r\n본인 착용시 10% 보너스 경험치\r\n 1인 추가 착용 시 15% 보너스 경험치\r\n 2인 추가 착용 시 20% 보너스 경험치\r\n 3인 추가 착용 시 25% 보너스 경험치\r\n 4인 추가 착용 시 30% 보너스 경험치",
-        "cash_item_option": [],
-        "date_expire": null,
-        "date_option_expire": null,
-        "cash_item_label": null,
-        "coloring_prism_flag": "0",
-        "cash_item_coloring_prism": null,
-        "effect_prism_flag": "0",
-        "cash_item_effect_prism": null,
-        "item_gender": null,
-        "skills": [],
-        "freestyle_flag": "0",
-        "emotion_name": null,
-        "custom_origin": []
-      },
-      {
-        "cash_item_equipment_part": "반지",
-        "cash_item_equipment_slot": "반지2",
-        "cash_item_name": "경험치 부스트 링(15%)",
-        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEODPENC",
-        "cash_item_description": "장착 후 사냥 시 경험치 부스트 링의 효과를 받아 15% 추가 경험치를 획득한다.\n단, 부스트 링 종류의 반지는 중복하여 장착할 수 없습니다.",
-        "cash_item_option": [],
-        "date_expire": null,
-        "date_option_expire": null,
-        "cash_item_label": null,
-        "coloring_prism_flag": "0",
-        "cash_item_coloring_prism": null,
-        "effect_prism_flag": "0",
-        "cash_item_effect_prism": null,
-        "item_gender": null,
-        "skills": [],
-        "freestyle_flag": "0",
-        "emotion_name": null,
-        "custom_origin": []
-      },
-      {
         "cash_item_equipment_part": "반지",
         "cash_item_equipment_slot": "반지3",
         "cash_item_name": "블루 아카이브 학생 이름표 명찰 반지",
@@ -14087,7 +14007,7 @@
         "cash_item_equipment_slot": "모자",
         "cash_item_name": "체리 스노우 크리스탈",
         "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPCKHJH",
-        "cash_item_description": "착용 시 스노우돔 이펙트와 함께 공중에 떠있을 수 있습니다.\n일부 세트와 함께 착용 시, 이펙트와 공중에 떠 있는 효과를 받을 수 없는 아이템입니다.",
+        "cash_item_description": "착용 시 스노우돔 이펙트와 함께 공중에 떠있을 수 있습니다.\r\n일부 세트와 함께 착용 시, 이펙트와 공중에 떠 있는 효과를 받을 수 없는 아이템입니다.",
         "cash_item_option": [],
         "date_expire": null,
         "date_option_expire": null,
@@ -14108,26 +14028,6 @@
         "cash_item_name": "웃는 얼굴가면",
         "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPDJPKG",
         "cash_item_description": null,
-        "cash_item_option": [],
-        "date_expire": null,
-        "date_option_expire": null,
-        "cash_item_label": null,
-        "coloring_prism_flag": "0",
-        "cash_item_coloring_prism": null,
-        "effect_prism_flag": "0",
-        "cash_item_effect_prism": null,
-        "item_gender": null,
-        "skills": [],
-        "freestyle_flag": "0",
-        "emotion_name": null,
-        "custom_origin": []
-      },
-      {
-        "cash_item_equipment_part": "무기",
-        "cash_item_equipment_slot": "무기",
-        "cash_item_name": "메이플 대학 학생 카드",
-        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEICIBKJ",
-        "cash_item_description": "모든 무기에 착용이 가능하다.",
         "cash_item_option": [],
         "date_expire": null,
         "date_option_expire": null,
@@ -14199,26 +14099,6 @@
         "effect_prism_flag": "0",
         "cash_item_effect_prism": null,
         "item_gender": "여",
-        "skills": [],
-        "freestyle_flag": "0",
-        "emotion_name": null,
-        "custom_origin": []
-      },
-      {
-        "cash_item_equipment_part": "무기",
-        "cash_item_equipment_slot": "무기",
-        "cash_item_name": "꿈의 데뷔",
-        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEICIDOE",
-        "cash_item_description": "모든 무기에 착용이 가능하다.",
-        "cash_item_option": [],
-        "date_expire": null,
-        "date_option_expire": null,
-        "cash_item_label": "스페셜라벨",
-        "coloring_prism_flag": "0",
-        "cash_item_coloring_prism": null,
-        "effect_prism_flag": "0",
-        "cash_item_effect_prism": null,
-        "item_gender": null,
         "skills": [],
         "freestyle_flag": "0",
         "emotion_name": null,
@@ -14352,7 +14232,7 @@
         "cash_item_equipment_slot": "눈장식",
         "cash_item_name": "티어 스텔라",
         "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPAJEGJ",
-        "cash_item_description": "메이플스토리 & 진\n\n표정을 짓는 중에는 출력되지 않는 아이템입니다.",
+        "cash_item_description": "메이플스토리 & 진\r\n\r\n표정을 짓는 중에는 출력되지 않는 아이템입니다.",
         "cash_item_option": [],
         "date_expire": null,
         "date_option_expire": null,
@@ -14422,6 +14302,46 @@
         "date_expire": null,
         "date_option_expire": null,
         "cash_item_label": "마스터라벨",
+        "coloring_prism_flag": "0",
+        "cash_item_coloring_prism": null,
+        "effect_prism_flag": "0",
+        "cash_item_effect_prism": null,
+        "item_gender": null,
+        "skills": [],
+        "freestyle_flag": "0",
+        "emotion_name": null,
+        "custom_origin": []
+      },
+      {
+        "cash_item_equipment_part": "무기",
+        "cash_item_equipment_slot": "무기",
+        "cash_item_name": "카오스 크레센트",
+        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEICIAMA",
+        "cash_item_description": "모든 무기에 착용이 가능한 무기이다.\r\n착용 시 특별한 카오스 이펙트가 출력된다.\r\n단, 안드로이드에 착용 시 특수 이펙트는 출력되지 않는다.",
+        "cash_item_option": [],
+        "date_expire": null,
+        "date_option_expire": null,
+        "cash_item_label": "마스터라벨",
+        "coloring_prism_flag": "0",
+        "cash_item_coloring_prism": null,
+        "effect_prism_flag": "0",
+        "cash_item_effect_prism": null,
+        "item_gender": null,
+        "skills": [],
+        "freestyle_flag": "0",
+        "emotion_name": null,
+        "custom_origin": []
+      },
+      {
+        "cash_item_equipment_part": "방패",
+        "cash_item_equipment_slot": "보조무기",
+        "cash_item_name": "투명 방패",
+        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEPLJHIG",
+        "cash_item_description": "방패 및 소울링, 컨트롤러 외에도 보조무기를 착용 중이라면 투명 방패를 착용할 수 있습니다.",
+        "cash_item_option": [],
+        "date_expire": null,
+        "date_option_expire": null,
+        "cash_item_label": null,
         "coloring_prism_flag": "0",
         "cash_item_coloring_prism": null,
         "effect_prism_flag": "0",
@@ -14533,6 +14453,26 @@
         "freestyle_flag": "0",
         "emotion_name": null,
         "custom_origin": []
+      },
+      {
+        "cash_item_equipment_part": "무기",
+        "cash_item_equipment_slot": "무기",
+        "cash_item_name": "메이플 대학 학생 카드",
+        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEICIBKJ",
+        "cash_item_description": "모든 무기에 착용이 가능하다.",
+        "cash_item_option": [],
+        "date_expire": null,
+        "date_option_expire": null,
+        "cash_item_label": null,
+        "coloring_prism_flag": "0",
+        "cash_item_coloring_prism": null,
+        "effect_prism_flag": "0",
+        "cash_item_effect_prism": null,
+        "item_gender": null,
+        "skills": [],
+        "freestyle_flag": "0",
+        "emotion_name": null,
+        "custom_origin": []
       }
     ],
     "additional_cash_item_equipment_preset_2": [
@@ -14631,6 +14571,26 @@
         "effect_prism_flag": "0",
         "cash_item_effect_prism": null,
         "item_gender": "여",
+        "skills": [],
+        "freestyle_flag": "0",
+        "emotion_name": null,
+        "custom_origin": []
+      },
+      {
+        "cash_item_equipment_part": "무기",
+        "cash_item_equipment_slot": "무기",
+        "cash_item_name": "꿈의 데뷔",
+        "cash_item_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEICIDOE",
+        "cash_item_description": "모든 무기에 착용이 가능하다.",
+        "cash_item_option": [],
+        "date_expire": null,
+        "date_option_expire": null,
+        "cash_item_label": "스페셜라벨",
+        "coloring_prism_flag": "0",
+        "cash_item_coloring_prism": null,
+        "effect_prism_flag": "0",
+        "cash_item_effect_prism": null,
+        "item_gender": null,
         "skills": [],
         "freestyle_flag": "0",
         "emotion_name": null,
@@ -15062,7 +15022,7 @@
       {
         "symbol_name": "아케인심볼 : 소멸의 여로",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDJHOA",
-        "symbol_description": "소멸의 여로 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "소멸의 여로 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": null,
         "symbol_force": "220",
         "symbol_level": 20,
@@ -15075,12 +15035,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 411
+        "symbol_require_growth_count": 411,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "아케인심볼 : 츄츄 아일랜드",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDJHOD",
-        "symbol_description": "츄츄 아일랜드 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "츄츄 아일랜드 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": null,
         "symbol_force": "220",
         "symbol_level": 20,
@@ -15093,12 +15054,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 411
+        "symbol_require_growth_count": 411,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "아케인심볼 : 레헬른",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDJHOC",
-        "symbol_description": "레헬른 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "레헬른 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": null,
         "symbol_force": "220",
         "symbol_level": 20,
@@ -15111,12 +15073,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 411
+        "symbol_require_growth_count": 411,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "아케인심볼 : 아르카나",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDJHOF",
-        "symbol_description": "아르카나 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "아르카나 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": null,
         "symbol_force": "220",
         "symbol_level": 20,
@@ -15129,12 +15092,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 411
+        "symbol_require_growth_count": 411,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "아케인심볼 : 모라스",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDJHOE",
-        "symbol_description": "모라스 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "모라스 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": null,
         "symbol_force": "220",
         "symbol_level": 20,
@@ -15147,12 +15111,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 411
+        "symbol_require_growth_count": 411,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "아케인심볼 : 에스페라",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDJHOH",
-        "symbol_description": "에스페라 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "에스페라 지역의 아케인심볼이다. 아케인심볼은 아케인포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 아케인심볼을 더블 클릭하면 성장시킬 수 있다. 아케인심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r아케인심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": null,
         "symbol_force": "220",
         "symbol_level": 20,
@@ -15165,12 +15130,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 411
+        "symbol_require_growth_count": 411,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "어센틱심볼 : 세르니움",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDIHOB",
-        "symbol_description": "세르니움 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "세르니움 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": "성장 레벨 11 이상: 선택받은 세렌 공격 시 데미지 +20%, 추가 경험치 획득 +10%",
         "symbol_force": "110",
         "symbol_level": 11,
@@ -15183,12 +15149,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 1309
+        "symbol_require_growth_count": 1309,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "어센틱심볼 : 아르크스",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDIHOA",
-        "symbol_description": "아르크스 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "아르크스 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": "성장 레벨 11 이상: 감시자 칼로스 공격 시 데미지 +20%, 추가 경험치 획득 +10%",
         "symbol_force": "110",
         "symbol_level": 11,
@@ -15201,12 +15168,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 1309
+        "symbol_require_growth_count": 1309,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "어센틱심볼 : 오디움",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDIHOD",
-        "symbol_description": "오디움 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "오디움 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": "성장 레벨 11 이상: 최초의 대적자 공격 시 데미지 +20%, 추가 경험치 획득 +10%",
         "symbol_force": "110",
         "symbol_level": 11,
@@ -15219,12 +15187,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 1309
+        "symbol_require_growth_count": 1309,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "어센틱심볼 : 도원경",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDIHOC",
-        "symbol_description": "도원경 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "도원경 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": "성장 레벨 11 이상: 카링 공격 시 데미지 +20%, 추가 경험치 획득 +10%",
         "symbol_force": "110",
         "symbol_level": 11,
@@ -15237,12 +15206,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 1309
+        "symbol_require_growth_count": 1309,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "어센틱심볼 : 아르테리아",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDIHOF",
-        "symbol_description": "아르테리아 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "아르테리아 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": "성장 레벨 11 이상: 찬란한 흉성, 벨로나 공격 시 데미지 +20%, 추가 경험치 획득 +10%",
         "symbol_force": "110",
         "symbol_level": 11,
@@ -15255,12 +15225,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 1309
+        "symbol_require_growth_count": 1309,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "어센틱심볼 : 카르시온",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDIHOE",
-        "symbol_description": "카르시온 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_description": "카르시온 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
         "symbol_other_effect_description": "성장 레벨 11 이상: 림보 공격 시 데미지 +20%, 추가 경험치 획득 +10%",
         "symbol_force": "110",
         "symbol_level": 11,
@@ -15273,12 +15244,13 @@
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
         "symbol_growth_count": 0,
-        "symbol_require_growth_count": 1309
+        "symbol_require_growth_count": 1309,
+        "symbol_authentic_spectrum": []
       },
       {
         "symbol_name": "그랜드 어센틱심볼 : 탈라하트",
         "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDPHOB",
-        "symbol_description": "탈라하트 지역의 그랜드 어센틱심볼이다. 그랜드 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 메소 획득량, 아이템 드롭률,추가 경험치 획득을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 그랜드 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 그랜드 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.",
+        "symbol_description": "탈라하트 지역의 그랜드 어센틱심볼이다. 그랜드 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 메소 획득량, 아이템 드롭률, 추가 경험치 획득을 증가시켜준다.\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 그랜드 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 그랜드 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.",
         "symbol_other_effect_description": "성장 레벨 11 이상: 발드릭스 공격 시 데미지 +20%",
         "symbol_force": "90",
         "symbol_level": 9,
@@ -15290,8 +15262,9 @@
         "symbol_drop_rate": "13%",
         "symbol_meso_rate": "13%",
         "symbol_exp_rate": "42%",
-        "symbol_growth_count": 1336,
-        "symbol_require_growth_count": 909
+        "symbol_growth_count": 1356,
+        "symbol_require_growth_count": 909,
+        "symbol_authentic_spectrum": []
       }
     ]
   },
@@ -15636,7 +15609,7 @@
         "ability_value": "버프 스킬의 지속 시간 38% 증가"
       }
     ],
-    "remain_fame": 2439657,
+    "remain_fame": 2447367,
     "preset_no": 2,
     "ability_preset_1": {
       "ability_preset_grade": "레전드리",
@@ -15738,6 +15711,7 @@
         "stat_grade": 20
       }
     ],
+    "character_hexa_stat_core_4": [],
     "preset_hexa_stat_core": [
       {
         "slot_id": "0",
@@ -15803,7 +15777,8 @@
         "sub_stat_level_2": 10,
         "stat_grade": 20
       }
-    ]
+    ],
+    "preset_hexa_stat_core_4": []
   },
   "character/link-skill": {
     "date": null,
@@ -16323,7 +16298,7 @@
           "DEX 25 증가",
           "공격력 15 증가",
           "보스 몬스터 공격 시 데미지 40% 증가",
-          "버프 지속시간 31% 증가",
+          "버프 지속시간 32% 증가",
           "방어율 무시 40% 증가"
         ]
       },
