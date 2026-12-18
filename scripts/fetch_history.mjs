@@ -199,7 +199,7 @@ function summarize(raw, levelOf) {
     for (const r of raw[type]) {
       const s = entry(r)[type];
       s.uses++;
-      if (r.result?.includes('상승')) s.gradeUps++;
+      if (r.result?.includes('상승') || r.result === '성공') s.gradeUps++;
       if (type === 'cube' && r.kind) s.byKind[r.kind] = (s.byKind[r.kind] ?? 0) + 1;
       if (!s.last || r.date > s.last) s.last = r.date;
       if (type === 'potential') {

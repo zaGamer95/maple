@@ -102,9 +102,9 @@
       },
       "potential": {
         "uses": 283,
-        "gradeUps": 0,
+        "gradeUps": 3,
         "last": "2026-12-17T18:00:06.937+09:00",
-        "meso": 7809700000,
+        "meso": 7768150000,
         "mesoUnknown": 0
       }
     },
@@ -124,7 +124,7 @@
       },
       "cube": {
         "uses": 78,
-        "gradeUps": 0,
+        "gradeUps": 1,
         "byKind": {
           "수상한 에디셔널 큐브": 70,
           "카르마 화이트 에디셔널 큐브": 8
@@ -343,7 +343,7 @@
       },
       "cube": {
         "uses": 18,
-        "gradeUps": 0,
+        "gradeUps": 1,
         "byKind": {
           "수상한 큐브": 18
         },
@@ -521,7 +521,7 @@
       },
       "cube": {
         "uses": 141,
-        "gradeUps": 0,
+        "gradeUps": 1,
         "byKind": {
           "카르마 블랙 큐브": 74,
           "카르마 화이트 에디셔널 큐브": 67
@@ -560,9 +560,9 @@
       },
       "potential": {
         "uses": 112,
-        "gradeUps": 0,
+        "gradeUps": 2,
         "last": "2026-05-10T04:27:22.805+09:00",
-        "meso": 9231600000,
+        "meso": 9167900000,
         "mesoUnknown": 0
       }
     },
@@ -674,7 +674,7 @@
       },
       "cube": {
         "uses": 61,
-        "gradeUps": 0,
+        "gradeUps": 1,
         "byKind": {
           "카르마 화이트 에디셔널 큐브": 61
         },

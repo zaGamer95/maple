@@ -59,7 +59,7 @@ export function potentialResetCost(r, level) {
   const after = additional ? r.additionalGrade : r.grade;
   let g = GRADES.indexOf(after);
   if (g < 0) return null;
-  if (r.result?.includes('상승')) g = Math.max(0, g - 1);
+  if (r.result?.includes('상승') || r.result === '성공') g = Math.max(0, g - 1);
   return RESET_COST[additional ? '에디셔널' : '잠재능력'][levelBand(level)][g] * 10_000;
 }
 
