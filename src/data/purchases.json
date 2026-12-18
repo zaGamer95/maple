@@ -446,5 +446,113 @@
     "characterId": "자그3",
     "type": "sell",
     "feeRate": 0.03
+  },
+  {
+    "id": "p39",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "골든 클로버 벨트 (+4) 18성",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 1599999999,
+    "priceText": "15억 9999만 9999",
+    "comment": "챌섭 시작 자본 350억 메소로 구매",
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p40",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "핑크빛 성배",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 7777777,
+    "priceText": "777만 7777",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p41",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "마력이 깃든 안대 (+4) 12성",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 4333333333,
+    "priceText": "43억 3333만 3333",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p42",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "루즈 컨트롤 머신 마크 18성",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 3888888888,
+    "priceText": "38억 8888만 8888",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p43",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "데이브레이크 펜던트 (+6) 18성",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 1699999999,
+    "priceText": "16억 9999만 9999",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p44",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "도미네이터 펜던트 (+6) 18성",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 2000000000,
+    "priceText": "20억",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p45",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "에스텔라 이어링 (+7) 18성",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 1900000000,
+    "priceText": "19억",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p46",
+    "date": "2026-12-17",
+    "dateText": "26.12.17",
+    "itemName": "여명의 가디언 엔젤 링 (+3) 18성",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 1888888888,
+    "priceText": "18억 8888만 8888",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
+  },
+  {
+    "id": "p47",
+    "date": "2026-12-18",
+    "dateText": "26.12.18",
+    "itemName": "미트라의 분노 : 도적",
+    "detail": "챌린저스 월드 시즌5 호영 · 월드 통합 경매장(W) 구매",
+    "price": 1899999999,
+    "priceText": "18억 9999만 9999",
+    "comment": null,
+    "characterId": null,
+    "type": "buy"
   }
 ]
