@@ -11,6 +11,9 @@ on:
       history_budget:
         description: '강화 기록 조회에 쓸 최대 호출 수 (0 이면 건너뜀)'
         default: '500'
+      history_refetch_from:
+        description: '강화 기록을 이 날짜(YYYY-MM-DD)부터 다시 받기 (캐릭터 추가 시, 비우면 이어서)'
+        default: ''
 
 permissions:
   contents: write # 강화 기록을 저장소에 커밋
@@ -64,6 +67,8 @@ jobs:
         env:
           NEXON_API_KEY: ${{ secrets.NEXON_API_KEY }}
           HISTORY_BUDGET: ${{ inputs.history_budget || '500' }}
+          HISTORY_CHARACTERS: '자그3,도술과고기'
+          HISTORY_REFETCH_FROM: ${{ inputs.history_refetch_from || '' }}
       - name: Commit fetched data
         if: steps.plan.outputs.fetch == 'true'
         run: |

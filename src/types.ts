@@ -16,6 +16,8 @@ export interface Character {
   unionPower: number | null;
   isMain: boolean;
   excludeFromUnion: boolean;
+  /** 엘리시움이 아닌 월드 (챌린저스 등). 유니온 계산에서 뺀다 */
+  world?: string | null;
   /** 부위 → 자유 텍스트 (예: "10성 9/0") */
   equip: Record<string, string>;
 }

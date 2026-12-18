@@ -9,8 +9,11 @@ import type { Character } from '../types';
  */
 export const UNION_SLOTS = 42;
 
+/** 본 월드(엘리시움)가 아닌 캐릭터 */
+export const otherWorld = (c: Character) => !!c.world && c.world !== '엘리시움';
+
 function isEligible(c: Character): boolean {
-  if (c.excludeFromUnion) return false;
+  if (c.excludeFromUnion || otherWorld(c)) return false;
   return (c.level ?? 0) >= (c.job === '제로' ? 130 : 60);
 }
 
@@ -34,6 +37,6 @@ export function unionLevel(characters: Character[]): number {
 /** 참고용: 유니온 포함 여부와 상관없이 모든 캐릭터 레벨 합 */
 export function levelTotal(characters: Character[]): number {
   return characters
-    .filter((c) => !c.excludeFromUnion)
+    .filter((c) => !c.excludeFromUnion && !otherWorld(c))
     .reduce((sum, c) => sum + (c.level ?? 0), 0);
 }

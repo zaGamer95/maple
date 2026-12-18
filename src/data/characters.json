@@ -1367,5 +1367,27 @@
     "isMain": false,
     "excludeFromUnion": false,
     "equip": {}
+  },
+  {
+    "id": "도술과고기",
+    "name": "도술과고기",
+    "jobGroup": "아니마",
+    "job": "호영",
+    "unionEffect": null,
+    "linkEffect": null,
+    "plan": "챌섭 시즌5",
+    "level": null,
+    "note": "챌린저스 월드 (시즌5, 2026-12-17 시작)",
+    "guild": null,
+    "boss": {
+      "karut": null,
+      "stoneDesire": null,
+      "lucidWillSlime": null
+    },
+    "unionPower": null,
+    "isMain": false,
+    "excludeFromUnion": false,
+    "world": "챌린저스",
+    "equip": {}
   }
 ]

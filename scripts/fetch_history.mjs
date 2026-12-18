@@ -3,6 +3,7 @@
 // 사용법: NEXON_API_KEY=... node scripts/fetch_history.mjs
 //   HISTORY_BUDGET     이번 실행에서 쓸 최대 호출 수 (기본 500, 개발 키 하루 한도 1000)
 //   HISTORY_CHARACTERS 기록을 남길 캐릭터, 쉼표 구분 (기본 "자그3")
+//   HISTORY_REFETCH_FROM 이 날짜(YYYY-MM-DD)부터 다시 받는다. 캐릭터를 새로 추가했을 때 (이미 받은 기록은 id 로 중복 제거)
 //
 // - API 키를 발급한 계정의 기록만 조회된다.
 // - 오늘 기록은 아직 쌓이는 중이라 어제까지만 받는다. 이미 받은 날짜는 다시 받지 않는다.
@@ -26,6 +27,7 @@ const TYPES = {
 
 const key = process.env.NEXON_API_KEY;
 let budget = Number(process.env.HISTORY_BUDGET ?? 500);
+const refetchFrom = /^\d{4}-\d{2}-\d{2}$/.test(process.env.HISTORY_REFETCH_FROM ?? '') ? process.env.HISTORY_REFETCH_FROM : null;
 const characters = new Set((process.env.HISTORY_CHARACTERS ?? '자그3').split(',').map((s) => s.trim()));
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -235,6 +237,7 @@ async function main() {
     const st = (state[type] ??= { firstDate: null, lastDate: null, error: null });
     const seen = new Set(raw[type].map((r) => r.id));
     let date = st.lastDate ? nextDay(st.lastDate) : def.start;
+    if (st.lastDate && refetchFrom && refetchFrom < date) date = refetchFrom < (st.firstDate ?? def.start) ? (st.firstDate ?? def.start) : refetchFrom;
     let days = 0;
     let added = 0;
     try {
