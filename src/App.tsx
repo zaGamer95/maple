@@ -11,6 +11,7 @@ import Hunts from './pages/Hunts';
 import Tools from './pages/Tools';
 import SundayMaple from './pages/SundayMaple';
 import Challengers from './pages/Challengers';
+import EmpressRoute from './pages/EmpressRoute';
 
 const NAV = [
   { to: '/', label: '대시보드', end: true },
@@ -21,6 +22,7 @@ const NAV = [
   { to: '/upgrade', label: '장비 교체' },
   { to: '/sunday', label: '썬데이' },
   { to: '/challengers', label: '챌섭 S5' },
+  { to: '/empress', label: '여축 루트' },
   { to: '/tools', label: '계산기' },
   { to: '/prices', label: '시세' },
   { to: '/todo', label: '할 일' },
@@ -89,6 +91,7 @@ export default function App() {
           <Route path="/hunts" element={<Hunts />} />
           <Route path="/sunday" element={<SundayMaple />} />
           <Route path="/challengers" element={<Challengers />} />
+          <Route path="/empress" element={<EmpressRoute />} />
           <Route path="/todo" element={<ComingSoon title="할 일" phase={5} />} />
           <Route path="*" element={<ComingSoon title="페이지를 찾을 수 없어요" />} />
         </Routes>

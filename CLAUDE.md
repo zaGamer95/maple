@@ -78,6 +78,7 @@
 - 시즌4 = 2026 여름 (06-18 ~ 09-17, 13주, 공식 공지 News/Event/1349). 시즌5 = 2026-12-17 ~ 2027-03-18 점검 전 (12-12 쇼케이스에서 확정)
 - 고정 정보는 src/data/challengersSeason.json (seasonConfirmed·keyDates·highlights), 체크리스트·시즌 기록은 src/data/challengers.json (웹에서 수정 → JSON 내보내기)
 - 시즌5 캐릭터: 호영 (2026-12-17 시작, 자본 350억 메소 이동). 구매 기록은 purchases.json (characterId null, detail 에 "챌린저스 월드 시즌5 호영")
+- 여축 루트 탭 (src/data/empressRoute.json): 챌섭 시그너스 150 + 나인하트 고귀한 정신 6연퀘 → 여축 30. 딸농 사용·미사용 2루트
 - 본섭 캐릭터 48개 모두 엘리시움. 자그666 의 도전자 세트는 2026-11-18 만료로 삭제됨 (사용자 확인)
 
 ## 시세 탭 (src/data/prices.json)
