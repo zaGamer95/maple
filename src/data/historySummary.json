@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:08:00.351Z",
+  "updatedAt": "2026-12-19T23:45:07.127Z",
   "characters": [
     "자그3",
     "도술과고기"
@@ -7,17 +7,17 @@
   "state": {
     "starforce": {
       "firstDate": "2024-10-16",
-      "lastDate": "2026-12-18",
+      "lastDate": "2026-12-19",
       "error": null
     },
     "cube": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-18",
+      "lastDate": "2026-12-19",
       "error": null
     },
     "potential": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-18",
+      "lastDate": "2026-12-19",
       "error": null
     }
   },
@@ -49,6 +49,94 @@
         "gradeUps": 0,
         "last": null,
         "meso": 0,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
+      "item": "데이브레이크 펜던트",
+      "level": 140,
+      "starforce": {
+        "attempts": 0,
+        "success": 0,
+        "fail": 0,
+        "destroy": 0,
+        "maxStar": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 33,
+        "gradeUps": 0,
+        "byKind": {
+          "메멘토 브론즈 에디셔널 큐브 (200제)": 33
+        },
+        "last": "2026-12-19T20:12:00.947+09:00"
+      },
+      "potential": {
+        "uses": 0,
+        "gradeUps": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
+      "item": "마력이 깃든 안대",
+      "level": 160,
+      "starforce": {
+        "attempts": 1,
+        "success": 1,
+        "fail": 0,
+        "destroy": 0,
+        "maxStar": 17,
+        "last": "2026-12-19T10:31:15.104+09:00",
+        "meso": 0,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 0,
+        "gradeUps": 0,
+        "byKind": {},
+        "last": null
+      },
+      "potential": {
+        "uses": 0,
+        "gradeUps": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
+      "item": "미트라의 분노 : 도적",
+      "level": 200,
+      "starforce": {
+        "attempts": 0,
+        "success": 0,
+        "fail": 0,
+        "destroy": 0,
+        "maxStar": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 6,
+        "gradeUps": 0,
+        "byKind": {
+          "카르마 블랙 큐브": 6
+        },
+        "last": "2026-12-19T19:55:09.6+09:00"
+      },
+      "potential": {
+        "uses": 15,
+        "gradeUps": 0,
+        "last": "2026-12-19T21:43:48.855+09:00",
+        "meso": 1122000000,
         "mesoUnknown": 0
       }
     },
