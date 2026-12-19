@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:49:06.897Z",
+  "updatedAt": "2026-12-19T00:08:00.351Z",
   "characters": [
     "자그3",
     "도술과고기"
@@ -7,17 +7,17 @@
   "state": {
     "starforce": {
       "firstDate": "2024-10-16",
-      "lastDate": "2026-12-17",
+      "lastDate": "2026-12-18",
       "error": null
     },
     "cube": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-17",
+      "lastDate": "2026-12-18",
       "error": null
     },
     "potential": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-17",
+      "lastDate": "2026-12-18",
       "error": null
     }
   },
@@ -105,6 +105,36 @@
         "gradeUps": 3,
         "last": "2026-12-17T18:00:06.937+09:00",
         "meso": 7768150000,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
+      "item": "페어리 하트",
+      "level": 100,
+      "starforce": {
+        "attempts": 12,
+        "success": 8,
+        "fail": 4,
+        "destroy": 0,
+        "maxStar": 8,
+        "last": "2026-12-18T13:00:48.088+09:00",
+        "meso": 2332000,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 4,
+        "gradeUps": 0,
+        "byKind": {
+          "메멘토 브론즈 에디셔널 큐브 (200제)": 4
+        },
+        "last": "2026-12-18T13:01:46.367+09:00"
+      },
+      "potential": {
+        "uses": 0,
+        "gradeUps": 0,
+        "last": null,
+        "meso": 0,
         "mesoUnknown": 0
       }
     },
@@ -639,16 +669,16 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 379,
+        "uses": 385,
         "gradeUps": 0,
         "byKind": {
-          "카르마 블랙 큐브": 160,
-          "카르마 화이트 에디셔널 큐브": 87,
+          "카르마 블랙 큐브": 163,
+          "카르마 화이트 에디셔널 큐브": 90,
           "메멘토 골드 큐브 (200제)": 79,
           "대적자의 화이트 에디셔널 큐브": 48,
           "대적자의 블랙 큐브": 5
         },
-        "last": "2026-12-16T10:27:37.601+09:00"
+        "last": "2026-12-18T22:41:21.723+09:00"
       },
       "potential": {
         "uses": 1,
