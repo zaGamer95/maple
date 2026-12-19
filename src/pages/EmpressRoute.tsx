@@ -50,6 +50,12 @@ export default function EmpressRoute() {
 
       <div className="columns">
         <div className="card">
+          <h2 className="small-head">공유 가이드 요약 (12-19)</h2>
+          <ul className="chal-notes">
+            {data.guide.map((g) => (
+              <li key={g}>{g}</li>
+            ))}
+          </ul>
           <h2 className="small-head">여제의 축복 계산</h2>
           <ul className="chal-notes">
             {data.formula.map((f) => (
