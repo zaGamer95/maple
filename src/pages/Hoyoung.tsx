@@ -27,7 +27,7 @@ export default function Hoyoung() {
       </div>
 
       <div className="card">
-        <h2 className="small-head">진단 (가능성 높은 순)</h2>
+        <h2 className="small-head">딜사이클·동선 진단 (가능성 높은 순)</h2>
         <ol className="chal-notes">
           {data.diagnosis.map((d) => (
             <li key={d.title}>
@@ -38,9 +38,25 @@ export default function Hoyoung() {
         </ol>
       </div>
 
+      <div className="card">
+        <h2 className="small-head">시퀀스 점검</h2>
+        <p className="muted small">{data.sequence.note}</p>
+        {data.sequence.rows.map((r) => (
+          <p key={r.name}>
+            <b>{r.name}</b> {r.skills.join(' → ')}
+          </p>
+        ))}
+        <ul className="chal-notes">
+          {data.sequence.verdict.map((v) => (
+            <li key={v}>{v}</li>
+          ))}
+        </ul>
+      </div>
+
       {hexa.length > 0 && (
         <div className="card">
           <h2 className="small-head">HEXA 코어 (NEXON API)</h2>
+          <p className="muted small">{data.specNote}</p>
           <div className="table-wrap">
             <table>
               <thead>
