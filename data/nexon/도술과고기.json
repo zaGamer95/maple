@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T05:13:22.116Z",
+  "fetchedAt": "2026-12-21T07:02:44.084Z",
   "character": "도술과고기",
   "character/stat": {
     "date": null,
@@ -7,15 +7,15 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "25768124"
+        "stat_value": "29159745"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "28631247"
+        "stat_value": "32043674"
       },
       {
         "stat_name": "데미지",
-        "stat_value": "54.00"
+        "stat_value": "55.00"
       },
       {
         "stat_name": "보스 몬스터 데미지",
@@ -23,19 +23,19 @@
       },
       {
         "stat_name": "최종 데미지",
-        "stat_value": "84.18"
+        "stat_value": "104.44"
       },
       {
         "stat_name": "방어율 무시",
-        "stat_value": "98.70"
+        "stat_value": "98.71"
       },
       {
         "stat_name": "크리티컬 확률",
-        "stat_value": "124"
+        "stat_value": "135"
       },
       {
         "stat_name": "크리티컬 데미지",
-        "stat_value": "85.65"
+        "stat_value": "94.65"
       },
       {
         "stat_name": "상태이상 내성",
@@ -47,7 +47,7 @@
       },
       {
         "stat_name": "방어력",
-        "stat_value": "34456"
+        "stat_value": "34484"
       },
       {
         "stat_name": "이동속도",
@@ -83,7 +83,7 @@
       },
       {
         "stat_name": "LUK",
-        "stat_value": "42053"
+        "stat_value": "42120"
       },
       {
         "stat_name": "HP",
@@ -119,7 +119,7 @@
       },
       {
         "stat_name": "아이템 드롭률",
-        "stat_value": "20"
+        "stat_value": "44"
       },
       {
         "stat_name": "메소 획득량",
@@ -131,7 +131,7 @@
       },
       {
         "stat_name": "공격 속도",
-        "stat_value": "7"
+        "stat_value": "8"
       },
       {
         "stat_name": "일반 몬스터 데미지",
@@ -159,15 +159,15 @@
       },
       {
         "stat_name": "무기 숙련도",
-        "stat_value": "90"
+        "stat_value": "91"
       },
       {
         "stat_name": "추가 경험치 획득",
-        "stat_value": "225.00"
+        "stat_value": "260.00"
       },
       {
         "stat_name": "공격력",
-        "stat_value": "4481"
+        "stat_value": "4482"
       },
       {
         "stat_name": "마력",
@@ -1119,6 +1119,522 @@
         "skill_level": 1,
         "skill_effect": null,
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KAPCLAPBMA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      }
+    ]
+  },
+  "character/skill/0": {
+    "date": null,
+    "character_class": "호영",
+    "character_skill_grade": "0",
+    "character_skill": [
+      {
+        "skill_name": "청운회귀",
+        "skill_description": "[마스터 레벨 : 1]\r\n청운골로 돌아간다.",
+        "skill_level": 1,
+        "skill_effect": "사용 시 청운골로 귀환\n재사용 대기시간 600초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHPBLE",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "형상변이",
+        "skill_description": "[마스터 레벨 : 1]\r\n아니마의 특징인 귀와 꼬리, 얼굴 무늬를 감춰 출신을 숨긴다.\n재사용 시 특징을 다시 드러낸다.\n일부 UI에서는 기본적으로 보이지 않는다.",
+        "skill_level": 1,
+        "skill_effect": "귀, 꼬리, 얼굴 무늬를 감춤\n재사용 대기시간 10초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHPBLF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "익스클루시브 스펠",
+        "skill_description": "[마스터 레벨 : 1]\n주변 모든 캐릭터의 공격력과 마력을 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "MP 30 소비하여 2400초 동안 공격력, 마력 4% 증가\n재사용 대기시간 300초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHPBMF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "정령친화",
+        "skill_description": "[마스터 레벨 : 1]\r\n아니마 특유의 친화력으로 소환수 지속시간을 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "소환수 지속시간 10% 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHOBMA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "괴이봉인",
+        "skill_description": "[마스터 레벨 : 10]\r\n풀려난 괴물을 도철의 몸에 다시 봉인하여 도철의 효과를 받는 호영의 능력이 증가한다.",
+        "skill_level": 10,
+        "skill_effect": "공격력 10%, 최종 데미지 10% 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHOBLG",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "정령의 축복",
+        "skill_description": "[마스터 레벨 : 20]\r\n다른 캐릭터를 레벨 10이상 육성하면 스킬포인트 1이 증가한다. 단, 정령의 축복과 여제의 축복중 좋은 효과로 발동된다.",
+        "skill_level": 15,
+        "skill_effect": "공격력 15, 마력 15 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHOBNC",
+        "skill_effect_next": "공격력 16, 마력 16 증가",
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "여제의 축복",
+        "skill_description": "[마스터 레벨 : 30]\r\n다른 시그너스 캐릭터와 미하일 캐릭터를 레벨 5이상 육성하면 스킬포인트 1이 증가한다. 단, 정령의 축복과 여제의 축복중 높은 효과로 발동된다.\r\n다른 시그너스, 미하일 캐릭터의 고귀한 정신에 의해 마스터 레벨이 최대 30까지 확장될 수 있다.",
+        "skill_level": 30,
+        "skill_effect": "공격력 30, 마력 30 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHOBLD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "연합의 의지",
+        "skill_description": "[마스터 레벨 : 1]\r\n연합의 의지에 따라 강한 힘을 발휘한다.",
+        "skill_level": 1,
+        "skill_effect": "영구적으로 힘 5, 민첩 5, 지능 5, 행운 5, 공격력 5, 마력 5 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHOAFA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "링크 매니지먼트",
+        "skill_description": "[마스터 레벨 : 1]\r\n월드 내 다른 캐릭터의 링크 스킬을 전수 받거나 현재 전수 받고 있는 링크 스킬을 해제할 수 있다.",
+        "skill_level": 1,
+        "skill_effect": "자신의 링크 스킬 전수 상태를 관리",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJCLHPDJB",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "어둠의 다크니스 Lv.1",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 8씩 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 8, 마력 8증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "어둠의 다크니스 Lv.2",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 10씩 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 10, 마력 10증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPE",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "어둠의 다크니스 Lv.3",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 18씩 증가시키고 아이템 획득 영역이 증가된다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 18, 마력 18증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "챌린저스",
+        "skill_description": "[마스터 레벨 : 1]\r\n챌린저스 월드에서 사파이어, 다이아몬드, 마스터, 그랜드마스터, 챌린저, 슈퍼챌린저 티어를 달성한 자에게 적용되는 특별한 능력이다.",
+        "skill_level": 1,
+        "skill_effect": "",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOJFC",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "챌린저스 패스 : 특별 지원",
+        "skill_description": "[마스터 레벨 : 1]\r\n챌린저스 월드에서의 여정을 지원하는 특별한 효과다.",
+        "skill_level": 1,
+        "skill_effect": "",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOJFE",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "버닝 BEYOND MAX",
+        "skill_description": "[마스터 레벨 : 1]\r\n버닝 BEYOND MAX! 저 너머의 불꽃이 나를 감싼다.",
+        "skill_level": 1,
+        "skill_effect": "",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOIIA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "리스트레인트 링",
+        "skill_description": "[마스터 레벨 : 6]\r\n일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\n재사용 대기시간 초기화의 효과를 받지 않는다.",
+        "skill_level": 4,
+        "skill_effect": "HP 600 소비, 15초 동안 생성되는 영역 안에서 자신의 공격력이 68%, 마력이 68% 증가, 스킬 재사용 시 영역 재생성 가능, 재생성 대기시간 1초\n재사용 대기시간 120초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHPFJF",
+        "skill_effect_next": "HP 600 소비, 20초 동안 생성되는 영역 안에서 자신의 공격력이 68%, 마력이 68% 증가, 스킬 재사용 시 영역 재생성 가능, 재생성 대기시간 1초\n재사용 대기시간 120초",
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "메이플 휘장",
+        "skill_description": "[마스터 레벨 : 1]\r\n메이플 업적에서 선택한 휘장을 실체화한다.\n실체화된 휘장은 일정 시간 동안 캐릭터 주위에 머무르다가 사라진다. 업적 등급 및 완료 업적에 따라 다양한 휘장을 선택하여 실체화시킬 수 있다.",
+        "skill_level": 1,
+        "skill_effect": "재사용 대기시간 5초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHMCOD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "무기 제련",
+        "skill_description": "[마스터 레벨 : 1]\r\n장비 제작 장인의 기술로 마법의 숫돌을 사용하여 착용하고 있는 무기를 날카롭게 만든다.\n무기 제련은 버프 지속시간 증가의 효과를 받지 않는다.\n메소, 경험치, 드롭률 상승 효과를 지니지 않은 2개의 비약을 사용 중이거나 고급 무기 제련, 장신구 강화, 상급 장신구 강화 스킬의 효과가 적용 중이면 사용할 수 없다.",
+        "skill_level": 1,
+        "skill_effect": "마법의 숫돌 1개 사용, 40분 동안 크리티컬 데미지 3% 증가, 무기, 보조무기 착용 해제 및 교체 시 스킬 효과 소멸\n",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHMCKC",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "컨티뉴어스 링",
+        "skill_description": "[마스터 레벨 : 6]\r\n컨티뉴어스 링 착용 시 반지의 힘이 활성화되기까지 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간 동안 공격력, 마력, 보스 몬스터 공격 시 데미지가 증가한다. 컨티뉴어스 링은 재사용 대기시간 초기화, 재사용 대기시간 감소의 효과를 받지 않는다.",
+        "skill_level": 4,
+        "skill_effect": "컨티뉴어스 링 착용 시 120초 동안 준비, 준비를 마치면 스킬 사용 시 30초 동안 공격력 10%, 마력 10%, 보스 몬스터 공격 시 데미지 36% 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHNCIB",
+        "skill_effect_next": "컨티뉴어스 링 착용 시 120초 동안 준비, 준비를 마치면 스킬 사용 시 30초 동안 공격력 12%, 마력 12%, 보스 몬스터 공격 시 데미지 45% 증가",
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "루나 게더링",
+        "skill_description": "[마스터 레벨 : 1]\r\n루나 쁘띠 펫의 특별한 힘으로 드롭된 아이템이 캐릭터에게 전달된다. 루나 게더링은 재사용 대기시간 초기화 및 재사용 대기시간 감소 효과를 적용받지 않는다.\n사냥 맵이 아닌 일부 맵에서는 사용할 수 없다. 일일 사용 횟수가 정해져 있으며 일일 사용 횟수는 월드 내 다른 캐릭터와 공유된다. 추가로 공격력과 마력이 영구적으로 증가한다.\n자동 사용 모드에서는 재사용 대기시간이 아닐 때 자동으로 루나 게더링이 사용된다.\n자동 사용 모드 온오프 : 마우스 우클릭",
+        "skill_level": 1,
+        "skill_effect": "스킬 사용 시 맵에 드롭되어 있는 모든 아이템을 획득\n재사용 대기시간 90초\n월드 내 일일 사용 횟수 제한 230회\n[패시브 효과 : 공격력 15, 마력 15 증가]",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKAKB",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "루나 익스텐션",
+        "skill_description": "[마스터 레벨 : 1]\r\n루나 쁘띠 펫의 신비한 힘으로 소환되어 있는 솔 야누스 : 새벽의 순환의 고리의 지속 시간이 증가한다. \n추가로 공격력과 마력이 영구적으로 증가한다.",
+        "skill_level": 1,
+        "skill_effect": "루나 게더링 사용 시 순환의 고리 지속 시간 증가, 순환의 고리의 지속 시간은 현재 솔 야누스의 스킬 레벨에 맞게 증가하며, 최대 300초까지 증가 가능\n공격력 15, 마력 15 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKAKC",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "루나 파워업",
+        "skill_description": "[마스터 레벨 : 1]\r\n루나 쁘띠 펫의 영험한 힘으로 공격력과 마력이 영구히 증가한다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 30, 마력 30 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKAKD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "윈터 파워업",
+        "skill_description": "[마스터 레벨 : 1]\r\n겨울을 향한 카운트다운의 염원이 모인 능력이다.",
+        "skill_level": 1,
+        "skill_effect": "획득 경험치 10.0% 증가\r\n일반 몬스터 공격 시 데미지 20% 증가\r\n아케인포스 60 증가\r\n어센틱포스 30 증가\r\n보스 몬스터 공격 시 데미지 20% 증가\r\n몬스터 방어율 무시 20% 증가\r\n몬스터파크 클리어 경험치 25% 증가\r\n아케인리버 일일퀘스트 완료 시 획득 경험치 25%, 획득 심볼 10개 증가\r\n그란디스 일일퀘스트 완료 시 획득 경험치 25%, 획득 심볼 4개 증가\r\n공격력/마력 20 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKCLH",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "아르크스 특제 드링크",
+        "skill_description": "[마스터 레벨 : 1]\r\n아르크스의 특산물로 만든 드링크를 마시고 따뜻한 기운이 온 몸에 퍼진다.",
+        "skill_level": 1,
+        "skill_effect": "공격력/마력 5 증가\r\n보스 몬스터 공격 시 데미지 15% 증가\r\n몬스터 방어율 무시 10% 증가\r\n몬스터파크 퇴장 시 획득하는 경험치 30% 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKCEF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "러스티의 증기 엔진",
+        "skill_description": "[마스터 레벨 : 1]\r\n발굴한 증기 코어로 증기 엔진을 튜닝할수록 점점 더 강해진다.",
+        "skill_level": 1,
+        "skill_effect": "몬스터파크 퇴장 시 획득하는 경험치 30% 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKCFD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "컷인 이펙트",
+        "skill_description": "[마스터 레벨 : 1]\r\n컷인 이펙트 컬렉션에서 저장한 컷인 이펙트를 재생한다. 재사용 대기시간 초기화 및 재사용 대기시간 감소 효과를 받지 않는다.",
+        "skill_level": 1,
+        "skill_effect": "컷인 이펙트 재생\n재사용 대기시간 10초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKFFF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "컷인 이펙트 컬렉션",
+        "skill_description": "[마스터 레벨 : 1]\r\n보유한 컷인 이펙트를 확인하고 재생할 컷인 이펙트를 저장할 수 있다.",
+        "skill_level": 1,
+        "skill_effect": "컷인 이펙트를 관리",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKFFG",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "눈덩이 굴리기",
+        "skill_description": "[마스터 레벨 : 1]\r\n쌓인 눈을 뭉쳐 눈덩이를 굴린다. 스킬 키를 누르고 있으면 이동하는 동안 눈덩이가 점점 커진다.\n\n눈 내린 사막의 도시에서만 사용할 수 있다.",
+        "skill_level": 1,
+        "skill_effect": "키다운하여 눈덩이 굴리기\n적당한 크기의 눈덩이 2개를 합치면 눈사람 완성!",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKFFJ",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "D.Va 메카 가동!",
+        "skill_description": "[마스터 레벨 : 1]\r\n레벨 범위 몬스터를 500마리 처치할 때마다 <융합포>가 발동된다.\n<융합포> 발동 후 일정 확률로 <부스터>가, <부스터> 발동 후 일정 확률로 <마이크로 미사일>이 이어서 재발동된다.\n재발동은 발동 가능 횟수를 소모하지 않는다.\n\n<D.Va 메카 가동!>이 발동될 때마다 궁극기 게이지가 10% 충전되며, 게이지가 가득 차면 NPC/채집 키로 <자폭>을 발동할 수 있다. 게이지는 메이플ID 내 다른 캐릭터와 공유된다.\n<D.Va 메카 가동!> 발동 가능 횟수는 캐릭터당 접속 시 매일 10회씩 충전되며, 최대 50회까지 보유할 수 있다.\n<자폭> 발동 가능 횟수는 메이플ID당 접속 시 매일 1회씩 충전되며, 최대 5회까지 보유할 수 있다.\n\n이벤트 기간이 종료된 후에는 사용할 수 없다.",
+        "skill_level": 1,
+        "skill_effect": "<융합포> <부스터> <마이크로 미사일> 최대 15마리의 적을 3000% 데미지로 6번 공격하는 타격이 6회 발동\n<자폭> 최대 15마리의 적을 3000% 데미지로 6번 공격하는 타격이 6회 발동",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKEMA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      }
+    ]
+  },
+  "character/skill/4": {
+    "date": null,
+    "character_class": "호영",
+    "character_skill_grade": "4",
+    "character_skill": [
+      {
+        "skill_name": "멸화염 : 천",
+        "skill_description": "[마스터 레벨 : 30]\r\n[천 속성 도술] 부채를 크게 휘둘러 부정한 것들을 멸하는 큰 화염을 일으킨다. 공중에서만 사용할 수 있다.\n사용 중 위쪽 방향키와 함께 스킬 키를 한 번 더 누르면 자신이 직접 공중으로 솟아오르는 멸화염 : 실로 연계되며 멸화염 :실로 연계하지 않을 경우 분신이 공격하는 멸화염 :허로 연계된다.\n재사용 대기시간 초기화의 효과를 받지 않는다.",
+        "skill_level": 32,
+        "skill_effect": "MP 92 소비, 최대 8명의 적을 374% 데미지로 6번 공격, 사용 후 초상비 및 근두운 사용 초기화\n재사용 대기시간 8초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "멸화염 : 허/실",
+        "skill_description": "[마스터 레벨 : 30]\r\n멸화염 : 천과 스킬 레벨을 공유하는 연계 스킬이다. 멸화염 : 천 사용 후 공중으로 솟아오르며 화염을 일으킨다.\n멸화염 : 허는 공격 반사 상태의 적을 공격해도 피해를 입지 않는다.",
+        "skill_level": 32,
+        "skill_effect": "멸화염 : 천 사용 후 멸화염 : 허 또는 멸화염 : 실로 연계 가능, 최대 8명의 적을 374% 데미지로 6번 공격",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBMA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "금고봉 : 인",
+        "skill_description": "[마스터 레벨 : 30]\r\n[인 속성 도술] 전설의 도사가 사용했다는 신묘한 무기를 소환해 적을 빠르게 난타한다.",
+        "skill_level": 32,
+        "skill_effect": "MP 102 소비, 최대 10명의 적을 288% 데미지로 10번 공격한 후 462% 데미지로 8번 공격하며 마무리 일격\n보스 몬스터 공격 시 데미지 30% 증가\n재사용 대기시간 11초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "둔갑 천근석",
+        "skill_description": "[마스터 레벨 : 20]\r\n천근에 달하는 인면석으로 둔갑 후 급강하 해 지상의 적을 덮친다. 공중에서만 사용할 수 있으며 스킬 키를 직접 누르거나 아래 방향 키를 두 번 연타하여 사용할 수 있다.\n시전 시를 기준으로 일정 범위 안의 적에게만 피해를 줄 수 있다.\n파초풍 : 천, 파초풍 : 실, 멸화염 : 천, 멸화염 : 실 사용 중에서 연계하여 사용할 수 있다.\n커맨드 잠금 : 마우스 우클릭",
+        "skill_level": 22,
+        "skill_effect": "MP 52 소비, 공중에서 사용 시 수직으로 하강하며 최대 7명의 적을 281% 데미지로 6번 공격\n공격당한 적은 10초 동안 1초 마다 272%의 데미지의 출혈 상태 이상\n재사용 대기시간 0.50초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "왜곡 축지부",
+        "skill_description": "[마스터 레벨 : 20]\r\n부적을 공간을 왜곡시키는 축지문으로 둔갑시킨다. 지속시간 중 스킬 재사용 시 자신이 있는 위치에 흔적을 남긴 후 축지문으로 순간 이동한다.\n축지문 근처에서 스킬 재사용 시 흔적을 남긴 위치로 이동할 수 있다.\n축지문이 개방되어있을 때 위 방향키와 함께 사용하면 현재 존재하는 축지문과 흔적을 소멸시키고 새로운 축지문을 개방시킬 수 있다.",
+        "skill_level": 22,
+        "skill_effect": "MP 57 소비, 104초 동안 축지문을 개방\n스킬 재사용 시 축지문으로 이동, 축지문 근처에서 스킬 사용 시 흔적을 남긴 위치로 이동, 이동 재사용 대기시간 2초\n설치 후 위 방향키와 함께 스킬을 재사용하여 재설치 가능, 한 번 재설치 시 1초 동안 재설치 불가\n[패시브 효과 : 22% 확률로 추가 회피]",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMG",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "흡성와류",
+        "skill_description": "[마스터 레벨 : 30]\r\n적의 정기를 흡수하는 강렬한 소용돌이를 불러낸다.\n흡성와류는 공격 반사 상태의 적을 공격해도 피해를 입지 않는다.",
+        "skill_level": 32,
+        "skill_effect": "MP 102 소비, 60초 동안 최대 6명의 적을 264%의 데미지로 6번 공격하는 소용돌이 생성",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMI",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "흡성와류 : 출",
+        "skill_description": "[마스터 레벨 : 30]\r\n[도술] 강렬한 소용돌이의 기운을 분출하여 파티원의 HP와 MP를 회복시킨다.\n재사용 대기시간 초기화 효과를 적용받지 않는다.\n흡성와류와 SP를 공유한다.",
+        "skill_level": 32,
+        "skill_effect": "도력 150 소비, 파티원의 최대 HP와 MP의 45% 회복\n재사용 대기시간 40초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBNF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "권술 : 호접지몽",
+        "skill_description": "[마스터 레벨 : 30]\r\n[도술] 두루마리를 펼쳐 아름답지만 치명적인 오색의 나비를 불러낸다. 일정 시간 동안 공격 시 적을 추적하여 공격하는 나비가 소환된다.\n권술 : 호접지몽은 공격 반사 상태의 적을 공격해도 피해를 입지 않으며 최대 HP가 가장 높은 보스 몬스터를 우선 추적한다.",
+        "skill_level": 32,
+        "skill_effect": "도력 150 소비, 100초 동안 최종 데미지 10% 증가 및 공격 시 410% 데미지로 공격하는 나비를 5마리 소환\n단, 나비가 생성된 다음 1초 동안 다시 생성되지 않음\n권술 : 미생강변의 데미지 408%p 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMH",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "아니마의 용사",
+        "skill_description": "[마스터 레벨 : 30]\r\n그란디스 여신의 가호로 인해 자신의 모든 능력치가 일정 퍼센트만큼 증가한다. 스킬을 사용하면 그란디스의 여신이 잠시 현신한다.",
+        "skill_level": 32,
+        "skill_effect": "MP 70 소비, 그란디스의 여신 현신\n[패시브 효과 : AP를 직접 투자한 모든 능력치 16% 증가]",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMJ",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "아니마 용사의 의지",
+        "skill_description": "[마스터 레벨 : 5]\r\n정신을 집중하여 상태 이상으로부터 벗어난다. 사용 후 3초 동안 상태 이상 면역. 단, 일부 상태 이상 효과에는 적용되지 않고 컴뱃 오더스가 적용되지 않는다.\n아니마 용사의 의지는 다른 스킬 사용 중 사용 가능하다.",
+        "skill_level": 5,
+        "skill_effect": "MP 30 소비, 재사용 대기시간 300초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBNA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "고급 부채 숙련",
+        "skill_description": "[마스터 레벨 : 30]\r\n부채 숙련도와 공격력, 최종 데미지를 증가시킨다.\r\n필요 스킬 : 부채 숙련 10레벨 이상",
+        "skill_level": 32,
+        "skill_effect": "부채 숙련도 증가량 71%로 증가, 공격력 50 증가, 최종 데미지 34% 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBNA",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "득도",
+        "skill_description": "[마스터 레벨 : 20]\r\n도술의 이치를 깨달아 도술의 데미지를 다시 한 번 강화시킨다.\r\n필요 스킬 : 득의 19레벨 이상",
+        "skill_level": 22,
+        "skill_effect": "데미지 11% 증가\n여의선 : 인의 데미지 317%p 증가\n토파류 류 스킬의 데미지 230%p 증가\n파초풍 류 스킬의 데미지 145%p 증가\n\n지진쇄 류 스킬의 데미지 255%p 증가\n마봉 호로부의 데미지 570%p 증가\n환영 분신부의 데미지 114%p 증가\n추적 귀화부의 데미지 225%p 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBNB",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "점정",
+        "skill_description": "[마스터 레벨 : 10]\r\n공격술과 방어술의 화룡점정을 찍는다.",
+        "skill_level": 12,
+        "skill_effect": "공격력 12, 최종 데미지 12%, 크리티컬 확률 12%, 크리티컬 데미지 12%, 방어율 무시 12%, 회피율 12% 증가, 스탠스 72% 증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBNC",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      }
+    ]
+  },
+  "character/skill/hyperactive": {
+    "date": null,
+    "character_class": "호영",
+    "character_skill_grade": "hyperactive",
+    "character_skill": [
+      {
+        "skill_name": "선기 : 몽유도원",
+        "skill_description": "[마스터 레벨 : 1]\r\n선계의 풍경을 담은 두루마리로 들어가 긴박한 전투 중의 망중지한을 누린다.\n스킬 종료 시 남은 키다운 시간에 비례해 재사용 대기시간이 감소되고 재사용 대기시간 초기화 및 재사용 대기시간 감소 효과를 받지 않는다.\n공중 및 1~4차 스킬 사용 중에도 사용할 수 있다. 단, 금고봉 : 인은 마무리 일격 중에서만 사용할 수 있다.",
+        "skill_level": 1,
+        "skill_effect": "최대 MP의 10% 소비, 시전 및 키다운 유지 중 무적, 최대 키다운 시간 20초\n스킬 종료 시 남은 키다운 시간 1초 마다 재사용 대기시간 9.3초 감소\n재사용 대기시간 200초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBIC",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "선기 : 분신 둔갑 태을선인",
+        "skill_description": "[마스터 레벨 : 1]\r\n사부님에게 귀에 못이 박히게 들었던 지겨운 잔소리를 재현한다. 사부님의 잔소리는 주위의 적을 행동 불가 상태로 만든다.\n공격을 받은 적은 81초 동안 행동 불가 상태 이상에 저항하여 선기 : 분신둔갑 태을선인 및 다른 스킬로 인한 행동 불가 상태 이상에 걸리지 않는다.",
+        "skill_level": 1,
+        "skill_effect": "MP 200 소비, 최대 8명의 적을 535% 데미지로 8번 공격\n공격 당한 적은 11초 동안 행동 불가 상태\n해당 공격으로 적에게 준 데미지에 따라 행동 불가 지속시간 최대 100% 증가\n재사용 대기시간 120초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBID",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "선기 : 영약 태을선단",
+        "skill_description": "[마스터 레벨 : 1]\r\n사부님이 고이 간직하고 있던 선단을 몰래 가져와 복용한다. 복용 직후 도력이 완전히 회복되며 일정시간 동안 소모되지 않는다.\n이후 일정시간 동안 도력이 자동으로 회복된다.\n재사용 대기시간 초기화의 효과를 받지 않는다.",
+        "skill_level": 1,
+        "skill_effect": "MP 500 소비, 사용 즉시 도력을 완전히 회복하고 3초 동안 도력을 소모하지 않음\n이후 9초 동안 일정 시간마다 도력 125 회복\n재사용 대기시간 60초",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBIB",
         "skill_effect_next": null,
         "cutin_name": null,
         "cutin_description": null,
