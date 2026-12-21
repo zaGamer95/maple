@@ -54,6 +54,39 @@ export default function Hoyoung() {
         </div>
       )}
 
+      {data.practiceBuffs && (
+        <div className="card">
+          <h2 className="small-head">{data.practiceBuffs.title}</h2>
+          <p className="muted small">{data.practiceBuffs.assumptions}</p>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>버프</th>
+                  <th>효과</th>
+                  <th>계산 (실전 대비)</th>
+                </tr>
+              </thead>
+              <tbody>
+                {data.practiceBuffs.rows.map((r) => (
+                  <tr key={r.buff}>
+                    <td>{r.buff}</td>
+                    <td style={{ whiteSpace: 'normal' }}>{r.effect}</td>
+                    <td style={{ whiteSpace: 'normal' }}>{r.calc}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="small">{data.practiceBuffs.check}</p>
+          <ul className="chal-notes">
+            {data.practiceBuffs.prediction.map((x) => (
+              <li key={x}>{x}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       {prev && (
         <div className="card">
           <h2 className="small-head">
