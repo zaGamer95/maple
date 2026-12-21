@@ -182,7 +182,7 @@ export default function Hoyoung() {
 
       <div className="columns">
         <div className="card">
-          <h2 className="small-head">권장 딜사이클 (2026-09 패치 후)</h2>
+          <h2 className="small-head">권장 딜사이클 (선난신, 2026-09-17 패치 후)</h2>
           <ul className="chal-notes">
             {data.cycle.map((c) => (
               <li key={c}>{c}</li>
