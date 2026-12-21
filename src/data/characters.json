@@ -1388,6 +1388,7 @@
     "isMain": false,
     "excludeFromUnion": false,
     "world": "챌린저스",
-    "equip": {}
+    "equip": {},
+    "detail": true
   }
 ]

@@ -217,6 +217,33 @@ async function main() {
     }
   }
 
+  // 딜 분석용 상세 (characters.json 에 detail: true 인 캐릭터, 예: 챌섭 호영). HEXA 코어·5/6차 스킬 레벨 확인
+  const EXTRA_DETAIL = [
+    ['character/stat', {}],
+    ['character/hexamatrix', {}],
+    ['character/hexamatrix-stat', {}],
+    ['character/skill', { character_skill_grade: '5' }, 'character/skill/5'],
+    ['character/skill', { character_skill_grade: '6' }, 'character/skill/6'],
+    ['character/symbol-equipment', {}],
+    ['character/hyper-stat', {}],
+    ['character/ability', {}],
+    ['character/link-skill', {}],
+  ];
+  for (const c of targets.filter((t) => t.detail && !t.isMain && result.characters[t.id])) {
+    await mkdir(DETAIL_DIR, { recursive: true });
+    const ocid = result.characters[c.id].ocid;
+    const detail = { fetchedAt: result.fetchedAt, character: c.id };
+    for (const [path, params, label] of EXTRA_DETAIL) {
+      try {
+        detail[label ?? path] = await call(path, { ocid, ...params });
+      } catch (e) {
+        detail[label ?? path] = { error: e.message };
+        console.warn(`[nexon] ${c.name} ${path}: ${e.message}`);
+      }
+    }
+    await writeFile(new URL(`${encodeURIComponent(c.id)}.json`, DETAIL_DIR), JSON.stringify(detail, null, 2) + '\n');
+  }
+
   const mainChar = targets.find((c) => c.isMain && result.characters[c.id]);
   if (mainChar) {
     await mkdir(DETAIL_DIR, { recursive: true });

@@ -1,0 +1,152 @@
+{
+  "character": "도술과고기",
+  "measurements": [
+    {
+      "date": "2026-12-21",
+      "label": "허수아비 20분",
+      "seconds": 1199,
+      "total": "237조 0897억",
+      "dps": "1977억 3956만",
+      "note": "사용자 전투분석 스샷 4장",
+      "skills": [
+        {
+          "name": "선기 : 극대 분신난무",
+          "damage": "39조 8589억",
+          "share": 16.81,
+          "uses": 1017,
+          "hits": 4068
+        },
+        {
+          "name": "선기 : 천지인 환영",
+          "damage": "29조 1316억",
+          "share": 12.28,
+          "uses": 597,
+          "hits": 3678
+        },
+        {
+          "name": "금고봉 : 인 VI",
+          "damage": "28조 9076억",
+          "share": 12.19,
+          "uses": 531,
+          "hits": 5026
+        },
+        {
+          "name": "선기 : 강림 괴력난신",
+          "damage": "23조 5260억",
+          "share": 9.92,
+          "uses": 170,
+          "hits": 1725
+        },
+        {
+          "name": "추적 귀화부 VI",
+          "damage": "19조 0642억",
+          "share": 8.04,
+          "uses": 1374,
+          "hits": 7390
+        },
+        {
+          "name": "선기 : 파천황",
+          "damage": "16조 2113억",
+          "share": 6.83,
+          "uses": 330,
+          "hits": 4468
+        },
+        {
+          "name": "권술 : 호접지몽 VI",
+          "damage": "14조 2951억",
+          "share": 6.02,
+          "uses": 3179,
+          "hits": 3179
+        },
+        {
+          "name": "토파류 : 허/실 VI",
+          "damage": "11조 8457억",
+          "share": 4.99,
+          "uses": 643,
+          "hits": 2672
+        },
+        {
+          "name": "토파류 : 지 VI",
+          "damage": "11조 7254억",
+          "share": 4.94,
+          "uses": 629,
+          "hits": 2628
+        },
+        {
+          "name": "권술 : 산령소환",
+          "damage": "10조 3120억",
+          "share": 4.34,
+          "uses": 393,
+          "hits": 1816
+        },
+        {
+          "name": "환영 분신부 VI",
+          "damage": "8조 5428억",
+          "share": 3.6,
+          "uses": 1044,
+          "hits": 4176
+        },
+        {
+          "name": "베놈 버스트",
+          "damage": "8조 5203억",
+          "share": 3.59,
+          "uses": 1321,
+          "hits": 2642
+        },
+        {
+          "name": "솔 헤카테",
+          "damage": "6조 9439억",
+          "share": 2.92,
+          "uses": 1064,
+          "hits": 6384
+        },
+        {
+          "name": "천세회령",
+          "damage": "2조 6993억",
+          "share": 1.13,
+          "uses": 108,
+          "hits": 1518
+        },
+        {
+          "name": "지진쇄 : 허/실 VI",
+          "damage": "2조 3257억",
+          "share": 0.98,
+          "uses": 79,
+          "hits": 504
+        },
+        {
+          "name": "지진쇄 : 지 VI",
+          "damage": "2조 2971억",
+          "share": 0.96,
+          "uses": 80,
+          "hits": 504
+        },
+        {
+          "name": "선기 : 사흉해방",
+          "damage": "7064억",
+          "share": 0.29,
+          "uses": 704,
+          "hits": 5288
+        },
+        {
+          "name": "에르다 노바",
+          "damage": "1111억",
+          "share": 0.04,
+          "uses": 10,
+          "hits": 50
+        },
+        {
+          "name": "솔 헤카테 : 스틱스",
+          "damage": "647억",
+          "share": 0.02,
+          "uses": 19,
+          "hits": 184
+        }
+      ]
+    }
+  ],
+  "reference": null,
+  "diagnosis": [],
+  "cycle": [],
+  "sources": []
+}
