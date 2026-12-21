@@ -9,6 +9,8 @@ const hexa = ((data as { hexa?: Hexa }).hexa ?? []) as Hexa;
 export default function Hoyoung() {
   const ch = (nexon.characters as Record<string, { level?: number; combatPower?: number; world?: string }>)[data.character];
   const m = data.measurements[data.measurements.length - 1];
+  const prev = data.measurements.length > 1 ? data.measurements[data.measurements.length - 2] : null;
+  const prevOf = (name: string) => prev?.skills.find((x) => x.name === name);
   const ref = data.reference!;
   const max = Math.max(...m.skills.map((s) => s.share));
 
@@ -37,6 +39,19 @@ export default function Hoyoung() {
           ))}
         </ol>
       </div>
+
+      {prev && (
+        <div className="card">
+          <h2 className="small-head">
+            {prev.label} → {m.label}
+          </h2>
+          <ul className="chal-notes">
+            {data.runNote.map((r) => (
+              <li key={r}>{r}</li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       <div className="card">
         <h2 className="small-head">시퀀스 점검</h2>
@@ -94,6 +109,7 @@ export default function Hoyoung() {
                 <th>참고: 극딜 40초</th>
                 <th>사용</th>
                 <th>타수</th>
+                {prev && <th>직전 대비 타수</th>}
               </tr>
             </thead>
             <tbody>
@@ -117,6 +133,16 @@ export default function Hoyoung() {
                   <td className="muted">{(ref.shares as Record<string, string>)[s.name] ?? ''}</td>
                   <td>{s.uses.toLocaleString()}</td>
                   <td>{s.hits.toLocaleString()}</td>
+                  {prev && (
+                    <td className="muted">
+                      {(() => {
+                        const p = prevOf(s.name);
+                        if (!p) return '';
+                        const dh = s.hits - p.hits;
+                        return `${dh > 0 ? '+' : ''}${dh.toLocaleString()}`;
+                      })()}
+                    </td>
+                  )}
                 </tr>
               ))}
             </tbody>
