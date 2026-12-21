@@ -40,6 +40,20 @@ export default function Hoyoung() {
         </ol>
       </div>
 
+      {data.burst && (
+        <div className="card">
+          <h2 className="small-head">
+            {data.burst.label} <span className="muted small">{data.burst.total}</span>
+          </h2>
+          <p className="muted small">순서: {data.burst.order}</p>
+          <ul className="chal-notes">
+            {data.burst.notes.map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       {prev && (
         <div className="card">
           <h2 className="small-head">
