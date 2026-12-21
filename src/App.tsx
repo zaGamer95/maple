@@ -13,6 +13,7 @@ import SundayMaple from './pages/SundayMaple';
 import Challengers from './pages/Challengers';
 import EmpressRoute from './pages/EmpressRoute';
 import CraftRoute from './pages/CraftRoute';
+import Hoyoung from './pages/Hoyoung';
 
 const NAV = [
   { to: '/', label: '대시보드', end: true },
@@ -23,6 +24,7 @@ const NAV = [
   { to: '/upgrade', label: '장비 교체' },
   { to: '/sunday', label: '썬데이' },
   { to: '/challengers', label: '챌섭 S5' },
+  { to: '/hoyoung', label: '호영' },
   { to: '/empress', label: '여축 루트' },
   { to: '/craft', label: '명장 루트' },
   { to: '/tools', label: '계산기' },
@@ -95,6 +97,7 @@ export default function App() {
           <Route path="/challengers" element={<Challengers />} />
           <Route path="/empress" element={<EmpressRoute />} />
           <Route path="/craft" element={<CraftRoute />} />
+          <Route path="/hoyoung" element={<Hoyoung />} />
           <Route path="/todo" element={<ComingSoon title="할 일" phase={5} />} />
           <Route path="*" element={<ComingSoon title="페이지를 찾을 수 없어요" />} />
         </Routes>

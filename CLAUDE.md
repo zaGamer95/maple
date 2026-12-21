@@ -80,6 +80,7 @@
 - 시즌5 캐릭터: 호영 (2026-12-17 시작, 자본 350억 메소 이동). 구매 기록은 purchases.json (characterId null, detail 에 "챌린저스 월드 시즌5 호영")
 - 여축 루트 탭 (src/data/empressRoute.json): 챌섭 시그너스 150 + 나인하트 고귀한 정신 6연퀘 → 여축 30. 테라 버닝(1+2) 사용 (사용자 확인). 사냥(3배+딸농)·퀘스트(딸농, 약 30분)·딸농 미사용 3루트
 - 명장 루트 탭 (src/data/craftRoute.json): 장비제작 명장 A 신발33+숫돌31 · B 신발34+숫돌30 · C 신발만 148. 재료 시세 입력하면 루트별 총액 계산 (브라우저 저장)
+- 호영 탭 (src/data/hoyoung.json, /hoyoung): 도술과고기 전분·진단·딜사이클. characters.json detail:true 로 HEXA·5/6차 스킬도 매일 수집 (data/nexon/도술과고기.json). 12-21 기준 강화 코어는 천지인 환영 1 뿐, 오리진 1
 - 본섭 캐릭터 48개 모두 엘리시움. 자그666 의 도전자 세트는 2026-11-18 만료로 삭제됨 (사용자 확인)
 
 ## 시세 탭 (src/data/prices.json)
