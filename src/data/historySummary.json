@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:45:07.127Z",
+  "updatedAt": "2026-12-21T00:13:09.768Z",
   "characters": [
     "자그3",
     "도술과고기"
@@ -7,17 +7,17 @@
   "state": {
     "starforce": {
       "firstDate": "2024-10-16",
-      "lastDate": "2026-12-19",
+      "lastDate": "2026-12-20",
       "error": null
     },
     "cube": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-19",
+      "lastDate": "2026-12-20",
       "error": null
     },
     "potential": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-19",
+      "lastDate": "2026-12-20",
       "error": null
     }
   },
@@ -37,12 +37,12 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 9,
+        "uses": 84,
         "gradeUps": 0,
         "byKind": {
-          "이벤트 링 전용 골드 큐브": 9
+          "이벤트 링 전용 골드 큐브": 84
         },
-        "last": "2026-12-17T16:16:21.638+09:00"
+        "last": "2026-12-20T19:31:12.545+09:00"
       },
       "potential": {
         "uses": 0,
@@ -67,12 +67,12 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 33,
+        "uses": 63,
         "gradeUps": 0,
         "byKind": {
-          "메멘토 브론즈 에디셔널 큐브 (200제)": 33
+          "메멘토 브론즈 에디셔널 큐브 (200제)": 63
         },
-        "last": "2026-12-19T20:12:00.947+09:00"
+        "last": "2026-12-20T19:04:46.971+09:00"
       },
       "potential": {
         "uses": 0,
@@ -170,6 +170,34 @@
     },
     {
       "character": "도술과고기",
+      "item": "에테르넬 시프글러브",
+      "level": 250,
+      "starforce": {
+        "attempts": 20,
+        "success": 12,
+        "fail": 8,
+        "destroy": 0,
+        "maxStar": 12,
+        "last": "2026-12-20T20:41:32.007+09:00",
+        "meso": 213064100,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 0,
+        "gradeUps": 0,
+        "byKind": {},
+        "last": null
+      },
+      "potential": {
+        "uses": 0,
+        "gradeUps": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
       "item": "월장석 선추",
       "level": 100,
       "starforce": {
@@ -198,6 +226,36 @@
     },
     {
       "character": "도술과고기",
+      "item": "이터널 플레임 링",
+      "level": 120,
+      "starforce": {
+        "attempts": 0,
+        "success": 0,
+        "fail": 0,
+        "destroy": 0,
+        "maxStar": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 6,
+        "gradeUps": 0,
+        "byKind": {
+          "이벤트 링 전용 골드 큐브": 6
+        },
+        "last": "2026-12-20T19:33:01.472+09:00"
+      },
+      "potential": {
+        "uses": 0,
+        "gradeUps": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
       "item": "페어리 하트",
       "level": 100,
       "starforce": {
@@ -217,6 +275,36 @@
           "메멘토 브론즈 에디셔널 큐브 (200제)": 4
         },
         "last": "2026-12-18T13:01:46.367+09:00"
+      },
+      "potential": {
+        "uses": 0,
+        "gradeUps": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
+      "item": "플라즈마 하트",
+      "level": 130,
+      "starforce": {
+        "attempts": 0,
+        "success": 0,
+        "fail": 0,
+        "destroy": 0,
+        "maxStar": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 8,
+        "gradeUps": 0,
+        "byKind": {
+          "메멘토 실버 큐브 (200제)": 8
+        },
+        "last": "2026-12-20T19:00:24.473+09:00"
       },
       "potential": {
         "uses": 0,
