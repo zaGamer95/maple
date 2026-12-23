@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T02:32:47.218Z",
+  "fetchedAt": "2026-12-23T01:01:48.458Z",
   "union": {
     "level": 10058,
     "grade": "그랜드 마스터 유니온 5",
@@ -31452,16 +31452,16 @@
       "name": "도술과고기",
       "world": "챌린저스3",
       "job": "호영",
-      "level": 278,
-      "expRate": 65.976,
-      "exp": 9990633484395,
+      "level": 280,
+      "expRate": 24.885,
+      "exp": 8373115400051,
       "guild": "무지개",
       "createdAt": "2026-12-17",
       "image": "https://open.api.nexon.com/static/maplestory/character/look/JDKHMNFAJOCJPHJGPHLJHKPNHPOLNMOCBNLPEDPCOIOJINBJPOAKBOCBAKBHILLIGIEOELFEEPIKGONGNDPBNDKPEMKPIOOHOGGEPMBGJOKOAENIBHIBGBFKGJFHDAEHNGHGGOLDNIAHHKGAHPBFCGHFINDBBHHAEKBLKNLHNMBPCHKOGPKKDFMFALHMJAKOGGLIECHEMCHGJFGPMPFODDMHNKJMFBCDEKMFANJDIBBNILIOAJAKDKBGGKGLPPHLOCLIOFKIFFAKOPPCCFPLAEDLPLCHAIBIBDFJLNLPJIDKCLANLLDMHBCOEPFMPPHPOMOLKBLAGMGIJNILEFHKBBPKEBPHMPINGPFBPCGPNCKOKINONPNDBOHILMLHKNBAPMNCAOKFJNMFPHLHDFALMDBLLPMCICNFOOFFBJLJEFHMIBFNAPLICIKDGDOFJKAIGDPBIEMGNJPMADLNNNEJIPLEFHFJEKCBFFKOOIMEGFGGANFEFPGHCOJPMPCJAJLMDCKHNPJJLOINKMANGEHJJMGNIMOKMHOIIBHAAEKFMCANBPCCLBDDNLFLMGKINOBAGNCPDOJHCKBNFLHHHGLMLGKHHKHKKLJEKHHBBBMHCNDIKIINLPOJEMNEPCODJEENIMHADBHCOGNOMFPFEHPAOKHFCPJNMJHDGAEJIDKFKAGIHFCDAOEBFEFPPFNJELMOBDFIOFKLIMHLMDLNHACODAJKIIGMJOOGLGCFDCGFPPKDJHOLJCCFNPGKEBLHKIMBINBANCDOJCLIKPKKCMNEFFGBHFPINILHBLJIMNFMIABHPCGMAPPHHGBPAHCCMALOCONAHACACCAKMAABAMNPMPICBLEKDFKIEHCFHJJLAFIGMDLMMHMJIMKMLBNFDLMMAGOCJFIALCACFIPNDJNMLBPEMBKBAOIHMPNFOFKKPBALNEKDBDHHGFPMDAACDIOCLDDJKKEOPMBJNLILFBIDNBJEGIEFLOCHKLLOEHEILNNEMJNKBDPOBKFAHBPGIEMI?wmotion=W02",
-      "combatPower": 67054350,
+      "combatPower": 70250952,
       "stat": {
-        "최소 스탯공격력": "25652035",
-        "최대 스탯공격력": "28502260",
+        "최소 스탯공격력": "26810864",
+        "최대 스탯공격력": "29789847",
         "데미지": "54.00",
         "보스 몬스터 데미지": "414.00",
         "최종 데미지": "84.18",
@@ -31470,22 +31470,22 @@
         "크리티컬 데미지": "85.65",
         "상태이상 내성": "51",
         "스탠스": "100",
-        "방어력": "34625",
+        "방어력": "35199",
         "이동속도": "160",
         "점프력": "123",
         "스타포스": "302",
         "아케인포스": "1215",
-        "어센틱포스": "350",
+        "어센틱포스": "400",
         "STR": "2948",
         "DEX": "5068",
         "INT": "2884",
-        "LUK": "42453",
-        "HP": "70665",
-        "MP": "41365",
+        "LUK": "43806",
+        "HP": "70735",
+        "MP": "41405",
         "AP 배분 STR": "4",
         "AP 배분 DEX": "4",
         "AP 배분 INT": "4",
-        "AP 배분 LUK": "1408",
+        "AP 배분 LUK": "1418",
         "AP 배분 HP": "0",
         "AP 배분 MP": "0",
         "아이템 드롭률": "20",
@@ -31500,9 +31500,9 @@
         "상태이상 추가 데미지": "0.00",
         "무기 숙련도": "90",
         "추가 경험치 획득": "225.00",
-        "공격력": "4420",
-        "마력": "1327",
-        "전투력": "67054350",
+        "공격력": "4481",
+        "마력": "1363",
+        "전투력": "70250952",
         "소환수 지속시간 증가": "20"
       },
       "equipment": [
@@ -32370,6 +32370,15 @@
           "effects": [
             "3세트: 올스탯 +5, 최대 HP +250, 최대 MP +250, 공격력 +3, 마력 +3",
             "5세트: 올스탯 +10, 최대 HP +500, 최대 MP +500, 공격력 +7, 마력 +7"
+          ]
+        },
+        {
+          "name": "쁘띠 죽음의 데스 세트",
+          "count": 3,
+          "effects": [
+            "1세트: [어둠의 다크니스 Lv.1] 스킬 사용 가능",
+            "2세트: [어둠의 다크니스 Lv.2] 스킬 사용 가능",
+            "3세트: [어둠의 다크니스 Lv.3] 스킬 사용 가능"
           ]
         },
         {

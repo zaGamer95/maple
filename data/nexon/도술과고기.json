@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T02:32:47.218Z",
+  "fetchedAt": "2026-12-23T01:01:48.458Z",
   "character": "도술과고기",
   "character/stat": {
     "date": null,
@@ -7,11 +7,11 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "25652035"
+        "stat_value": "26810864"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "28502260"
+        "stat_value": "29789847"
       },
       {
         "stat_name": "데미지",
@@ -47,7 +47,7 @@
       },
       {
         "stat_name": "방어력",
-        "stat_value": "34625"
+        "stat_value": "35199"
       },
       {
         "stat_name": "이동속도",
@@ -67,7 +67,7 @@
       },
       {
         "stat_name": "어센틱포스",
-        "stat_value": "350"
+        "stat_value": "400"
       },
       {
         "stat_name": "STR",
@@ -83,15 +83,15 @@
       },
       {
         "stat_name": "LUK",
-        "stat_value": "42453"
+        "stat_value": "43806"
       },
       {
         "stat_name": "HP",
-        "stat_value": "70665"
+        "stat_value": "70735"
       },
       {
         "stat_name": "MP",
-        "stat_value": "41365"
+        "stat_value": "41405"
       },
       {
         "stat_name": "AP 배분 STR",
@@ -107,7 +107,7 @@
       },
       {
         "stat_name": "AP 배분 LUK",
-        "stat_value": "1408"
+        "stat_value": "1418"
       },
       {
         "stat_name": "AP 배분 HP",
@@ -167,15 +167,15 @@
       },
       {
         "stat_name": "공격력",
-        "stat_value": "4420"
+        "stat_value": "4481"
       },
       {
         "stat_name": "마력",
-        "stat_value": "1327"
+        "stat_value": "1363"
       },
       {
         "stat_name": "전투력",
-        "stat_value": "67054350"
+        "stat_value": "70250952"
       },
       {
         "stat_name": "소환수 지속시간 증가",
@@ -1231,6 +1231,39 @@
         "cutin_icon": null
       },
       {
+        "skill_name": "어둠의 다크니스 Lv.1",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 8씩 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 8, 마력 8증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "어둠의 다크니스 Lv.2",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 10씩 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 10, 마력 10증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPE",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "어둠의 다크니스 Lv.3",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 18씩 증가시키고 아이템 획득 영역이 증가된다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 18, 마력 18증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
         "skill_name": "챌린저스",
         "skill_description": "[마스터 레벨 : 1]\r\n챌린저스 월드에서 사파이어, 다이아몬드, 마스터, 그랜드마스터, 챌린저, 슈퍼챌린저 티어를 달성한 자에게 적용되는 특별한 능력이다.",
         "skill_level": 1,
@@ -1802,6 +1835,25 @@
         "symbol_growth_count": 72,
         "symbol_require_growth_count": 325,
         "symbol_authentic_spectrum": []
+      },
+      {
+        "symbol_name": "어센틱심볼 : 아르테리아",
+        "symbol_icon": "https://open.api.nexon.com/static/maplestory/item/icon/KEIDIHOF",
+        "symbol_description": "아르테리아 지역의 어센틱심볼이다. 어센틱심볼은 어센틱포스를 가지며 소지한 자와 공명하여 해당 캐릭터에 맞는 주스탯을 증가시켜준다.\r\n\r해당 장비를 장착한 후, 인벤토리 내 같은 종류의 어센틱심볼을 더블 클릭하면 성장시킬 수 있다. 어센틱심볼의 성장치가 일정 수준 이상이 되면 해당 장비를 강화하여 레벨을 올릴 수 있다.\r\n\r어센틱심볼로 상승하는 스탯은 스탯 % 증가 효과를 받지 않는다.",
+        "symbol_other_effect_description": "성장 레벨 11 이상: 찬란한 흉성, 벨로나 공격 시 데미지 +20%, 추가 경험치 획득 +10%",
+        "symbol_force": "50",
+        "symbol_level": 5,
+        "symbol_str": "0",
+        "symbol_dex": "0",
+        "symbol_int": "0",
+        "symbol_luk": "1300",
+        "symbol_hp": "0",
+        "symbol_drop_rate": "0%",
+        "symbol_meso_rate": "0%",
+        "symbol_exp_rate": "0%",
+        "symbol_growth_count": 1,
+        "symbol_require_growth_count": 325,
+        "symbol_authentic_spectrum": []
       }
     ]
   },
@@ -1809,7 +1861,7 @@
     "date": null,
     "character_class": "호영",
     "use_preset_no": "2",
-    "use_available_hyper_stat": 1314,
+    "use_available_hyper_stat": 1347,
     "hyper_stat_preset_1": [
       {
         "stat_type": "STR",
@@ -1914,7 +1966,7 @@
         "stat_increase": "일반 몬스터 공격 시 데미지 43% 증가"
       }
     ],
-    "hyper_stat_preset_1_remain_point": 159,
+    "hyper_stat_preset_1_remain_point": 192,
     "hyper_stat_preset_2": [
       {
         "stat_type": "STR",
@@ -2019,7 +2071,7 @@
         "stat_increase": null
       }
     ],
-    "hyper_stat_preset_2_remain_point": 32,
+    "hyper_stat_preset_2_remain_point": 65,
     "hyper_stat_preset_3": [
       {
         "stat_type": "STR",
@@ -2124,7 +2176,7 @@
         "stat_increase": null
       }
     ],
-    "hyper_stat_preset_3_remain_point": 1314
+    "hyper_stat_preset_3_remain_point": 1347
   },
   "character/ability": {
     "date": null,
@@ -2146,7 +2198,7 @@
         "ability_value": "LUK 18 증가"
       }
     ],
-    "remain_fame": 125610,
+    "remain_fame": 131610,
     "preset_no": 1,
     "ability_preset_1": {
       "ability_preset_grade": "레전드리",
