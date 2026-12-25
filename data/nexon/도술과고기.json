@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T01:10:02.725Z",
+  "fetchedAt": "2026-12-25T01:04:39.119Z",
   "character": "도술과고기",
   "character/stat": {
     "date": null,
@@ -7,35 +7,35 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "34725672"
+        "stat_value": "37106068"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "38584078"
+        "stat_value": "40775897"
       },
       {
         "stat_name": "데미지",
-        "stat_value": "84.00"
+        "stat_value": "76.00"
       },
       {
         "stat_name": "보스 몬스터 데미지",
-        "stat_value": "469.00"
+        "stat_value": "420.00"
       },
       {
         "stat_name": "최종 데미지",
-        "stat_value": "84.18"
+        "stat_value": "104.44"
       },
       {
         "stat_name": "방어율 무시",
-        "stat_value": "98.59"
+        "stat_value": "98.55"
       },
       {
         "stat_name": "크리티컬 확률",
-        "stat_value": "124"
+        "stat_value": "139"
       },
       {
         "stat_name": "크리티컬 데미지",
-        "stat_value": "115.65"
+        "stat_value": "127.65"
       },
       {
         "stat_name": "상태이상 내성",
@@ -47,7 +47,7 @@
       },
       {
         "stat_name": "방어력",
-        "stat_value": "36425"
+        "stat_value": "34429"
       },
       {
         "stat_name": "이동속도",
@@ -59,11 +59,11 @@
       },
       {
         "stat_name": "스타포스",
-        "stat_value": "306"
+        "stat_value": "298"
       },
       {
         "stat_name": "아케인포스",
-        "stat_value": "1335"
+        "stat_value": "1330"
       },
       {
         "stat_name": "어센틱포스",
@@ -71,27 +71,27 @@
       },
       {
         "stat_name": "STR",
-        "stat_value": "3022"
+        "stat_value": "2675"
       },
       {
         "stat_name": "DEX",
-        "stat_value": "5230"
+        "stat_value": "4882"
       },
       {
         "stat_name": "INT",
-        "stat_value": "2960"
+        "stat_value": "2763"
       },
       {
         "stat_name": "LUK",
-        "stat_value": "45889"
+        "stat_value": "44457"
       },
       {
         "stat_name": "HP",
-        "stat_value": "71535"
+        "stat_value": "68043"
       },
       {
         "stat_name": "MP",
-        "stat_value": "42081"
+        "stat_value": "40242"
       },
       {
         "stat_name": "AP 배분 STR",
@@ -119,7 +119,7 @@
       },
       {
         "stat_name": "아이템 드롭률",
-        "stat_value": "20"
+        "stat_value": "63"
       },
       {
         "stat_name": "메소 획득량",
@@ -127,15 +127,15 @@
       },
       {
         "stat_name": "버프 지속시간",
-        "stat_value": "88"
+        "stat_value": "90"
       },
       {
         "stat_name": "공격 속도",
-        "stat_value": "7"
+        "stat_value": "8"
       },
       {
         "stat_name": "일반 몬스터 데미지",
-        "stat_value": "391.00"
+        "stat_value": "425.00"
       },
       {
         "stat_name": "재사용 대기시간 감소 (초)",
@@ -147,7 +147,7 @@
       },
       {
         "stat_name": "재사용 대기시간 미적용",
-        "stat_value": "6"
+        "stat_value": "7"
       },
       {
         "stat_name": "속성 내성 무시",
@@ -159,23 +159,23 @@
       },
       {
         "stat_name": "무기 숙련도",
-        "stat_value": "90"
+        "stat_value": "91"
       },
       {
         "stat_name": "추가 경험치 획득",
-        "stat_value": "225.00"
+        "stat_value": "300.00"
       },
       {
         "stat_name": "공격력",
-        "stat_value": "4639"
+        "stat_value": "4771"
       },
       {
         "stat_name": "마력",
-        "stat_value": "1434"
+        "stat_value": "1485"
       },
       {
         "stat_name": "전투력",
-        "stat_value": "99657973"
+        "stat_value": "83994416"
       },
       {
         "stat_name": "소환수 지속시간 증가",
@@ -788,17 +788,6 @@
         "cutin_icon": null
       },
       {
-        "skill_name": "일격필살 I",
-        "skill_description": "[마스터 레벨 : 1]\r\n특수 코어의 힘 일격필살 I을 획득한다.",
-        "skill_level": 1,
-        "skill_effect": "공격 시 4초 동안 데미지 100% 증가\n재발동 대기시간 30초\n장착 시 재발동 대기시간 120초 적용",
-        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KBPCLHJBND",
-        "skill_effect_next": null,
-        "cutin_name": null,
-        "cutin_description": null,
-        "cutin_icon": null
-      },
-      {
         "skill_name": "베놈 버스트",
         "skill_description": "[마스터 레벨 : 30]\r\n자신의 무기에 치명적인 독을 발라 적에게 지속적인 피해를 입힌다.",
         "skill_level": 30,
@@ -1275,6 +1264,39 @@
         "cutin_icon": null
       },
       {
+        "skill_name": "어둠의 다크니스 Lv.1",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 8씩 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 8, 마력 8증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPD",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "어둠의 다크니스 Lv.2",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 10씩 증가시킨다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 10, 마력 10증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPE",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
+        "skill_name": "어둠의 다크니스 Lv.3",
+        "skill_description": "[마스터 레벨 : 1]\r\n쁘띠 죽음의 데스 펫의 강력한 기운으로 자신의 공격력과 마력을 18씩 증가시키고 아이템 획득 영역이 증가된다.",
+        "skill_level": 1,
+        "skill_effect": "공격력 18, 마력 18증가",
+        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHOGPF",
+        "skill_effect_next": null,
+        "cutin_name": null,
+        "cutin_description": null,
+        "cutin_icon": null
+      },
+      {
         "skill_name": "챌린저스",
         "skill_description": "[마스터 레벨 : 1]\r\n챌린저스 월드에서 사파이어, 다이아몬드, 마스터, 그랜드마스터, 챌린저, 슈퍼챌린저 티어를 달성한 자에게 적용되는 특별한 능력이다.",
         "skill_level": 1,
@@ -1308,17 +1330,6 @@
         "cutin_icon": null
       },
       {
-        "skill_name": "리스트레인트 링",
-        "skill_description": "[마스터 레벨 : 6]\r\n일정 시간 동안 생성되는 영역 안에서 자신의 공격력과 마력을 증가시킨다. 영역을 벗어나도 영역이 소멸하지 않으나 공격력, 마력 증가 효과는 영역 안에서만 유지된다.\n재사용 대기시간 초기화의 효과를 받지 않는다.",
-        "skill_level": 4,
-        "skill_effect": "HP 600 소비, 15초 동안 생성되는 영역 안에서 자신의 공격력이 68%, 마력이 68% 증가, 스킬 재사용 시 영역 재생성 가능, 재생성 대기시간 1초\n재사용 대기시간 120초",
-        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHPFJF",
-        "skill_effect_next": "HP 600 소비, 20초 동안 생성되는 영역 안에서 자신의 공격력이 68%, 마력이 68% 증가, 스킬 재사용 시 영역 재생성 가능, 재생성 대기시간 1초\n재사용 대기시간 120초",
-        "cutin_name": null,
-        "cutin_description": null,
-        "cutin_icon": null
-      },
-      {
         "skill_name": "메이플 휘장",
         "skill_description": "[마스터 레벨 : 1]\r\n메이플 업적에서 선택한 휘장을 실체화한다.\n실체화된 휘장은 일정 시간 동안 캐릭터 주위에 머무르다가 사라진다. 업적 등급 및 완료 업적에 따라 다양한 휘장을 선택하여 실체화시킬 수 있다.",
         "skill_level": 1,
@@ -1336,17 +1347,6 @@
         "skill_effect": "마법의 숫돌 2개 사용, 40분 동안 크리티컬 데미지 5% 증가, 무기, 보조무기 착용 해제 및 교체 시 스킬 효과 소멸\n",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHMCKD",
         "skill_effect_next": null,
-        "cutin_name": null,
-        "cutin_description": null,
-        "cutin_icon": null
-      },
-      {
-        "skill_name": "컨티뉴어스 링",
-        "skill_description": "[마스터 레벨 : 6]\r\n컨티뉴어스 링 착용 시 반지의 힘이 활성화되기까지 준비시간을 가진다. 준비를 마치면 일부 스킬을 제외한 스킬 사용 시 일정 시간 동안 공격력, 마력, 보스 몬스터 공격 시 데미지가 증가한다. 컨티뉴어스 링은 재사용 대기시간 초기화, 재사용 대기시간 감소의 효과를 받지 않는다.",
-        "skill_level": 4,
-        "skill_effect": "컨티뉴어스 링 착용 시 120초 동안 준비, 준비를 마치면 스킬 사용 시 30초 동안 공격력 10%, 마력 10%, 보스 몬스터 공격 시 데미지 36% 증가",
-        "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHNCIB",
-        "skill_effect_next": "컨티뉴어스 링 착용 시 120초 동안 준비, 준비를 마치면 스킬 사용 시 30초 동안 공격력 12%, 마력 12%, 보스 몬스터 공격 시 데미지 45% 증가",
         "cutin_name": null,
         "cutin_description": null,
         "cutin_icon": null
@@ -1410,7 +1410,7 @@
         "skill_name": "러스티의 증기 엔진",
         "skill_description": "[마스터 레벨 : 1]\r\n발굴한 증기 코어로 증기 엔진을 튜닝할수록 점점 더 강해진다.",
         "skill_level": 1,
-        "skill_effect": "몬스터파크 퇴장 시 획득하는 경험치 30% 증가",
+        "skill_effect": "몬스터파크 퇴장 시 획득하는 경험치 30% 증가\r\n아케인리버 일일퀘스트 완료 시 획득 경험치 30%, 획득 심볼 4개 증가\r\n그란디스 일일퀘스트 완료 시 획득 경험치 30%, 획득 심볼 3개 증가",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KFHCLHKCFD",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1471,8 +1471,8 @@
       {
         "skill_name": "멸화염 : 천",
         "skill_description": "[마스터 레벨 : 30]\r\n[천 속성 도술] 부채를 크게 휘둘러 부정한 것들을 멸하는 큰 화염을 일으킨다. 공중에서만 사용할 수 있다.\n사용 중 위쪽 방향키와 함께 스킬 키를 한 번 더 누르면 자신이 직접 공중으로 솟아오르는 멸화염 : 실로 연계되며 멸화염 :실로 연계하지 않을 경우 분신이 공격하는 멸화염 :허로 연계된다.\n재사용 대기시간 초기화의 효과를 받지 않는다.",
-        "skill_level": 30,
-        "skill_effect": "MP 90 소비, 최대 8명의 적을 370% 데미지로 6번 공격, 사용 후 초상비 및 근두운 사용 초기화\n재사용 대기시간 8초",
+        "skill_level": 31,
+        "skill_effect": "MP 91 소비, 최대 8명의 적을 372% 데미지로 6번 공격, 사용 후 초상비 및 근두운 사용 초기화\n재사용 대기시간 8초",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMA",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1482,8 +1482,8 @@
       {
         "skill_name": "멸화염 : 허/실",
         "skill_description": "[마스터 레벨 : 30]\r\n멸화염 : 천과 스킬 레벨을 공유하는 연계 스킬이다. 멸화염 : 천 사용 후 공중으로 솟아오르며 화염을 일으킨다.\n멸화염 : 허는 공격 반사 상태의 적을 공격해도 피해를 입지 않는다.",
-        "skill_level": 30,
-        "skill_effect": "멸화염 : 천 사용 후 멸화염 : 허 또는 멸화염 : 실로 연계 가능, 최대 8명의 적을 370% 데미지로 6번 공격",
+        "skill_level": 31,
+        "skill_effect": "멸화염 : 천 사용 후 멸화염 : 허 또는 멸화염 : 실로 연계 가능, 최대 8명의 적을 372% 데미지로 6번 공격",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBMA",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1493,8 +1493,8 @@
       {
         "skill_name": "금고봉 : 인",
         "skill_description": "[마스터 레벨 : 30]\r\n[인 속성 도술] 전설의 도사가 사용했다는 신묘한 무기를 소환해 적을 빠르게 난타한다.",
-        "skill_level": 30,
-        "skill_effect": "MP 100 소비, 최대 10명의 적을 282% 데미지로 10번 공격한 후 458% 데미지로 8번 공격하며 마무리 일격\n보스 몬스터 공격 시 데미지 30% 증가\n재사용 대기시간 11초",
+        "skill_level": 31,
+        "skill_effect": "MP 101 소비, 최대 10명의 적을 285% 데미지로 10번 공격한 후 460% 데미지로 8번 공격하며 마무리 일격\n보스 몬스터 공격 시 데미지 30% 증가\n재사용 대기시간 11초",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMD",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1504,8 +1504,8 @@
       {
         "skill_name": "둔갑 천근석",
         "skill_description": "[마스터 레벨 : 20]\r\n천근에 달하는 인면석으로 둔갑 후 급강하 해 지상의 적을 덮친다. 공중에서만 사용할 수 있으며 스킬 키를 직접 누르거나 아래 방향 키를 두 번 연타하여 사용할 수 있다.\n시전 시를 기준으로 일정 범위 안의 적에게만 피해를 줄 수 있다.\n파초풍 : 천, 파초풍 : 실, 멸화염 : 천, 멸화염 : 실 사용 중에서 연계하여 사용할 수 있다.\n커맨드 잠금 : 마우스 우클릭",
-        "skill_level": 20,
-        "skill_effect": "MP 50 소비, 공중에서 사용 시 수직으로 하강하며 최대 7명의 적을 275% 데미지로 6번 공격\n공격당한 적은 10초 동안 1초 마다 270%의 데미지의 출혈 상태 이상\n재사용 대기시간 0.50초",
+        "skill_level": 21,
+        "skill_effect": "MP 51 소비, 공중에서 사용 시 수직으로 하강하며 최대 7명의 적을 278% 데미지로 6번 공격\n공격당한 적은 10초 동안 1초 마다 271%의 데미지의 출혈 상태 이상\n재사용 대기시간 0.50초",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMF",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1515,8 +1515,8 @@
       {
         "skill_name": "왜곡 축지부",
         "skill_description": "[마스터 레벨 : 20]\r\n부적을 공간을 왜곡시키는 축지문으로 둔갑시킨다. 지속시간 중 스킬 재사용 시 자신이 있는 위치에 흔적을 남긴 후 축지문으로 순간 이동한다.\n축지문 근처에서 스킬 재사용 시 흔적을 남긴 위치로 이동할 수 있다.\n축지문이 개방되어있을 때 위 방향키와 함께 사용하면 현재 존재하는 축지문과 흔적을 소멸시키고 새로운 축지문을 개방시킬 수 있다.",
-        "skill_level": 20,
-        "skill_effect": "MP 55 소비, 100초 동안 축지문을 개방\n스킬 재사용 시 축지문으로 이동, 축지문 근처에서 스킬 사용 시 흔적을 남긴 위치로 이동, 이동 재사용 대기시간 2초\n설치 후 위 방향키와 함께 스킬을 재사용하여 재설치 가능, 한 번 재설치 시 1초 동안 재설치 불가\n[패시브 효과 : 20% 확률로 추가 회피]",
+        "skill_level": 21,
+        "skill_effect": "MP 56 소비, 102초 동안 축지문을 개방\n스킬 재사용 시 축지문으로 이동, 축지문 근처에서 스킬 사용 시 흔적을 남긴 위치로 이동, 이동 재사용 대기시간 2초\n설치 후 위 방향키와 함께 스킬을 재사용하여 재설치 가능, 한 번 재설치 시 1초 동안 재설치 불가\n[패시브 효과 : 21% 확률로 추가 회피]",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMG",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1526,8 +1526,8 @@
       {
         "skill_name": "흡성와류",
         "skill_description": "[마스터 레벨 : 30]\r\n적의 정기를 흡수하는 강렬한 소용돌이를 불러낸다.\n흡성와류는 공격 반사 상태의 적을 공격해도 피해를 입지 않는다.",
-        "skill_level": 30,
-        "skill_effect": "MP 100 소비, 60초 동안 최대 6명의 적을 256%의 데미지로 6번 공격하는 소용돌이 생성",
+        "skill_level": 31,
+        "skill_effect": "MP 101 소비, 60초 동안 최대 6명의 적을 260%의 데미지로 6번 공격하는 소용돌이 생성",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMI",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1537,8 +1537,8 @@
       {
         "skill_name": "흡성와류 : 출",
         "skill_description": "[마스터 레벨 : 30]\r\n[도술] 강렬한 소용돌이의 기운을 분출하여 파티원의 HP와 MP를 회복시킨다.\n재사용 대기시간 초기화 효과를 적용받지 않는다.\n흡성와류와 SP를 공유한다.",
-        "skill_level": 30,
-        "skill_effect": "도력 150 소비, 파티원의 최대 HP와 MP의 45% 회복\n재사용 대기시간 41초",
+        "skill_level": 31,
+        "skill_effect": "도력 150 소비, 파티원의 최대 HP와 MP의 45% 회복\n재사용 대기시간 40초",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBNF",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1548,8 +1548,8 @@
       {
         "skill_name": "권술 : 호접지몽",
         "skill_description": "[마스터 레벨 : 30]\r\n[도술] 두루마리를 펼쳐 아름답지만 치명적인 오색의 나비를 불러낸다. 일정 시간 동안 공격 시 적을 추적하여 공격하는 나비가 소환된다.\n권술 : 호접지몽은 공격 반사 상태의 적을 공격해도 피해를 입지 않으며 최대 HP가 가장 높은 보스 몬스터를 우선 추적한다.",
-        "skill_level": 30,
-        "skill_effect": "도력 150 소비, 100초 동안 최종 데미지 10% 증가 및 공격 시 400% 데미지로 공격하는 나비를 5마리 소환\n단, 나비가 생성된 다음 1초 동안 다시 생성되지 않음\n권술 : 미생강변의 데미지 400%p 증가",
+        "skill_level": 31,
+        "skill_effect": "도력 150 소비, 100초 동안 최종 데미지 10% 증가 및 공격 시 405% 데미지로 공격하는 나비를 5마리 소환\n단, 나비가 생성된 다음 1초 동안 다시 생성되지 않음\n권술 : 미생강변의 데미지 404%p 증가",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMH",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1559,8 +1559,8 @@
       {
         "skill_name": "아니마의 용사",
         "skill_description": "[마스터 레벨 : 30]\r\n그란디스 여신의 가호로 인해 자신의 모든 능력치가 일정 퍼센트만큼 증가한다. 스킬을 사용하면 그란디스의 여신이 잠시 현신한다.",
-        "skill_level": 30,
-        "skill_effect": "MP 70 소비, 그란디스의 여신 현신\n[패시브 효과 : AP를 직접 투자한 모든 능력치 15% 증가]",
+        "skill_level": 31,
+        "skill_effect": "MP 70 소비, 그란디스의 여신 현신\n[패시브 효과 : AP를 직접 투자한 모든 능력치 16% 증가]",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFPBMJ",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1581,8 +1581,8 @@
       {
         "skill_name": "고급 부채 숙련",
         "skill_description": "[마스터 레벨 : 30]\r\n부채 숙련도와 공격력, 최종 데미지를 증가시킨다.\r\n필요 스킬 : 부채 숙련 10레벨 이상",
-        "skill_level": 30,
-        "skill_effect": "부채 숙련도 증가량 70%로 증가, 공격력 50 증가, 최종 데미지 33% 증가",
+        "skill_level": 31,
+        "skill_effect": "부채 숙련도 증가량 71%로 증가, 공격력 50 증가, 최종 데미지 33% 증가",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBNA",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1592,8 +1592,8 @@
       {
         "skill_name": "득도",
         "skill_description": "[마스터 레벨 : 20]\r\n도술의 이치를 깨달아 도술의 데미지를 다시 한 번 강화시킨다.\r\n필요 스킬 : 득의 19레벨 이상",
-        "skill_level": 20,
-        "skill_effect": "데미지 10% 증가\n여의선 : 인의 데미지 307%p 증가\n토파류 류 스킬의 데미지 220%p 증가\n파초풍 류 스킬의 데미지 141%p 증가\n\n지진쇄 류 스킬의 데미지 245%p 증가\n마봉 호로부의 데미지 550%p 증가\n환영 분신부의 데미지 110%p 증가\n추적 귀화부의 데미지 215%p 증가",
+        "skill_level": 21,
+        "skill_effect": "데미지 11% 증가\n여의선 : 인의 데미지 312%p 증가\n토파류 류 스킬의 데미지 225%p 증가\n파초풍 류 스킬의 데미지 143%p 증가\n\n지진쇄 류 스킬의 데미지 250%p 증가\n마봉 호로부의 데미지 560%p 증가\n환영 분신부의 데미지 112%p 증가\n추적 귀화부의 데미지 220%p 증가",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBNB",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1603,8 +1603,8 @@
       {
         "skill_name": "점정",
         "skill_description": "[마스터 레벨 : 10]\r\n공격술과 방어술의 화룡점정을 찍는다.",
-        "skill_level": 10,
-        "skill_effect": "공격력 10, 최종 데미지 10%, 크리티컬 확률 10%, 크리티컬 데미지 10%, 방어율 무시 10%, 회피율 10% 증가, 스탠스 60% 증가",
+        "skill_level": 11,
+        "skill_effect": "공격력 11, 최종 데미지 11%, 크리티컬 확률 11%, 크리티컬 데미지 11%, 방어율 무시 11%, 회피율 11% 증가, 스탠스 66% 증가",
         "skill_icon": "https://open.api.nexon.com/static/maplestory/skill/icon/KEJGKFOBNC",
         "skill_effect_next": null,
         "cutin_name": null,
@@ -1672,7 +1672,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 0,
+        "symbol_growth_count": 219,
         "symbol_require_growth_count": 300,
         "symbol_authentic_spectrum": []
       },
@@ -1691,7 +1691,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 0,
+        "symbol_growth_count": 54,
         "symbol_require_growth_count": 300,
         "symbol_authentic_spectrum": []
       },
@@ -1710,7 +1710,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 0,
+        "symbol_growth_count": 54,
         "symbol_require_growth_count": 300,
         "symbol_authentic_spectrum": []
       },
@@ -1729,7 +1729,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 0,
+        "symbol_growth_count": 54,
         "symbol_require_growth_count": 300,
         "symbol_authentic_spectrum": []
       },
@@ -1748,7 +1748,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 0,
+        "symbol_growth_count": 54,
         "symbol_require_growth_count": 300,
         "symbol_authentic_spectrum": []
       },
@@ -1767,7 +1767,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 0,
+        "symbol_growth_count": 54,
         "symbol_require_growth_count": 300,
         "symbol_authentic_spectrum": []
       },
@@ -1786,7 +1786,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 0,
+        "symbol_growth_count": 37,
         "symbol_require_growth_count": 444,
         "symbol_authentic_spectrum": []
       },
@@ -1805,7 +1805,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 80,
+        "symbol_growth_count": 117,
         "symbol_require_growth_count": 444,
         "symbol_authentic_spectrum": []
       },
@@ -1824,7 +1824,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 67,
+        "symbol_growth_count": 104,
         "symbol_require_growth_count": 444,
         "symbol_authentic_spectrum": []
       },
@@ -1843,7 +1843,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 106,
+        "symbol_growth_count": 140,
         "symbol_require_growth_count": 325,
         "symbol_authentic_spectrum": []
       },
@@ -1862,7 +1862,7 @@
         "symbol_drop_rate": "0%",
         "symbol_meso_rate": "0%",
         "symbol_exp_rate": "0%",
-        "symbol_growth_count": 219,
+        "symbol_growth_count": 241,
         "symbol_require_growth_count": 325,
         "symbol_authentic_spectrum": []
       }
@@ -1871,7 +1871,7 @@
   "character/hyper-stat": {
     "date": null,
     "character_class": "호영",
-    "use_preset_no": "2",
+    "use_preset_no": "1",
     "use_available_hyper_stat": 1381,
     "hyper_stat_preset_1": [
       {
@@ -2196,21 +2196,21 @@
       {
         "ability_no": "1",
         "ability_grade": "레전드리",
-        "ability_value": "일반 몬스터 공격 시 데미지 9% 증가"
-      },
-      {
-        "ability_no": "3",
-        "ability_grade": "유니크",
-        "ability_value": "보스 몬스터 공격 시 데미지 9% 증가"
+        "ability_value": "아이템 드롭률 19% 증가"
       },
       {
         "ability_no": "2",
         "ability_grade": "에픽",
-        "ability_value": "LUK 18 증가"
+        "ability_value": "STR 15 증가"
+      },
+      {
+        "ability_no": "3",
+        "ability_grade": "에픽",
+        "ability_value": "INT 19 증가, LUK 10 증가"
       }
     ],
-    "remain_fame": 1260900,
-    "preset_no": 1,
+    "remain_fame": 1293651,
+    "preset_no": 2,
     "ability_preset_1": {
       "ability_preset_grade": "레전드리",
       "ability_info": [

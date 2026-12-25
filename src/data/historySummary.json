@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:11:39.118Z",
+  "updatedAt": "2026-12-25T01:06:18.808Z",
   "characters": [
     "자그3",
     "도술과고기"
@@ -7,17 +7,17 @@
   "state": {
     "starforce": {
       "firstDate": "2024-10-16",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-24",
       "error": null
     },
     "cube": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-24",
       "error": null
     },
     "potential": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-24",
       "error": null
     }
   },
@@ -67,12 +67,12 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 63,
+        "uses": 90,
         "gradeUps": 0,
         "byKind": {
-          "메멘토 브론즈 에디셔널 큐브 (200제)": 63
+          "메멘토 브론즈 에디셔널 큐브 (200제)": 90
         },
-        "last": "2026-12-20T19:04:46.971+09:00"
+        "last": "2026-12-24T23:57:35.959+09:00"
       },
       "potential": {
         "uses": 0,
@@ -125,12 +125,13 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 6,
+        "uses": 9,
         "gradeUps": 0,
         "byKind": {
-          "카르마 블랙 큐브": 6
+          "카르마 블랙 큐브": 6,
+          "메멘토 골드 큐브 (200제)": 3
         },
-        "last": "2026-12-19T19:55:09.6+09:00"
+        "last": "2026-12-24T23:55:43.537+09:00"
       },
       "potential": {
         "uses": 15,
@@ -159,6 +160,36 @@
         "gradeUps": 0,
         "byKind": {},
         "last": null
+      },
+      "potential": {
+        "uses": 0,
+        "gradeUps": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      }
+    },
+    {
+      "character": "도술과고기",
+      "item": "에스텔라 이어링",
+      "level": 160,
+      "starforce": {
+        "attempts": 0,
+        "success": 0,
+        "fail": 0,
+        "destroy": 0,
+        "maxStar": 0,
+        "last": null,
+        "meso": 0,
+        "mesoUnknown": 0
+      },
+      "cube": {
+        "uses": 21,
+        "gradeUps": 0,
+        "byKind": {
+          "메멘토 브론즈 에디셔널 큐브 (200제)": 21
+        },
+        "last": "2026-12-24T23:58:06.425+09:00"
       },
       "potential": {
         "uses": 0,
@@ -299,12 +330,12 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 8,
+        "uses": 22,
         "gradeUps": 0,
         "byKind": {
-          "메멘토 실버 큐브 (200제)": 8
+          "메멘토 실버 큐브 (200제)": 22
         },
-        "last": "2026-12-20T19:00:24.473+09:00"
+        "last": "2026-12-24T23:54:56.606+09:00"
       },
       "potential": {
         "uses": 0,
@@ -845,16 +876,16 @@
         "mesoUnknown": 0
       },
       "cube": {
-        "uses": 392,
+        "uses": 402,
         "gradeUps": 0,
         "byKind": {
-          "카르마 블랙 큐브": 163,
+          "카르마 블랙 큐브": 173,
           "카르마 화이트 에디셔널 큐브": 90,
           "메멘토 골드 큐브 (200제)": 86,
           "대적자의 화이트 에디셔널 큐브": 48,
           "대적자의 블랙 큐브": 5
         },
-        "last": "2026-12-23T22:59:42.722+09:00"
+        "last": "2026-12-24T00:48:08.156+09:00"
       },
       "potential": {
         "uses": 1,
