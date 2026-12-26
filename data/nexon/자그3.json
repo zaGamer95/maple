@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T01:04:39.119Z",
+  "fetchedAt": "2026-12-26T00:54:32.856Z",
   "character": "자그3",
   "character/stat": {
     "date": null,
@@ -7,11 +7,11 @@
     "final_stat": [
       {
         "stat_name": "최소 스탯공격력",
-        "stat_value": "168494363"
+        "stat_value": "166660872"
       },
       {
         "stat_name": "최대 스탯공격력",
-        "stat_value": "177362485"
+        "stat_value": "175432494"
       },
       {
         "stat_name": "데미지",
@@ -31,7 +31,7 @@
       },
       {
         "stat_name": "크리티컬 확률",
-        "stat_value": "92"
+        "stat_value": "90"
       },
       {
         "stat_name": "크리티컬 데미지",
@@ -47,7 +47,7 @@
       },
       {
         "stat_name": "방어력",
-        "stat_value": "67031"
+        "stat_value": "66507"
       },
       {
         "stat_name": "이동속도",
@@ -71,15 +71,15 @@
       },
       {
         "stat_name": "STR",
-        "stat_value": "11570"
+        "stat_value": "11362"
       },
       {
         "stat_name": "DEX",
-        "stat_value": "80145"
+        "stat_value": "79616"
       },
       {
         "stat_name": "INT",
-        "stat_value": "7903"
+        "stat_value": "8122"
       },
       {
         "stat_name": "LUK",
@@ -127,7 +127,7 @@
       },
       {
         "stat_name": "버프 지속시간",
-        "stat_value": "105"
+        "stat_value": "122"
       },
       {
         "stat_name": "공격 속도",
@@ -167,15 +167,15 @@
       },
       {
         "stat_name": "공격력",
-        "stat_value": "7924"
+        "stat_value": "7893"
       },
       {
         "stat_name": "마력",
-        "stat_value": "2157"
+        "stat_value": "2172"
       },
       {
         "stat_name": "전투력",
-        "stat_value": "425592253"
+        "stat_value": "420774555"
       },
       {
         "stat_name": "소환수 지속시간 증가",
@@ -16223,20 +16223,19 @@
     "union_occupied_stat": [],
     "union_block": [],
     "union_inner_stat": [],
-    "use_preset_no": 1,
+    "use_preset_no": 2,
     "union_raider_preset_1": null,
     "union_raider_preset_2": null,
     "union_raider_preset_3": null,
     "union_raider_preset_4": null,
     "union_raider_preset_5": null,
     "union_state_stat": [
-      "STR 75 증가",
+      "INT 75 증가",
+      "마력 15 증가",
       "크리티컬 데미지 20.00% 증가",
-      "DEX 75 증가",
-      "공격력 15 증가",
+      "크리티컬 확률 8% 증가",
       "보스 몬스터 공격 시 데미지 40% 증가",
-      "크리티컬 확률 10% 증가",
-      "버프 지속시간 12% 증가",
+      "버프 지속시간 29% 증가",
       "방어율 무시 40% 증가"
     ],
     "union_state_stat_preset": [
