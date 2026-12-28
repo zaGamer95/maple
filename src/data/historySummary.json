@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:24:18.575Z",
+  "updatedAt": "2026-12-28T00:35:56.521Z",
   "characters": [
     "자그3",
     "도술과고기"
@@ -7,17 +7,17 @@
   "state": {
     "starforce": {
       "firstDate": "2024-10-16",
-      "lastDate": "2026-12-26",
+      "lastDate": "2026-12-27",
       "error": null
     },
     "cube": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-26",
+      "lastDate": "2026-12-27",
       "error": null
     },
     "potential": {
       "firstDate": "2024-10-17",
-      "lastDate": "2026-12-26",
+      "lastDate": "2026-12-27",
       "error": null
     }
   },
